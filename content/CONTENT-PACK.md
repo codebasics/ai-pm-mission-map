@@ -1,6 +1,6 @@
 # AI Product Manager Mission Map: content pack
 
-Version 2026.12.18.1500 · 18 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.18.1016 · 18 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
