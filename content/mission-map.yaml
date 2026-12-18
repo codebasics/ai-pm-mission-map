@@ -1,0 +1,1120 @@
+# ============================================================================
+# AI PRODUCT MANAGER MISSION MAP: CONTENT FILE
+# Sources: Dhaval's AI PM Roadmap (12-week curriculum), the Codebasics live AI Product Manager
+# Bootcamp curriculum (Cohorts 3 and 4), and the AI PM job pulse.
+# Edit this file on GitHub (pencil icon), then click "Commit changes".
+# Within about a minute the mission map updates for everyone who taps "Sync with GitHub".
+#
+# Rules of thumb
+#   - Keep the same shape: copy an existing block and change it.
+#   - Text with a colon (:) or starting with a quote should be wrapped in "double quotes".
+#   - phases: in order. A phase with "mission: M1" ends with that mission. "optional: true" is
+#       only added to the plan for experienced PMs (others see it under Go deeper).
+#       "step: approach" marks the job-hunt phase. "skim_for" lists the learner types who get that
+#       phase at half the hours (they know most of it).
+#   - blocks: phase is the phase id. hours: study hours at a beginner level (Customize shortens
+#       it for people who know the skill).
+#   - skill: one of pm, research, data, llm, agents, evals, proto, biz, comms (or leave empty).
+#   - Video chapters: at (h:mm:ss), title, skip_if (skip when the learner's level is at least this:
+#       1 basic, 2 intermediate, 3 expert; leave out to always watch), skill (defaults to the block's skill).
+#   - until: where to stop in a long video. note: one short line shown under the link.
+#   - step on a block (approach): shows it as an Approach task, wherever its phase is.
+#   - for_stages on a block: only these learners get it in their plan
+#       (pm, proj, ba, tech, fresher, break). Everyone else sees it under Go deeper.
+#   - tutorial: the "How to use this mission map" video. Set video_id (the 11 characters after watch?v=).
+#   - shorts: career guidance Shorts by YouTube id (the part after /shorts/). Newest first.
+#   - If something is wrong, the check fails, you get an email, and learners keep the last good version.
+# ============================================================================
+
+map: ai-product-manager
+title: Your mission map to become a job-ready AI product manager
+source: Built from Dhaval Patel's AI PM Roadmap, the Codebasics live AI Product Manager Bootcamp curriculum and the AI PM job pulse.
+links:
+  bootcamp: https://codebasics.io/live-bootcamp/ai-product-manager-bootcamp
+  discord: https://discord.gg/r42Kbuk
+cohort:
+  title: Want all this in a structured way, with guided mentors?
+  text: Join the Codebasics live AI Product Manager Bootcamp. Same path as this mission map, taught live by AI PMs who ship AI products at AtliQ and Codebasics.
+  points:
+    - 20 live weekend sessions over 10 weeks
+    - One AI product you ship and defend on Demo Day
+    - Taught by Karandeep Grover, Aakash Pardeshi and Akshay Seth, with Dhaval Patel as curriculum advisor
+  note: Built for working professionals with 3+ years in product, project, BA, engineering or consulting roles. Cohort 4 starts 16 Jan 2027.
+  button: See Cohort 4
+  url: https://codebasics.io/live-bootcamp/ai-product-manager-bootcamp
+
+steps:
+  learn:
+    line: Only what an AI PM needs.
+    points:
+      - Ordered by what new AI PM job posts ask for, updated every week.
+      - How LLMs, RAG and agents work, explained for PMs. No coding theory you will never use.
+      - Free resources, with the exact video parts to watch or skip.
+  do:
+    line: Ship one AI product, start to finish.
+    points:
+      - "4 missions on one real business problem: discovery, AI PRD and evals, a working prototype, pricing and launch."
+      - A case pack for the industry you pick, with user interviews, tickets and policy documents.
+      - AI builds the prototype with you. You make every product call.
+  show:
+    line: AI PMs are judged by what they ship.
+    points:
+      - Every artefact in one public case study, not hidden in a drive.
+      - A 2-minute demo of your prototype on LinkedIn for each mission.
+      - A 5-minute Demo Day pitch you can give in any interview.
+  approach:
+    line: Network early. Reach out with proof.
+    points:
+      - "Week 1: LinkedIn checklist and a referral pool of 5 to 10 learners."
+      - 5 new connections a week with PMs and hiring managers. Give before you ask.
+      - Cold messages to hiring managers with your case study link.
+      - 10 matched applications a week, not 100 random ones.
+
+phases:
+  - id: 0
+    name: Before you start
+    short: Before you start
+  - id: 1
+    name: "Phase 1: AI foundations for PMs (LLMs, RAG, agents)"
+    short: AI foundations
+    skim_for: [tech]
+  - id: 2
+    name: "Phase 2: Discovery (find the AI-shaped problem)"
+    short: Discovery
+    mission: M1
+    skim_for: [pm]
+  - id: 3
+    name: "Phase 3: Design the AI product (PRDs, systems, metrics, evals)"
+    short: Design
+    mission: M2
+  - id: 4
+    name: "Phase 4: Build it (prompting, vibe coding, no-code agents, AI UX)"
+    short: Build
+    mission: M3
+  - id: 5
+    name: "Phase 5: Strategy, pricing and responsible AI"
+    short: Strategy and pricing
+    mission: M4
+  - id: 6
+    name: Advanced AI product management
+    short: Advanced
+    optional: true
+    note: Optional for new PMs, recommended for experienced product and project managers. Moves you from shipping one AI feature to leading AI across a product line, and gives you strong material for senior PM interviews.
+  - id: 7
+    name: "Phase 6: Interviews and the job hunt"
+    short: Interviews and job hunt
+    step: approach
+
+skill_map:
+  LLMs and generative AI: llmpm
+  RAG and knowledge bases: ragagents
+  AI agents and agentic workflows: ragagents
+  Prompt and context engineering: prompting
+  AI evaluation and quality: evals
+  Responsible AI and governance: responsible
+  Data and analytics (SQL, dashboards): metrics
+  Experimentation and A/B testing: metrics
+  ML fundamentals: aibasics
+  Prototyping and vibe coding: vibecode
+  Automation tools (n8n, Zapier): noagent
+  AI UX and trust: trustux
+  PRDs and requirements: aiprd
+  User research and discovery: research
+  Roadmapping and prioritisation: aishaped
+  Pricing and unit economics: pricing
+  Go-to-market and strategy: strategy
+  Working with engineering teams: systems
+  APIs and technical fluency: systems
+  Communication: M4
+  Stakeholder management: responsible
+  Problem solving: M1
+  Collaboration: network
+  Ownership: M3
+  Product thinking: M1
+  Documentation and presenting: M2
+  Mentoring and leadership: aiorg
+  Learning agility: aitools
+  Data-driven decisions: metrics
+
+audience:
+  intro: The core is the same for everyone who wants an AI PM role. Know how LLMs, RAG and agents work, find the right problem, write a PRD engineers can build from, and prove quality with evals. What changes is where you start.
+  rows:
+    - who: Product manager
+      deep: AI foundations, evals, AI UX and trust, AI pricing and unit economics
+      light: "Discovery basics, PRDs and roadmaps: skim them. You do this every week."
+    - who: Project or program manager, Scrum master, business analyst
+      deep: "Product discovery, the AI PRD, metrics and prioritisation: owning the why, not only the when"
+      light: Stakeholder management and delivery. You already run teams and timelines.
+    - who: Engineer or data professional
+      deep: "Discovery, user research, pricing and strategy: the business half of the job"
+      light: "How LLMs, RAG and agents work: skim Phase 1. You know the tech."
+    - who: Student or fresher
+      deep: Product basics, one strong case study, a working prototype
+      light: Strategy and pricing at depth. AI PM is rarely a first job; aim for APM, product analyst or AI analyst roles first and grow into it.
+  tip: Pick your role in Customize and the map skims what you already know. Set your skill levels to skip even more.
+
+specializations:
+  - name: Technical AI PM (platform and API products)
+    when: You target companies that sell models, APIs or developer tools, where you talk to engineers as your customers
+    links:
+      - title: Model Context Protocol docs
+        url: https://modelcontextprotocol.io
+        type: docs
+      - title: Building effective agents (Anthropic)
+        url: https://www.anthropic.com/engineering/building-effective-agents
+        type: article
+  - name: Data and ML product manager
+    when: You target ML-heavy products (recommendations, fraud, forecasting) where models are trained, not only prompted
+    links:
+      - title: AI For Everyone (Andrew Ng, free to audit)
+        url: https://www.coursera.org/learn/ai-for-everyone
+        type: course
+  - name: AI product ops and governance
+    when: You target banks, insurers or healthcare, where compliance and risk shape every launch
+    links:
+      - title: EU AI Act high-level summary
+        url: https://artificialintelligenceact.eu/high-level-summary/
+        type: article
+
+tutorial:
+  title: How to use this mission map
+  text: "A short video walkthrough: customize your map, use the free resources, run the 4 missions on your case pack and track your progress in Excel."
+  video_id:
+  chapters: []
+
+shorts:
+  title: AI PM career answers in 60 seconds
+  text: Short answers to the questions PMs ask us most. New ones are added as we publish them.
+  channel: https://www.youtube.com/@codebasics/shorts
+  items:
+    - id: t18bDlt6a0k
+      title: What makes AI Product Manager so overpaid?
+    - id: xdMLZoL8t0Y
+      title: Is AI PM role actually right for you?
+    - id: DXLr6P-cOxM
+      title: 8 Skills You Need to Become an AI PM
+    - id: IDaaiO_rYBg
+      title: How much do AI PMs actually earn?
+    - id: o0AJNgN0ais
+      title: AI Product Managers Can't Skip This Skill Anymore
+    - id: -5dbsFxY6vg
+      title: Do Soft Skills Matter in the AI Era?
+    - id: SJeFX5ypW2g
+      title: Skills alone won't get you HIRED!
+    - id: QH30081LoOY
+      title: Do hiring managers care about your degree?
+    - id: mcS0smQHxww
+      title: "2027 Layoffs: Think Before You Take any Debt"
+    - id: _PsRT3Wkluk
+      title: "AI Product Manager: Core Skill & Tool Skill"
+
+blocks:
+  # ---------------- Phase 0: Before you start ----------------
+  - id: start
+    phase: 0
+    hours: 3
+    name: Is AI PM for you? Take the test and pick your study slot
+    why: Check that the role fits you before you invest months in it. AI PM pays 30 to 40% more than a regular PM role because it needs judgement on top of product skills, and that is exactly what this map trains.
+    topics:
+      - What an AI PM does, and how it differs from a regular PM
+      - Which industries hire AI PMs, and what they pay
+      - A weekly study slot you protect
+      - The Codebasics Discord for questions and a study partner
+    links:
+      - title: "AI Product Manager: good career in 2026?"
+        url: https://www.youtube.com/watch?v=JzrEsnAAXkc
+        type: video
+        length: "35:01"
+        chapters:
+          - {at: "0:00", title: Intro, skip_if: 1}
+          - {at: "2:00", title: The reports, skip_if: 2}
+          - {at: "4:14", title: What an AI PM really does}
+          - {at: "6:25", title: How hiring managers pick AI PMs}
+          - {at: "8:26", title: Industries hiring AI PMs, skip_if: 2}
+          - {at: "11:24", title: What it takes to become an AI PM}
+          - {at: "17:50", title: Building skills is not enough}
+          - {at: "24:41", title: Salary insights, skip_if: 3}
+          - {at: "26:42", title: "Is this role right for you?"}
+          - {at: "27:43", title: Playbook for switching to AI PM}
+          - {at: "30:15", title: What portfolio assignments look like at top AI firms}
+      - title: Free AI PM suitability test
+        url: https://ai-pm.explore.codebasics.io/
+        type: tool
+        note: 5 to 10 minutes. An honest readiness score for your background
+      - title: Codebasics Discord
+        url: https://discord.gg/r42Kbuk
+        type: tool
+        note: Ask questions and find a study partner
+      - title: "Also free: AI in 30 Days, Product Manager track"
+        url: https://codebasics.io/ai-in-30days
+        type: course
+        note: Optional. 30 minutes a day, pick the Product Manager track
+    prompt: I want to become an AI product manager. Ask me 10 questions about my background, my current role and my constraints, then tell me honestly whether this role fits me, and what my biggest gap is.
+    task: Take the suitability test, fix your weekly study slot and join the Discord.
+
+  - id: linkedin
+    phase: 0
+    step: approach
+    hours: 2
+    skill: comms
+    name: LinkedIn profile checklist
+    why: LinkedIn is the busy street where recruiters and hiring managers walk. Set up the shop on day 1; your credibility builds week by week as you post what you ship.
+    topics:
+      - Clear photo and a simple banner
+      - "Headline: 'Product Manager | Moving into AI products | Discovery, PRDs, evals', not 'Looking for opportunities'"
+      - "About: 3 lines on the problems you solve and what you want next"
+      - Open to work turned on, with AI PM and product manager roles
+      - "Skills: the top 5 from the job pulse"
+      - "Featured: your case study, and each mission as you ship it"
+      - Custom profile URL
+      - Follow 10 AI PMs and the companies you want to work for
+    skim: [Photo and banner]
+    focus: [Headline, Featured section]
+    links:
+      - title: LinkedIn and ATS resume checklists (Codebasics)
+        url: https://codebasics.io/resources/ai-engineer-roadmap-2026
+        type: tool
+        note: Download both checklists from this page. They work for PM roles too
+      - title: "AI PM toolkit live session: how PMs show their work"
+        url: https://www.youtube.com/watch?v=vpN3kwot8XY
+        type: video
+        length: "1:23:15"
+    prompt: Review my LinkedIn headline, About section and Featured section for someone moving into AI product management. Make it specific and honest, no buzzwords. Score it against this checklist.
+    task: Tick every item on the checklist today. Then comment meaningfully on 3 AI product posts every week.
+
+  - id: network
+    phase: 0
+    step: approach
+    hours: 2
+    name: Build your network from week 1
+    why: Most PM jobs come through people, and you cannot build a network the week you need it. Start now, with peers on the same path, and you will refer each other later.
+    topics:
+      - "Your referral pool: a study group of 5 to 10 learners who agree to refer each other when one of you gets in"
+      - "Connect with 5 people every week: AI PMs at target companies, alumni, Codebasics learners. Always with a short personal note"
+      - "Give before you ask: comment on their posts, share their work, answer questions on Discord"
+      - Ask about their journey first, never for a referral in the first message
+      - "Keep a simple network tracker: name, company, how you met, last contact, how you helped"
+      - "Meet people in person: product meetups, AI meetups, hackathons"
+    focus: [A study group that refers each other, 5 new connections every week]
+    links:
+      - title: "Codebasics Discord: find a study group partner"
+        url: https://discord.gg/r42Kbuk
+        type: tool
+        note: Use the partner and group finder channel
+      - title: How to build a tech network when you know no one (Cisco)
+        url: https://talentbridge.cisco.com/blog/candidates/how-build-tech-network-when-you-know-no-one
+        type: article
+    prompt: Help me write a short, personal LinkedIn connection note to an AI product manager at a company I admire. Ask one genuine question about how they moved into AI products. No flattery, no request for a job.
+    task: Join or start a study group of 5 on Discord this week, and send 5 personal connection notes. Repeat the 5 notes every week.
+
+  # ---------------- Phase 1: AI foundations for PMs ----------------
+  - id: aibasics
+    phase: 1
+    hours: 4
+    skill: llm
+    name: "How AI works, in plain words: ML, Gen AI, LLMs and agents"
+    why: You cannot make product calls on technology you cannot explain. This block gives you the AI family tree so you know when a problem needs ML, an LLM, an agent or plain rules.
+    topics:
+      - "The AI family tree: rules, machine learning, deep learning, Gen AI"
+      - Predictive AI vs generative AI vs agentic AI
+      - What AI can and cannot do today
+      - AI-native vs AI-enabled products
+    skim: [Deep learning details]
+    focus: [Gen AI vs agents vs agentic AI, What AI cannot do]
+    links:
+      - title: AI basics in one video
+        url: https://www.youtube.com/watch?v=VGFpV3Qj4as
+        type: video
+        length: "1:00:44"
+        chapters:
+          - {at: "0:00:00", title: Introduction, skip_if: 1}
+          - {at: "0:00:16", title: AI family tree, skip_if: 2}
+          - {at: "0:03:02", title: Machine learning, skip_if: 2}
+          - {at: "0:15:55", title: Deep learning, skip_if: 1}
+          - {at: "0:34:18", title: Generative AI, skip_if: 3}
+          - {at: "0:36:50", title: Traditional AI vs Gen AI, skip_if: 2}
+          - {at: "0:39:21", title: Large language models, skip_if: 3}
+          - {at: "0:44:06", title: AI agents and agentic AI, skip_if: 3, skill: agents}
+          - {at: "0:56:02", title: Agent vs agentic AI vs Gen AI, skip_if: 3, skill: agents}
+      - title: Generative AI vs AI agents vs agentic AI
+        url: https://www.youtube.com/watch?v=O2gerCxEXvc
+        type: video
+        length: "10:10"
+    prompt: I am a product manager. Explain the difference between machine learning, generative AI and agentic AI using 3 examples from food delivery. Then quiz me with 5 scenarios and ask me which one each needs, and why.
+    task: For 5 AI features in apps you use every day, write one line each on whether it is ML, Gen AI or an agent, and why.
+
+  - id: llmpm
+    phase: 1
+    hours: 4
+    skill: llm
+    name: "LLMs for PMs: tokens, context windows, model choice and cost"
+    why: Every AI product decision is a trade-off between quality, speed and cost. A PM who understands tokens and context windows can size a feature before engineering starts.
+    topics:
+      - How LLMs are trained (pre-training, fine-tuning, RLHF), in one picture
+      - "Tokens, context windows, latency, temperature"
+      - Picking a model in 2027 on quality, speed and price
+      - Pre-training vs fine-tuning vs RAG vs prompting
+    skim: [Transformer internals]
+    focus: [Tokens and cost, Model choice]
+    links:
+      - title: "[1hr Talk] Intro to Large Language Models (Andrej Karpathy)"
+        url: https://www.youtube.com/watch?v=zjkBMFhNj_g
+        type: video
+        until: "0:42:00"
+        note: Watch the first 42 minutes. The rest is security and is covered later
+      - title: Gen AI course, the concepts part
+        url: https://www.youtube.com/watch?v=d4yCWBGFCEs
+        type: video
+        until: "0:29:14"
+        chapters:
+          - {at: "0:00:29", title: What is Gen AI, skip_if: 2}
+          - {at: "0:01:23", title: Gen AI evolution, skip_if: 2}
+          - {at: "0:10:00", title: What is an LLM, skip_if: 3}
+          - {at: "0:13:55", title: Embeddings and vector databases, skip_if: 3}
+          - {at: "0:21:24", title: Retrieval augmented generation, skip_if: 3}
+          - {at: "0:28:16", title: Tooling for Gen AI, skip_if: 2}
+      - title: Compare models on quality, speed and price (Artificial Analysis)
+        url: https://artificialanalysis.ai/
+        type: tool
+    prompt: My feature answers customer questions with an LLM. 20,000 questions a day, about 1,500 tokens in and 300 tokens out each. Walk me through estimating the monthly cost on 3 models, one question at a time. Do not give me the answer, check my math.
+    task: Pick 3 models on Artificial Analysis and write a one-page comparison for a support chatbot on quality, speed and cost per 1,000 questions.
+
+  - id: ragagents
+    phase: 1
+    hours: 5
+    skill: agents
+    name: "RAG, AI agents and MCP: what a PM must know"
+    why: Most AI products you will manage are a RAG system, an agent, or both. You need to know how they work well enough to spot where they break.
+    topics:
+      - "RAG end to end: chunk, embed, retrieve, generate"
+      - "Agents: sense, plan, act. Tools and tool calling"
+      - "Model Context Protocol (MCP): the new standard for connecting tools"
+      - Agents vs workflows vs chatbots, and when each is right
+      - "The autonomy staircase: how much to let an agent do on its own"
+    skim: [MCP code walkthrough]
+    focus: [Where RAG breaks, When not to build an agent]
+    links:
+      - title: RAG explained
+        url: https://www.youtube.com/watch?v=dDkynerzV-Q
+        type: video
+      - title: What is agentic AI and how does it work?
+        url: https://www.youtube.com/watch?v=15_pppse4fY
+        type: video
+        length: "13:49"
+        chapters:
+          - {at: "0:00", title: Introduction, skip_if: 1}
+          - {at: "0:13", title: RAG based AI system, skip_if: 3, skill: llm}
+          - {at: "1:06", title: Tool augmented AI system, skip_if: 3}
+          - {at: "2:08", title: Agentic AI system, skip_if: 3}
+          - {at: "8:02", title: Agentic AI apps with code, skip_if: 1, skill: proto}
+          - {at: "9:31", title: Low code agentic AI, skip_if: 3, skill: proto}
+          - {at: "11:16", title: AI agent vs agentic AI, skip_if: 2}
+          - {at: "11:42", title: Gen AI vs agentic AI, skip_if: 2}
+      - title: Model Context Protocol clearly explained
+        url: https://www.youtube.com/watch?v=tzrwxLNHtRY
+        type: video
+        length: "15:04"
+        note: The first half is the idea. The second half is code; skim it
+      - title: Building effective agents (Anthropic)
+        url: https://www.anthropic.com/engineering/building-effective-agents
+        type: article
+        note: Read the part on workflows vs agents. It is the best decision guide there is
+    prompt: Here is a product idea. Ask me questions until you can tell whether it needs plain rules, a RAG system, a workflow with an LLM step, or an agent. Then tell me which one and why, and what would break first.
+    task: Draw (on paper is fine) how a RAG chatbot and a refund agent would work for an e-commerce company, and mark 3 places each one can fail.
+
+  - id: aitools
+    phase: 1
+    hours: 3
+    skill: proto
+    name: AI in your PM workflow and how AI is changing the PM role
+    why: Teams now expect PMs to prototype, research and write with AI. Set up your AI PM toolkit in week 1 and use it on every mission.
+    topics:
+      - "The AI PM toolkit: research, writing, prototyping, analytics"
+      - Why prototypes are replacing long PRDs as the first artefact
+      - How PM and engineering roles are merging into builders
+      - Using AI without flattening real user signal
+    skim: [Tool demos you already use]
+    focus: [Prototyping tools, How PMs use AI at work]
+    links:
+      - title: The ultimate AI product management toolkit for 2027
+        url: https://www.youtube.com/watch?v=vpN3kwot8XY
+        type: video
+        length: "1:23:15"
+        note: Live session with Aakash Pardeshi and Akshay Seth
+      - title: "Swiggy AI podcast: how AI is changing PMs"
+        url: https://www.youtube.com/watch?v=CkX6Y1qcfto
+        type: video
+        length: "36:03"
+        chapters:
+          - {at: "0:00", title: Precap, skip_if: 1}
+          - {at: "1:23", title: "What Swiggy's AI team does", skip_if: 2}
+          - {at: "2:11", title: How Swiggy uses AI in its app}
+          - {at: "6:41", title: How AI is changing product management}
+          - {at: "9:07", title: "Is vibe coding essential for PMs?"}
+          - {at: "10:04", title: Engineering hiring, skip_if: 1, skill: pm}
+          - {at: "19:14", title: How PMs use AI at work}
+          - {at: "21:04", title: "Will product and engineering roles merge?"}
+          - {at: "22:18", title: The rise of the full-stack builder}
+          - {at: "24:37", title: 3 steps to become AI-native}
+          - {at: "27:33", title: Internal AI adoption, skip_if: 2}
+    prompt: I am a product manager. Here is my typical week. Suggest one AI tool or workflow for each part of it, and tell me which one to try first and how I will know it saved time.
+    task: Set up an AI assistant (Claude, ChatGPT or Gemini) and one prototyping tool. Use them for one real task this week and note the time saved.
+
+  # ---------------- Phase 2: Discovery ----------------
+  - id: pmbasics
+    phase: 2
+    hours: 6
+    skill: pm
+    for_stages: [proj, ba, tech, fresher, break]
+    name: "Product management basics: the PM's job, PRDs, roadmaps and prioritisation"
+    why: AI PM is product management first. If you have not owned a product before, learn the core loop here so the AI parts sit on solid ground.
+    topics:
+      - "What a PM owns: the why and the what, not the how"
+      - Product lifecycle from discovery to iteration
+      - PRDs, user stories and acceptance criteria
+      - "Prioritisation: impact x confidence x effort"
+      - "Roadmaps: now, next, later"
+    skim: [Agile ceremonies]
+    focus: [Owning the why, Prioritisation]
+    links:
+      - title: Product management guide (Atlassian)
+        url: https://www.atlassian.com/agile/product-management
+        type: article
+      - title: A fresh definition of the product role (SVPG)
+        url: https://www.svpg.com/a-fresh-definition-of-the-product-role/
+        type: article
+      - title: AI and the future of the product role (SVPG)
+        url: https://www.svpg.com/ai-and-the-future-of-the-product-role/
+        type: article
+    prompt: I am moving into product management from another role. Give me a 15-minute crash course on how a PM decides what to build next, then give me a small backlog of 8 items and make me prioritise it. Challenge my choices.
+    task: Prioritise a backlog of 8 items with impact x confidence x effort, and write a one-paragraph rationale a stakeholder would accept.
+
+  - id: research
+    phase: 2
+    hours: 5
+    skill: research
+    name: "User research that finds real problems: Mom Test, JTBD and 5 Whys"
+    why: Most AI products fail because they solve the wrong problem very well. Good interviews find the real job the user is trying to get done.
+    topics:
+      - "The Mom Test: ask about the past, not opinions about the future"
+      - "Jobs to be done: the job behind the feature request"
+      - Root cause with 5 Whys
+      - Personas and journey maps with AI intervention points
+      - Using AI to summarise interviews without losing the real signal
+    skim: [Persona templates]
+    focus: [Unbiased interview questions, Finding the job to be done]
+    links:
+      - title: The Mom Test (Rob Fitzpatrick)
+        url: https://www.momtestbook.com/
+        type: docs
+        note: The book site. The rules on the first pages are enough to start
+      - title: "Clay Christensen: the jobs to be done theory"
+        url: https://www.youtube.com/watch?v=Stc0beAxavY
+        type: video
+      - title: "Build to learn vs build to earn (SVPG)"
+        url: https://www.svpg.com/build-to-learn-vs-build-to-earn/
+        type: article
+    prompt: Act as a user in my case pack. I will interview you for 10 minutes. After each of my questions, tell me if it broke a Mom Test rule and how to ask it better.
+    task: Write 8 interview questions for your case pack users that pass the Mom Test, and practise them on the AI.
+
+  - id: aishaped
+    phase: 2
+    hours: 4
+    skill: research
+    name: AI-shaped vs logic-shaped problems and opportunity scoring
+    why: Not every problem needs AI, and the PM who says so earns trust. Learn to test if AI is the right tool, and to score opportunities on impact, feasibility, data readiness and risk.
+    topics:
+      - "AI-shaped vs logic-shaped problems"
+      - "The 5-A check: Automatable, Ambiguous, Adaptive, Assistive, Accountable"
+      - Find the highest cognitive load point in the user's workflow
+      - "Opportunity scoring: impact, feasibility, data readiness, ethical risk, adoption"
+      - Write an AI opportunity statement engineers can act on
+    focus: [The 5-A check, Data readiness]
+    links:
+      - title: AI prototyping in 60 minutes for product managers
+        url: https://www.youtube.com/watch?v=ukybbuEgphI
+        type: video
+        length: "1:19:50"
+        until: "0:30:00"
+        note: Watch the first 30 minutes, the discovery and scoping part. The rest is Mission 3
+      - title: User needs and defining success (People + AI Guidebook, Google)
+        url: https://pair.withgoogle.com/chapter/user-needs/
+        type: article
+    prompt: Here are 3 problems from my case pack. For each one, run the 5-A check with me, one question at a time, and then help me score them on impact, feasibility, data readiness, risk and adoption. Push back where my scores are too generous.
+    task: Score 3 opportunities from your case pack and write a one-paragraph AI opportunity statement for the winner.
+
+  # ---------------- Phase 3: Design ----------------
+  - id: aiprd
+    phase: 3
+    hours: 5
+    skill: pm
+    name: "Write an AI PRD: context pipeline, failure modes and guardrails"
+    why: A normal PRD assumes the software does what it is told. An AI PRD plans for when it does not. This is the artefact interviewers ask about most.
+    topics:
+      - What a traditional PRD misses for AI products
+      - "Inputs, context, outputs and the context pipeline"
+      - "Failure modes: wrong, unsure, no answer, unsafe"
+      - Guardrails and human in the loop
+      - "Writing tickets for AI work: prompt, RAG, fine-tune or capability spike"
+    skim: [User stories]
+    focus: [Failure modes, Guardrails]
+    links:
+      - title: Errors and graceful failure (People + AI Guidebook, Google)
+        url: https://pair.withgoogle.com/chapter/errors-failing/
+        type: article
+      - title: Guidelines for human-AI interaction (Microsoft HAX)
+        url: https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/
+        type: article
+      - title: AI PRD template (Mission 2 kit)
+        url: https://github.com/codebasics/ai-pm-mission-map/tree/main/missions/aipm-mission-2-ai-prd
+        type: tool
+    prompt: Here is my AI PRD draft. Review it like a senior AI engineer. List every place it is vague, every failure mode it misses, and every decision I left to engineering that a PM should make.
+    task: Fill the AI PRD template for your Mission 1 opportunity, with at least 5 failure modes and a guardrail for each.
+
+  - id: systems
+    phase: 3
+    hours: 4
+    skill: agents
+    name: "Design AI systems with engineers: data strategy, build vs buy, deployment basics"
+    why: You will not write the code, but you will sit in every architecture review. Know enough to ask the 5 questions that save weeks.
+    topics:
+      - "An AI system: inputs, context, model, outputs, feedback loop, human in the loop"
+      - "Data strategy: what data, how fresh, who labels it, privacy"
+      - Build vs buy vs wait
+      - "Deployment spectrum: managed API, container, serverless, self-hosted"
+      - Reading an architecture diagram as a PM
+    skim: [Docker details]
+    focus: [Data readiness, Build vs buy]
+    links:
+      - title: AI system design tutorial
+        url: https://www.youtube.com/watch?v=S6jy0T85DFs
+        type: video
+        length: "0:43:12"
+      - title: "Build and deploy your first AI agent: the deployment concepts"
+        url: https://www.youtube.com/watch?v=atSQTRtCJTM
+        type: video
+        until: "0:16:43"
+        chapters:
+          - {at: "0:00", title: Intro, skip_if: 1}
+          - {at: "0:37", title: Build the agent locally, skip_if: 2, skill: proto}
+          - {at: "6:41", title: VPS concepts, skip_if: 3}
+          - {at: "9:57", title: Create an account, skip_if: 1, skill: proto}
+    prompt: Show me a simple architecture for a RAG chatbot over company policies. Then play the AI engineer in a design review. I ask the questions; tell me after each one whether a senior PM would have asked it.
+    task: Draw the system for your Mission 1 opportunity and write the 5 questions you would ask your engineers about it.
+
+  - id: metrics
+    phase: 3
+    hours: 4
+    skill: data
+    name: "Metrics for AI products: north star, quality and trust signals, A/B tests"
+    why: Accuracy alone tells you nothing about whether users trust and use the product. Define outcome, quality and trust metrics before you build.
+    topics:
+      - "North star metric: output vs outcome vs trust signals"
+      - "AI metrics: adoption, retention, hallucination rate, deflection, time saved"
+      - "Funnels, cohorts and A/B tests for AI features"
+      - Just enough SQL to answer your own questions
+    skim: [SQL joins]
+    focus: [Trust signals, North star]
+    links:
+      - title: North Star Playbook (Amplitude)
+        url: https://amplitude.com/books/north-star
+        type: docs
+      - title: SQL tutorial
+        url: https://www.youtube.com/watch?v=Rm0xH2Vpfi0
+        type: video
+        length: "1:26:10"
+        note: Optional if you already write SQL. Enough to query your own product data
+      - title: SQLBolt (interactive)
+        url: https://sqlbolt.com/
+        type: tool
+    prompt: My AI feature drafts replies for support agents. Help me define a north star metric, 3 quality metrics and 2 trust signals. Then tell me how each one could lie to me.
+    task: Write the metrics section of your AI PRD with one north star, 3 quality metrics and 2 trust signals, and how you will measure each.
+
+  - id: evals
+    phase: 3
+    hours: 6
+    skill: evals
+    name: "AI evals: golden datasets, error analysis and LLM-as-a-judge"
+    why: Evals are how an AI PM proves quality. Teams now expect the PM to own the golden dataset and the definition of good, not to hand it to engineering.
+    topics:
+      - Why traditional QA breaks for AI
+      - "Golden datasets: 30 to 50 real cases with expected answers"
+      - Error analysis and an error taxonomy
+      - Offline vs online evals
+      - LLM-as-a-judge, and when not to trust it
+    focus: [Golden dataset, Error analysis]
+    links:
+      - title: "AI evals: everything you need to know (Hamel Husain)"
+        url: https://hamel.dev/blog/posts/evals-faq/
+        type: article
+      - title: Define success criteria and build evaluations (Claude docs)
+        url: https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+        type: docs
+      - title: "Mastering AI evals: a guide for PMs (Product Compass)"
+        url: https://www.productcompass.pm/p/ai-evals
+        type: article
+        note: First sections free; the rest needs a free sign-up
+      - title: Langfuse (open-source eval and tracing)
+        url: https://langfuse.com/docs
+        type: tool
+    prompt: Here is my AI feature and 10 example inputs. Help me grow this into a 30-case golden dataset with expected answers and an error taxonomy. Ask me what "good" means before you write any expected answer.
+    task: Build a 30-case golden dataset for your feature with expected answers and a pass or fail rule for each.
+
+  # ---------------- Phase 4: Build ----------------
+  - id: prompting
+    phase: 4
+    hours: 4
+    skill: llm
+    name: Prompting and context engineering for PMs
+    why: The system prompt is now part of the product spec. PMs who can write and test prompts ship faster and argue less.
+    topics:
+      - "System prompts, roles, few-shot examples, structured output"
+      - "Context engineering: what goes in, in what order"
+      - Prompt versioning and testing against your golden dataset
+      - "Failure modes: prompt injection, jailbreaks, context overflow"
+    skim: [Basic prompting]
+    focus: [Testing prompts with evals, Context engineering]
+    links:
+      - title: Prompt engineering overview (Claude docs)
+        url: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+        type: docs
+      - title: ChatGPT prompt engineering (DeepLearning.AI, free)
+        url: https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/
+        type: course
+        note: Watch the lessons, skip the code cells
+      - title: Effective context engineering for AI agents (Anthropic)
+        url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+        type: article
+    prompt: Here is my system prompt and 5 cases from my golden dataset where it failed. Help me improve the prompt one change at a time, and tell me which case each change should fix.
+    task: Write a system prompt for your feature, run it on 10 golden cases, and log the score before and after 2 improvements.
+
+  - id: vibecode
+    phase: 4
+    hours: 6
+    skill: proto
+    name: "Vibe coding for PMs: from PRD to a working prototype"
+    why: A working prototype ends debates that a 20-page PRD starts. You do not need to code; you need to describe exactly what you want and test what you get.
+    topics:
+      - "Choose a tool: Lovable, Google AI Studio, Claude or Cursor"
+      - "From PRD to first prompt: screens, data, rules"
+      - Ground the prototype on your case pack documents
+      - Test against your golden dataset, then iterate
+      - Share a live link
+    skim: [Tool setup]
+    focus: [Grounding on documents, Testing what you get]
+    links:
+      - title: AI prototyping in 60 minutes for product managers
+        url: https://www.youtube.com/watch?v=ukybbuEgphI
+        type: video
+        length: "1:19:50"
+        note: Watch from 30 minutes, the build and testing part
+      - title: Lovable docs
+        url: https://docs.lovable.dev/introduction
+        type: docs
+      - title: Google AI Studio (free)
+        url: https://aistudio.google.com/
+        type: tool
+    prompt: I am a PM with no coding background. Here is my AI PRD. Turn it into a step-by-step build plan for a prototype in Lovable or Google AI Studio, one step at a time, and wait for me to finish each step before giving the next.
+    task: Build a clickable prototype of your PRD's main flow and share a live link with 2 people.
+
+  - id: noagent
+    phase: 4
+    hours: 4
+    skill: agents
+    name: "No-code agents and automations: n8n and Zapier"
+    why: Many AI products are a workflow with one or two smart steps. Build one yourself and you will scope agent features far better.
+    topics:
+      - "Triggers, steps and an AI step in the middle"
+      - "An agent with tools: look up, decide, act"
+      - Human approval before an action
+      - Logs, retries and what happens when the AI is wrong
+    skim: [Account setup]
+    focus: [Human approval step, Handling failures]
+    links:
+      - title: Build your first AI agent in 20 minutes, no coding required
+        url: https://www.youtube.com/watch?v=Jekzc6BM5_w
+        type: video
+        length: "20:56"
+      - title: Build AI workflows and agents in n8n (n8n docs)
+        url: https://docs.n8n.io/advanced-ai/
+        type: docs
+    prompt: Here is one step in my case pack users' workflow. Help me design an n8n or Zapier automation for it with one AI step and one human approval step. Ask me what should happen when the AI is unsure.
+    task: Build one working automation for your case pack, with a human approval step, and record a 1-minute demo.
+
+  - id: trustux
+    phase: 4
+    hours: 3
+    skill: pm
+    name: "AI UX: trust states, latency and hallucination disclosure"
+    why: Users forgive an AI that says "I am not sure". They do not forgive one that is confidently wrong. Design every state, not only the happy path.
+    topics:
+      - "5 trust states: success, low confidence, no answer, hallucination, fallback"
+      - "Latency: streaming, progress, and when to make users wait"
+      - "Prioritisation, placement, prominence of AI in the UI"
+      - Feedback controls users actually use
+    focus: [The 5 trust states]
+    links:
+      - title: Guidelines for human-AI interaction (Microsoft HAX)
+        url: https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/
+        type: article
+        note: Go through the 18 guidelines with your prototype open
+      - title: People + AI Guidebook (Google)
+        url: https://pair.withgoogle.com/guidebook/
+        type: docs
+    prompt: Here are screenshots of my prototype. Check them against the 18 human-AI interaction guidelines and the 5 trust states. List the 3 biggest trust problems first.
+    task: Add all 5 trust states to your prototype and test each one with a case from your golden dataset.
+
+  # ---------------- Phase 5: Strategy and pricing ----------------
+  - id: pricing
+    phase: 5
+    hours: 4
+    skill: biz
+    name: "AI pricing and unit economics: cost per query, margins and pricing models"
+    why: AI features have a cost every time someone uses them. A PM who can show cost per user and margin gets the budget; one who cannot gets the feature cut.
+    topics:
+      - "Token cost, embedding cost, inference cost: cost per query, per user, per workflow"
+      - "Unit economics: CAC, LTV, gross margin, AI cost as % of revenue"
+      - "3 AI pricing models: usage-based, seat-based, outcome-based"
+      - Fair usage limits and quotas
+    focus: [Cost per user, Pricing models]
+    links:
+      - title: Claude pricing
+        url: https://www.anthropic.com/pricing
+        type: tool
+      - title: OpenAI API pricing
+        url: https://openai.com/api/pricing/
+        type: tool
+      - title: Compare models on price (Artificial Analysis)
+        url: https://artificialanalysis.ai/
+        type: tool
+    prompt: Here is my prototype, my expected users and their usage. Help me build a cost-per-user model in a sheet, one row at a time, then compare usage-based, seat-based and outcome-based pricing for it. Make me justify every assumption.
+    task: Build a cost model for your product at 100, 1,000 and 10,000 users, and pick a pricing model with a one-paragraph rationale.
+
+  - id: strategy
+    phase: 5
+    hours: 4
+    skill: biz
+    name: "AI product strategy: moats, go-to-market and roadmaps when models keep changing"
+    why: If a new model release can copy your product overnight, you do not have a product. Learn where real moats come from and how to roadmap in a world that changes every quarter.
+    topics:
+      - "AI moats: data, workflow, feedback loops, distribution"
+      - Model commoditisation and API dependency risk
+      - "Go-to-market: product-led, sales-led, pilots to paid"
+      - Now, next, later roadmaps with model-dependent milestones
+    focus: [Where moats come from, Pilot to paid]
+    links:
+      - title: "Generative AI's act two (Sequoia)"
+        url: https://www.sequoiacap.com/article/generative-ai-act-two/
+        type: article
+      - title: Who owns the generative AI platform? (a16z)
+        url: https://a16z.com/who-owns-the-generative-ai-platform/
+        type: article
+    prompt: Here is my AI product. Play a sceptical investor. Ask me 8 questions on moats, model risk and go-to-market, one at a time, and score each answer.
+    task: Write a one-page strategy for your product with its moat, a go-to-market plan and a now, next, later roadmap.
+
+  - id: responsible
+    phase: 5
+    hours: 3
+    skill: comms
+    name: Responsible AI, the EU AI Act and stakeholder management
+    why: Legal, security, ethics and engineering all care about an AI launch. The AI PM brings them along without freezing the organisation.
+    topics:
+      - "Bias, fairness, transparency, hallucination disclosure"
+      - The EU AI Act risk tiers in plain words
+      - "A risk register: risk, likelihood, impact, mitigation, owner"
+      - Communicating AI risk to leaders without scaring them off
+    focus: [Risk register, Talking about risk]
+    links:
+      - title: EU AI Act high-level summary
+        url: https://artificialintelligenceact.eu/high-level-summary/
+        type: article
+      - title: Errors and graceful failure (People + AI Guidebook, Google)
+        url: https://pair.withgoogle.com/chapter/errors-failing/
+        type: article
+    prompt: Play my head of legal. I am launching my AI product next month. Ask me the 6 hardest questions you would ask, one at a time, and tell me after each answer whether you would approve the launch.
+    task: Write a risk register with 6 risks for your product, each with a mitigation and an owner.
+
+  # ---------------- Phase 6 (optional): Advanced ----------------
+  - id: aiorg
+    phase: 6
+    hours: 4
+    skill: biz
+    name: "Lead AI across a product line: AI strategy, ROI cases and change management"
+    why: Senior AI PMs are hired to decide where AI should go across a business, not to ship one feature. This block gives you that view.
+    topics:
+      - An AI opportunity map for a whole business unit
+      - "ROI cases leaders sign: cost, time saved, risk"
+      - Change management and AI adoption inside a company
+      - Mentoring other PMs into AI work
+    links:
+      - title: The state of AI (McKinsey)
+        url: https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai
+        type: article
+      - title: AI and the future of the product role (SVPG)
+        url: https://www.svpg.com/ai-and-the-future-of-the-product-role/
+        type: article
+    prompt: I lead product for a business unit. Help me build an AI opportunity map across its 5 main workflows and rank them for next year. Then help me write a one-page ROI case for the top one.
+    task: Build an AI opportunity map for your case pack company and a one-page ROI case for the top opportunity.
+
+  - id: platform
+    phase: 6
+    hours: 3
+    skill: agents
+    name: "Agentic products: multi-agent workflows, MCP ecosystems and autonomy"
+    why: The next wave of AI products act on their own. Senior AI PMs decide how much autonomy to give, and how to keep it safe.
+    topics:
+      - Multi-agent workflows and when they are worth it
+      - Products that expose MCP servers to other AI tools
+      - Autonomy levels, permissions and audit trails
+    links:
+      - title: Building effective agents (Anthropic)
+        url: https://www.anthropic.com/engineering/building-effective-agents
+        type: article
+      - title: Model Context Protocol docs
+        url: https://modelcontextprotocol.io
+        type: docs
+    prompt: Here is my AI product. Help me decide what it should do on its own, what needs approval, and what it should never do. Then write the permission rules as a table.
+    task: Write an autonomy and permissions table for an agent version of your product.
+
+  # ---------------- Phase 7: Interviews and job hunt ----------------
+  - id: resume
+    phase: 7
+    hours: 3
+    name: Resume and a public case study of your AI product
+    why: You now have one AI product taken from discovery to launch plan. This phase turns it into interviews.
+    topics:
+      - A one-page resume, with your AI product as the first project
+      - "One case study page: problem, users, PRD, prototype, evals, pricing, results"
+      - A LinkedIn post for every mission you shipped
+    skim: [Fancy templates]
+    focus: [One number in every bullet]
+    links:
+      - title: Resume tips and templates
+        url: https://www.youtube.com/watch?v=buQSI8NLOMw
+        type: video
+        length: "0:24:02"
+    prompt: Here is my resume and my 4 mission artefacts. Rewrite my resume as one page for an AI product manager role, with one number in each bullet. Then outline a one-page case study of my product. No buzzwords.
+    task: A one-page resume, a public case study page, and a LinkedIn post for every mission you shipped.
+
+  - id: interview
+    phase: 7
+    hours: 8
+    name: "AI PM interviews: product sense, AI case, metrics and execution"
+    why: AI PM interviews test whether you can pick the right problem, design an AI feature that fails safely, and measure it. Your missions are your best answers.
+    topics:
+      - "Product sense: design an AI feature for a given user"
+      - "AI case: when to use AI, which approach, how it fails"
+      - "Metrics: north star, quality and trust for an AI product"
+      - "Execution: a launch went wrong, what do you do?"
+      - Telling the story of your product in 5 minutes
+    focus: [AI case, Telling your product story]
+    links:
+      - title: Career guidance for AI product managers
+        url: https://www.youtube.com/watch?v=VsCsPCqeMrs
+        type: video
+        length: "1:19:56"
+      - title: 8 skills every AI PM needs to get hired in 2027
+        url: https://www.youtube.com/watch?v=mSOAIckOvy8
+        type: video
+        length: "1:16:01"
+      - title: Interview practice skill (free, for Claude)
+        url: https://github.com/codebasics/ai-pm-mission-map/tree/main/skills/interview-practice
+        type: tool
+    prompt: Act as the hiring manager for this AI PM job description. Interview me for 20 minutes, one question at a time, with one product sense, one AI case and one metrics question. Then grade me and tell me the 3 things to fix.
+    task: Answer 3 interview questions per mission out loud and record yourself once. Run 3 mock interviews with your study group or the interview practice skill.
+
+  - id: outreach
+    phase: 7
+    hours: 4
+    name: Cold messages, referrals and applications with proof
+    why: Do not wait for replies to job ads. Reach the people who hire, with your case study. Short, personal, one link, one polite follow-up. Then ask your network pool for referrals.
+    topics:
+      - "Pick 30 companies from this week's AI PM job list and find the hiring manager"
+      - "Cold message in 4 lines: who you are, why this company, the case study that proves it, a small ask"
+      - A specific subject line, not "Job application"
+      - Ask your network pool for referrals, and refer them back
+      - Follow up once after 5 to 7 days, then move on
+    links:
+      - title: This week's AI PM jobs (from the job pulse)
+        url: https://github.com/codebasics/ai-pm-mission-map/blob/main/data/ai-pm-jobs.csv
+        type: tool
+      - title: How to ace a cold email, according to hiring experts (CNBC)
+        url: https://www.cnbc.com/2023/07/03/how-to-ace-a-cold-email-according-to-hiring-experts.html
+        type: article
+      - title: AI product manager jobs on LinkedIn
+        url: https://www.linkedin.com/jobs/search/?keywords=AI%20Product%20Manager
+        type: tool
+      - title: Codebasics Discord (ask for referrals)
+        url: https://discord.gg/r42Kbuk
+        type: tool
+    prompt: Here is a job post and my case study. Write a cold message to the hiring manager in 4 short lines (who I am, why this company, my case study link, a small ask), and a 40-word LinkedIn version. Plain words, no flattery.
+    task: "This week: 10 cold messages, 3 referral requests from your network pool and 10 matched applications. Track every one."
+
+missions:
+  - code: M1
+    title: Find the AI-shaped problem
+    hook: Discovery that ends in a scored AI opportunity
+    theme: "#3B82F6"
+    thumb: discovery
+    hours: 14
+    skills: [research, pm]
+    repo: aipm-mission-1-discovery
+    scenario: "{co} wants to use AI to help its {users}, who spend hours every week on {workflow}. Leadership has 10 ideas and budget for one. Find the real problem, test whether it is AI-shaped, and recommend the one opportunity worth building."
+    youBuild: A discovery report and a scored AI opportunity statement
+    stack: [Claude, ChatGPT or Gemini, NotebookLM, Google Sheets or Excel, Miro or FigJam]
+    learn:
+      - title: AI prototyping in 60 minutes for PMs (the discovery part)
+        url: https://www.youtube.com/watch?v=ukybbuEgphI
+        type: video
+      - title: The Mom Test (Rob Fitzpatrick)
+        url: https://www.momtestbook.com/
+        type: docs
+    datasets:
+      - file: case-packs/{slug}/company.md
+        what: "{co}: the business, the team and the numbers leadership watches"
+      - file: case-packs/{slug}/interviews.md
+        what: 8 user interview notes from {users}
+      - file: case-packs/{slug}/tickets.csv
+        what: 60 real-looking {ticket}, with time spent on each
+      - file: templates/opportunity-scoring.csv
+        what: "Scoring sheet: impact, feasibility, data readiness, risk, adoption"
+    build:
+      - "Map today's journey for {workflow}, and mark the highest-effort step"
+      - Find the top 3 jobs to be done from the interview notes and tickets
+      - Run the 5-A check on 3 candidate AI opportunities
+      - Score the 3 opportunities and pick one, with the data to back it
+      - Write a one-page AI opportunity statement with the problem, users, metric and risks
+    stretch: Interview 3 real people who do similar work (friends, colleagues, LinkedIn). Show what changed in your scores.
+    interview:
+      - Walk me through how you chose this problem over the other two.
+      - Which of your 5-A answers was the closest call, and why?
+      - What would make you kill this opportunity?
+      - How did you use AI in discovery without losing the real user signal?
+    bullet: Ran discovery for {co}'s {users} (8 interviews, 60 tickets), scored 3 AI opportunities on impact, feasibility and data readiness, and picked one targeting {kpi}.
+    insight: At AtliQ, most failed AI projects solved the wrong problem. A PM who can say "this is not AI-shaped" is worth more than one who can write prompts.
+
+  - code: M2
+    title: Write the AI PRD and eval plan
+    hook: A spec engineers can build from, with evals that prove quality
+    theme: "#8B5CF6"
+    thumb: prd
+    hours: 16
+    skills: [pm, evals]
+    repo: aipm-mission-2-ai-prd
+    scenario: "Leadership at {co} approved your opportunity. Now engineering needs a spec. Write an AI PRD for it: the context pipeline, failure modes and guardrails, the metrics, and a golden dataset that defines what good looks like, grounded in {co}'s {docs}."
+    youBuild: An AI PRD, a system sketch and a 30-case golden dataset
+    stack: [AI PRD template, Google Docs or Notion, Google Sheets or Excel, Claude or ChatGPT]
+    learn:
+      - title: Errors and graceful failure (People + AI Guidebook)
+        url: https://pair.withgoogle.com/chapter/errors-failing/
+        type: article
+      - title: "AI evals: everything you need to know"
+        url: https://hamel.dev/blog/posts/evals-faq/
+        type: article
+    datasets:
+      - file: case-packs/{slug}/policy.md
+        what: "{co}'s {docs}, the source your AI must stay grounded in"
+      - file: templates/ai-prd-template.md
+        what: AI PRD template with every section a reviewer will look for
+      - file: templates/golden-dataset.csv
+        what: Golden dataset starter with 5 example rows and the columns to fill
+    build:
+      - Write the PRD problem, users, scope and what is out of scope
+      - "Design the context pipeline: inputs, sources, model, outputs, human in the loop"
+      - List 5+ failure modes with a guardrail for each
+      - "Define the north star, 3 quality metrics and 2 trust signals"
+      - Build a 30-case golden dataset from {co}'s {docs} with pass or fail rules
+    stretch: Ask an engineer friend (or Claude as one) to review the PRD. Show the questions they asked and how you changed it.
+    interview:
+      - What did your PRD say should happen when the AI is unsure?
+      - How did you pick the 30 cases in your golden dataset?
+      - Which metric would you watch in week 1 after launch, and why?
+      - What did you decide yourself, and what did you leave to engineering?
+    bullet: Wrote an AI PRD for {co} with a context pipeline, 5 failure modes and guardrails, and a 30-case golden dataset defining quality before build.
+    insight: Hiring managers ask for the PRD and the eval plan more than any other artefact. Most candidates show a PRD. Few show evals.
+
+  - code: M3
+    title: Vibe-code the prototype and run the evals
+    hook: A working AI prototype on a live link, scored before and after
+    theme: "#10B981"
+    thumb: prototype
+    hours: 18
+    skills: [proto, llm]
+    repo: aipm-mission-3-prototype
+    scenario: "Before {co} commits an engineering team, it wants to see your product work. Build a working prototype grounded in {co}'s {docs}, with all 5 trust states, run it on your golden dataset, and improve it until the score moves."
+    youBuild: A live AI prototype with an eval score, before and after
+    stack: [Lovable, Google AI Studio, Claude or Cursor, n8n or Zapier (optional), Google Sheets for the eval log]
+    learn:
+      - title: AI prototyping in 60 minutes for PMs (the build part)
+        url: https://www.youtube.com/watch?v=ukybbuEgphI
+        type: video
+      - title: Build your first AI agent in 20 minutes, no coding
+        url: https://www.youtube.com/watch?v=Jekzc6BM5_w
+        type: video
+      - title: Guidelines for human-AI interaction (Microsoft HAX)
+        url: https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/
+        type: article
+    datasets:
+      - file: case-packs/{slug}/policy.md
+        what: The documents your prototype answers from
+      - file: case-packs/{slug}/tickets.csv
+        what: Real-looking {ticket} to test it on
+      - file: templates/eval-log.csv
+        what: "Eval log: case, expected, got, pass or fail, error type, version"
+    build:
+      - Build the main flow from your PRD in a vibe coding tool, grounded on {co}'s {docs}
+      - "Add the 5 trust states: success, low confidence, no answer, hallucination, fallback"
+      - Run your 30-case golden dataset and log the score
+      - Fix the top 2 error types and run the evals again
+      - Share a live link and record a 2-minute demo
+    stretch: Add one action step with n8n or Zapier (for example, create a ticket) with a human approval before it runs.
+    interview:
+      - What was your eval score before and after, and what moved it?
+      - Show me the trust state you are proudest of, and the case that needed it.
+      - What did the prototype teach you that the PRD did not?
+      - What would an engineer need to change to take this to production?
+    bullet: Built a working AI prototype for {co} grounded in its {docs}, with 5 trust states, and raised the golden-dataset pass rate from X% to Y% in 2 iterations.
+    insight: A working link beats a deck. Teams at Swiggy and AtliQ now expect PMs to show a prototype before asking for engineering time.
+
+  - code: M4
+    title: Price it, launch it, pitch it
+    hook: Unit economics, a launch plan and a 5-minute Demo Day pitch
+    theme: "#F59E0B"
+    thumb: launch
+    hours: 14
+    skills: [biz, comms]
+    repo: aipm-mission-4-launch
+    scenario: "{co}'s leadership will decide next week whether to fund your product. Show what it costs per user, how it makes or saves money, what could go wrong, and how you will launch it. Then pitch it in 5 minutes, Demo Day style."
+    youBuild: A cost model, a launch plan, a risk register and a 5-minute pitch
+    stack: [Google Sheets or Excel, Google Slides or Claude, Loom or any screen recorder]
+    learn:
+      - title: Claude pricing
+        url: https://www.anthropic.com/pricing
+        type: tool
+      - title: "Generative AI's act two (Sequoia)"
+        url: https://www.sequoiacap.com/article/generative-ai-act-two/
+        type: article
+      - title: EU AI Act high-level summary
+        url: https://artificialintelligenceact.eu/high-level-summary/
+        type: article
+    datasets:
+      - file: case-packs/{slug}/company.md
+        what: "{co}'s numbers: users, volumes, cost of today's process"
+      - file: templates/cost-model.csv
+        what: Cost per user model at 100, 1,000 and 10,000 users
+      - file: templates/pitch-outline.md
+        what: The 5-minute Demo Day pitch outline used in the Codebasics cohort
+    build:
+      - Build the cost model and show cost per user and gross margin at 3 scales
+      - Pick a pricing model (or an internal ROI case) and justify it
+      - Write a now, next, later roadmap and a go-to-market or rollout plan
+      - Write a risk register with 6 risks, mitigations and owners
+      - Record a 5-minute pitch with a live demo of your prototype
+    stretch: Pitch it live to your study group and 1 working PM. Add their toughest question and your answer to your case study.
+    interview:
+      - What does your product cost per user, and what drives that number?
+      - Why that pricing model and not the other two?
+      - What is the biggest risk in your register, and who owns it?
+      - Give me your 60-second pitch.
+    bullet: Built the business case for {co}'s AI product (cost per user at 3 scales, pricing, rollout plan, 6-risk register) and pitched it with a live demo.
+    insight: AI PMs are paid more because they own cost and risk, not only features. This mission is what separates an AI PM from a PM who uses AI.

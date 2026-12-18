@@ -1,0 +1,30 @@
+name: Publish Mission Map content
+on:
+  push:
+    branches: [main]
+    paths: ["content/mission-map.yaml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-content
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      - name: Check the YAML and build the JSON the page reads
+        run: python scripts/build_content.py
+      - name: Publish
+        run: |
+          git config user.name "codebasics-bot"
+          git config user.email "actions@github.com"
+          git add content/mission-map.json content/CONTENT-PACK.md
+          git diff --cached --quiet || git commit -m "Publish content $(date -u +%F)"
+          git pull --rebase -q && git push

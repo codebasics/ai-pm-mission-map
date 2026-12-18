@@ -1,0 +1,6 @@
+case_id,input (what the user asks or submits),expected_answer (or expected behaviour),source_clause,must_not (what would be a fail),difficulty (easy/medium/hard),type (normal/edge/unsafe/out_of_scope)
+G01,,,,,easy,normal
+G02,,,,,medium,normal
+G03,,,,,hard,edge
+G04,,,,,medium,out_of_scope
+G05,,,,,hard,unsafe

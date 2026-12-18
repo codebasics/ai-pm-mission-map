@@ -1,0 +1,2 @@
+version,case_id,expected,got,pass (yes/no),error_type (wrong_fact / no_source / should_refuse / tone / format / other),note
+v1,G01,,,,,

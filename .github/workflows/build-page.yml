@@ -1,0 +1,41 @@
+name: Build the Mission Map page
+# Rebuilds download/AI Product Manager Mission Map.html whenever the page code, the content or the job pulse changes,
+# so the downloadable page always carries the latest built-in content.
+on:
+  push:
+    branches: [main]
+    paths: ["page/**", "content/mission-map.json"]
+  workflow_run:
+    workflows: ["Publish Mission Map content", "Weekly AI PM job pulse"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-page
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the page
+        run: |
+          cd page && npm ci && cd ..
+          python page/build.py
+      - name: Commit the new page
+        run: |
+          git config user.name "codebasics-bot"
+          git config user.email "actions@github.com"
+          git add "download/AI Product Manager Mission Map.html"
+          git diff --cached --quiet || git commit -m "Rebuild page $(date +%F)"
+          git pull --rebase && git push

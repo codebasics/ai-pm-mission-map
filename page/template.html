@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Product Manager Mission Map 2027 | Codebasics</title>
+<meta name="description" content="Your week-by-week mission map to become a job-ready AI product manager, with free resources. Learn, Do, Show, Approach. Works offline.">
+<style>
+@font-face{font-family:'Saira Condensed';font-weight:800;font-display:swap;src:url(data:font/woff2;base64,__F_SAIRA800__) format('woff2')}
+@font-face{font-family:'Saira Condensed';font-weight:700;font-display:swap;src:url(data:font/woff2;base64,__F_SAIRA700__) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:400;font-display:swap;src:url(data:font/woff2;base64,__F_MAN400__) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:600;font-display:swap;src:url(data:font/woff2;base64,__F_MAN600__) format('woff2')}
+@font-face{font-family:'Manrope';font-weight:800;font-display:swap;src:url(data:font/woff2;base64,__F_MAN800__) format('woff2')}
+:root{
+  --blue:#3B82F6;--blue-h:#2F6FE0;--purple:#6F53C1;--teal:#20C997;--orange:#FD7E15;--pink:#D63384;--lime:#D7EF3F;
+  --bg:#F7F8FC;--card:#fff;--ink:#181830;--ink2:#3F4C78;--muted:#7A80A0;--line:#E6E8F2;--sky:#EEF4FF;
+  --learn:#3B82F6;--do:#6F53C1;--show:#0E9F75;--approach:#E8710A;
+  --r:16px;--shadow:0 1px 2px rgba(24,24,48,.04),0 8px 24px rgba(24,24,48,.06);
+  --h:'Saira Condensed','Arial Narrow',sans-serif;--b:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--b);-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+svg.i{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.15em}
+h1,h2,h3{font-family:var(--h);font-weight:800;line-height:1.05;margin:0;letter-spacing:.2px}
+mark{background:linear-gradient(transparent 14%,var(--lime) 14%,var(--lime) 88%,transparent 88%);color:inherit;padding:0 .1em;border-radius:3px}
+.hide{display:none!important}
+.sp{flex:1}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+/* header */
+header.top{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header.top .wrap{display:flex;align-items:center;gap:12px;height:58px}
+header.top img{height:28px;display:block}
+.brand{font:800 18px var(--h);color:var(--ink2);letter-spacing:.3px;padding-left:12px;border-left:1px solid var(--line)}
+/* chips, buttons */
+.chip{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--sky);color:var(--blue)}
+.chip.grey{background:#F0F1F6;color:var(--ink2)}.chip.teal{background:#E3F8F1;color:#0E8F69}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:11px 16px;font:700 14px var(--b);cursor:pointer;text-decoration:none;transition:.15s}
+.btn:hover{border-color:#C9CEE3;transform:translateY(-1px)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 6px 18px rgba(59,130,246,.28)}.btn.primary:hover{background:var(--blue-h)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.big{padding:14px 22px;font-size:15.5px;border-radius:14px}
+.btn.sm{padding:7px 11px;font-size:12.5px;border-radius:10px}
+.btn.xl{background:#107C41;border-color:#107C41;color:#fff}
+.btn.busy svg{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.lnk{background:none;border:0;padding:0;color:var(--blue);font:700 13px var(--b);cursor:pointer;display:inline-flex;align-items:center;gap:5px;text-decoration:none}
+/* hero */
+.hero{padding:40px 0 10px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.hero h1{font-size:clamp(38px,6.4vw,66px);margin:12px 0 14px;max-width:860px}
+.hero .lead{font-size:clamp(16px,2vw,19px);color:var(--ink2);font-weight:600;margin:0 0 24px;max-width:680px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:st;margin-bottom:22px}
+.st{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 13px;box-shadow:var(--shadow)}
+.st .n{display:flex;align-items:center;gap:8px;font:800 22px var(--h);color:var(--c)}
+.st .n .ti{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 12%,#fff);font-size:16px}
+.st p{margin:6px 0 0;font-size:13px;color:var(--ink2);line-height:1.45}
+.st b.h{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+.st:not(:last-child)::after{content:'';position:absolute;right:-9px;top:50%;width:8px;height:2px;background:var(--line)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.stat{margin:12px 0 0;font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.stat b{color:var(--ink2)}
+/* sections */
+.sect{margin:34px 0}
+.sh{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.sh h2{font-size:clamp(28px,4vw,38px)}
+.sh p{margin:4px 0 0;color:var(--ink2);font-size:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+/* pulse */
+#pulse .card{padding:18px 20px}
+.tabs{display:inline-flex;background:#F0F1F6;border-radius:10px;padding:3px;gap:2px}
+.tabs button{border:0;background:none;font:700 12.5px var(--b);padding:6px 12px;border-radius:8px;cursor:pointer;color:var(--ink2)}
+.tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:9px 26px;margin-top:14px}
+.bar{display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:center;font-size:13.5px}
+.bar b{font-weight:700}.bar span{font-weight:800;color:var(--ink2)}
+.bar i{grid-column:1/-1;height:7px;background:#F0F1F6;border-radius:9px;overflow:hidden}
+.bar i em{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));border-radius:9px}
+.bar .in{font-size:11px;color:var(--show);font-weight:800;margin-left:6px}
+.src{margin:14px 0 0;font-size:12px;color:var(--muted)}
+/* map summary */
+.sum{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:14px 18px;margin-bottom:14px}
+.prog{flex:1;min-width:180px}
+.prog .t{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--ink2);margin-bottom:6px}
+.prog i{display:block;height:9px;border-radius:9px;background:#F0F1F6;overflow:hidden}
+.prog i em{display:block;height:100%;background:var(--show);border-radius:9px;transition:width .3s}
+/* weeks */
+.wk{display:grid;grid-template-columns:132px 1fr;gap:0;margin-bottom:12px;overflow:hidden}
+.wk.now{border-color:var(--blue);box-shadow:0 0 0 3px rgba(59,130,246,.14),var(--shadow)}
+.wk.done .wl{background:#E3F8F1}
+.wl{background:#F6F7FC;border-right:1px solid var(--line);padding:16px 14px}
+.wl .wn{font:800 30px var(--h);line-height:1}
+.wl .wd{font-size:12px;color:var(--muted);margin-top:4px;font-weight:600}
+.wl .tg{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+.wl .wp{margin-top:10px;font-size:12px;font-weight:800;color:var(--ink2)}
+.wl .chip{margin-top:8px}
+.items{list-style:none;margin:0;padding:6px 0}
+.it{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:9px 16px 9px 12px;align-items:start}
+.it+.it{border-top:1px dashed var(--line)}
+.it.sub{padding-left:28px}
+.gh{padding:12px 16px 4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line)}
+.items>.gh:first-child{border-top:0}
+.gh h4{margin:0;font:800 19px var(--h);color:var(--ink)}
+.gh .lnk{font-size:12.5px}
+.ck{width:22px;height:22px;margin-top:1px;border:2px solid #C9CEE3;border-radius:7px;display:grid;place-items:center;cursor:pointer;background:#fff;color:#fff;font-size:14px;padding:0}
+.ck.on{background:var(--show);border-color:var(--show)}
+.it .t{font-weight:700;line-height:1.4}
+.it.on .t{color:var(--muted);text-decoration:line-through;text-decoration-color:#B8BDD3}
+.it .m{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:3px;font-size:12px;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:6px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
+.c-learn{--c:var(--learn)}.c-do{--c:var(--do)}.c-show{--c:var(--show)}.c-approach{--c:var(--approach)}
+details.more{margin-top:6px}
+details.more>summary{list-style:none;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--blue);display:inline-flex;align-items:center;gap:5px}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary svg{transition:.2s}details.more[open]>summary svg{transform:rotate(180deg)}
+.dbox{margin-top:8px;padding:12px 14px;background:#F8F9FD;border:1px solid var(--line);border-radius:12px;font-size:13.5px;color:var(--ink2)}
+.dbox p{margin:0 0 8px}
+.dbox h5{margin:10px 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dbox ul{margin:0;padding-left:18px}
+.pl{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.pl>li>a{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.pl>li>a:hover{border-color:var(--blue)}
+.pl .tt{flex:1}.pl .kd{font-size:11px;color:var(--muted);font-weight:700}
+.fs{margin:8px 0;padding:8px 10px;border-radius:10px;background:#FFF8E6;font-size:12.5px;color:#7A5A00}
+.aip{margin-top:10px;padding:10px 12px;border-radius:10px;background:#F3EFFD;color:#3B2D73;font-size:13px}
+.aip .h{display:flex;align-items:center;gap:6px;font-weight:800;margin-bottom:4px}
+.aip .h .btn{margin-left:auto}
+.pre{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12.5px;max-height:220px;overflow:auto}
+/* tracker */
+#trk .card{padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+#trkBox{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#trkBox .msg{flex:1;min-width:220px;display:flex;flex-direction:column}
+#trkBox .msg span{font-size:13px;color:var(--ink2)}
+.conn{display:flex;align-items:center;gap:6px}
+.cnode{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--sky);color:var(--blue);font-size:18px}
+.cnode.xlnode{background:#E3F3EA;color:#107C41}
+.wire{display:flex;gap:3px}.wire i{width:5px;height:5px;border-radius:9px;background:#C9CEE3}.conn.on .wire i{background:#107C41}
+/* help + footer */
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.help a{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.help a .ti{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--sky);color:var(--blue);font-size:18px;flex:none}
+.help b{display:block}.help span{font-size:12.5px;color:var(--ink2)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font-size:12.5px;color:var(--muted)}
+footer p{margin:0 0 6px}
+/* customize modal */
+.ov{position:fixed;inset:0;background:rgba(24,24,48,.45);z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow:auto}
+.md{background:#fff;border-radius:20px;max-width:640px;width:100%;padding:22px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.md .hd{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.md .hd h2{font-size:30px}
+.md .x{margin-left:auto;border:0;background:#F0F1F6;width:34px;height:34px;border-radius:10px;cursor:pointer;font-size:18px;display:grid;place-items:center}
+.q{margin-top:16px}
+.q>label,.q>.ql{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
+.q small{font-weight:600;color:var(--muted);font-size:12px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:700 13px var(--b);cursor:pointer;display:inline-flex;align-items:center;gap:6px;color:var(--ink2)}
+.opt.on{border-color:var(--blue);background:var(--sky);color:var(--blue)}
+.sk{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:7px 11px;font:700 13px var(--b);cursor:pointer;display:inline-flex;align-items:center;gap:7px;color:var(--ink2)}
+.sk .d{display:inline-flex;gap:2px}.sk .d i{width:6px;height:12px;border-radius:2px;background:#E1E3EE}
+.sk.l1 .d i:nth-child(1),.sk.l2 .d i:nth-child(-n+2),.sk.l3 .d i{background:var(--blue)}
+.sk.l1,.sk.l2,.sk.l3{border-color:#BFD3FB;color:var(--ink)}
+.sk .lv{font-size:11px;color:var(--muted);font-weight:700}
+input[type=range]{width:100%;accent-color:var(--blue)}
+select,input[type=date],input[type=text]{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font:600 14px var(--b);background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.prev{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--sky);color:var(--ink2);font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center}
+.mf{display:flex;gap:10px;align-items:center;margin-top:16px;flex-wrap:wrap}
+/* hero: auto update, 4 things */
+.hero .lead{margin-bottom:18px}
+.auto{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 16px;border-color:#BFD3FB;background:linear-gradient(90deg,#F2F7FF,#fff)}
+.auto .at{display:flex;gap:12px;align-items:center;flex:1;min-width:240px}
+.auto .ai{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--blue);color:#fff;font-size:18px;flex:none}
+.auto b{display:block;font-size:15.5px}
+.auto #cLine{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+h2.four{font-size:clamp(24px,3.4vw,32px);margin:30px 0 12px;color:var(--ink)}
+h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-underline-offset:-.12em;text-decoration-skip-ink:none}
+.big4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.b4{--c:var(--blue);position:relative;border:2px solid color-mix(in srgb,var(--c) 22%,#fff);background:#fff;border-radius:18px;padding:16px 14px 14px;cursor:pointer;text-align:left;font-family:var(--b);transition:.15s;color:var(--c)}
+.b4:hover{transform:translateY(-2px);border-color:var(--c)}
+.b4 .n{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.1em}
+.b4 .w{display:block;font:800 clamp(34px,5.4vw,54px)/1 var(--h);margin-top:4px;letter-spacing:.5px}
+.b4 .ar{position:absolute;right:12px;top:12px;font-size:18px;opacity:.6;transition:.2s}
+.b4.on{background:var(--c);color:#fff;border-color:var(--c)}.b4.on .n{color:rgba(255,255,255,.8)}.b4.on .ar{transform:rotate(180deg);opacity:1}
+.spanel{margin-top:10px;padding:18px 20px;border-width:2px}
+.spanel h3{font-size:26px;color:var(--c)}
+.spanel ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)}.spanel li{margin:5px 0}
+.spanel .mini{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+.spanel .mini>a,.spanel .mini>div{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-size:13.5px}
+.spanel .mini b{display:block}.spanel .mini span{color:var(--muted);font-size:12px}
+.tap{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+/* pulse */
+.pcard{padding:18px 20px}
+.pcols{display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+.ph{font-size:20px;margin-bottom:10px;color:var(--ink2)}
+.pcols .bars{grid-template-columns:1fr;margin-top:0}
+.bar .wkb{font-size:11px;font-weight:800;color:var(--blue);margin-left:6px;cursor:pointer;background:var(--sky);border:0;border-radius:6px;padding:1px 6px;font-family:var(--b)}
+.bar .wkb.no{color:var(--muted);background:#F0F1F6;cursor:default}
+.bar .up{font-size:10.5px;font-weight:800;color:var(--orange);margin-left:5px}
+.core .bar i em{background:linear-gradient(90deg,#0E9F75,#20C997)}
+/* chapters */
+.chs{margin:4px 0 2px 2px}
+.chs>summary{list-style:none;cursor:pointer;font-size:12px;font-weight:800;color:var(--do);display:inline-flex;gap:5px;align-items:center;padding:4px 0}
+.chs>summary::-webkit-details-marker{display:none}
+.chs ol{list-style:none;margin:4px 0 6px;padding:0;display:grid;gap:3px}
+.chs li{display:grid;grid-template-columns:58px 1fr auto;gap:8px;align-items:center;font-size:12.5px;padding:4px 8px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+.chs li a{font-weight:800;color:var(--blue);text-decoration:none;font-variant-numeric:tabular-nums}
+.chs li.s{opacity:.55}.chs li.s .tt2{text-decoration:line-through}
+.chs .wt{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px;background:#E3F8F1;color:#0E8F69}
+.chs li.s .wt{background:#F0F1F6;color:var(--muted)}
+.chs .sum2{font-size:12px;color:var(--ink2);margin:2px 0 4px}
+.lnote{font-size:12px;color:var(--muted);margin:3px 0 0 4px}
+.dp{padding:18px 20px;margin-bottom:12px}.dp h3{font-size:24px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.dp>p{color:var(--ink2);margin:6px 0 10px}
+.tbl{display:grid;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tr{display:grid;grid-template-columns:1fr 1.4fr 1.2fr;gap:12px;padding:10px 12px;font-size:13.5px;color:var(--ink2)}.tr+.tr{border-top:1px solid var(--line)}
+.tr b{color:var(--ink)}.tr.th{background:#F6F7FC;font-weight:800;color:var(--ink)}.tr a{font-weight:700}
+.gh.ph2{border-top:1px solid var(--line)}.gh.ph2 h4{font-size:17px;color:var(--ink2)}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:168px;gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory}
+.sc{scroll-snap-align:start;text-decoration:none;color:var(--ink)}
+.sc .th{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,var(--blue),var(--purple));box-shadow:var(--shadow)}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.sc .ft{position:absolute;inset:auto 10px 12px;color:#fff;font:800 17px/1.15 var(--h)}
+.sc .pl2{position:absolute;z-index:2;right:8px;top:8px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:13px}
+.sc:hover .th{transform:translateY(-2px)}.sc .th{transition:.15s}
+.sc b{display:block;font-size:13px;line-height:1.35;margin-top:8px;font-weight:700}
+/* cohort */
+.coh{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 24px;border:2px solid #D8CCF5;background:linear-gradient(120deg,#F6F2FF,#fff 60%)}
+.coh h3{font-size:clamp(24px,3vw,30px)}
+.coh p{margin:6px 0 0;color:var(--ink2)}
+.coh ul{margin:10px 0 0;padding-left:18px;color:var(--ink2);font-size:14px}
+.coh .nt{font-size:12.5px;color:var(--muted);margin-top:10px}
+.coh .btn{background:var(--purple);border-color:var(--purple);color:#fff}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 16px;border-radius:12px;font-weight:700;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:760px){
+  .steps{grid-template-columns:1fr 1fr}.st:not(:last-child)::after{display:none}
+  .bars{grid-template-columns:1fr}
+  .big4{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.spanel .mini{grid-template-columns:1fr}
+  .coh{grid-template-columns:1fr}
+  .tr{grid-template-columns:1fr}.tr.th{display:none}
+  .chs li{grid-template-columns:52px 1fr auto}
+  #road .sh{align-items:flex-start}
+  .wk{grid-template-columns:1fr}
+  .wl{border-right:0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px}
+  .wl .wn{font-size:24px}.wl .wd,.wl .tg,.wl .wp,.wl .chip{margin-top:0}
+  .help{grid-template-columns:1fr}
+  #trk .card{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .brand{display:none}
+}
+@media print{header.top,.acts,#trk,.help,footer .noprint,.ck{display:none!important}details.more{display:none}.wk{break-inside:avoid;box-shadow:none}body{background:#fff}}
+
+/* ---- v8 polish: more air, less noise ---- */
+body{font-size:16px;line-height:1.6}
+.wrap{max-width:1040px;padding:0 24px}
+.card{border-color:#E9ECF3;border-radius:20px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.04)}
+.hero{padding:76px 0 8px}
+.hero h1{margin:18px 0 18px;line-height:1.02}
+.hero .lead{font-size:clamp(18px,2.2vw,22px);font-weight:500;margin:0 0 36px;color:var(--ink2)}
+.auto{padding:18px 22px;gap:20px;background:linear-gradient(90deg,#F4F8FF,#fff);border-color:#D6E3FC}
+.auto b{font-size:16px}
+.auto #cLine{font-size:13.5px;color:var(--muted);margin-top:3px}
+h2.four{margin:80px 0 22px;font-size:clamp(26px,3.6vw,36px);line-height:1.15}
+.big4{gap:14px}
+.b4{padding:22px 20px 18px;border-width:1.5px;border-radius:20px}
+.b4 .n{font-size:11.5px}
+.tap{margin:16px 0 0;font-size:13.5px}
+.sect{margin:112px 0}
+.sh{margin-bottom:26px;gap:18px}
+.sh h2{font-size:clamp(30px,4.4vw,46px);line-height:1.04}
+.sh p{font-size:16px;margin-top:10px;max-width:62ch;line-height:1.55}
+#pulse .card{padding:30px 34px}
+.pcols{gap:44px}
+.bars{gap:16px 32px}
+.bar{font-size:14.5px;gap:6px 10px}
+.bar i{height:6px}
+.src{margin-top:22px;font-size:12.5px;line-height:1.6}
+.card.sum{padding:20px 24px;margin-bottom:22px}
+.wk{grid-template-columns:150px 1fr;margin-bottom:20px}
+.wl{padding:24px 20px;background:#F8F9FC;border-right-color:#EEF0F5}
+.wl .wn{font-size:32px}
+.wl .tg{margin-top:14px}
+.wl .wp{margin-top:14px}
+.items{padding:10px 0}
+.it{padding:14px 26px 14px 18px;gap:12px}
+.it+.it{border-top:1px solid #F2F3F7}
+.it .t{font-weight:650;font-size:16px}
+.it .m{margin-top:5px;font-size:13px}
+.it .m .tag.c-learn,.it.sub .m .tag.c-do{display:none}
+details.more{margin-top:8px}
+details.more>summary{font-size:13px}
+.gh{padding:20px 26px 6px}
+.gh.ph2 .tag{display:none}
+.gh.ph2 h4{font:800 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.dp{padding:26px 28px;margin-bottom:18px}
+.coh{padding:32px 34px}
+#trk .card{padding:24px 26px}
+footer{margin-top:96px}
+.it>div{display:flex;flex-wrap:wrap;align-items:center;column-gap:16px}
+.it>div>.t{flex-basis:100%}
+.it>div>details.more{margin-top:5px}
+.it>div>details.more[open]{flex-basis:100%}
+.spanel{margin-top:14px;padding:28px 30px;border-width:1.5px}
+.spanel h3{font-size:clamp(26px,3.4vw,34px)}
+.spanel ul{margin:14px 0 0;padding-left:20px;font-size:16px}.spanel li{margin:8px 0}
+.spanel .mini{gap:10px;margin-top:20px}
+.b4.c-learn{--c:var(--learn)}.b4.c-do{--c:var(--do)}.b4.c-show{--c:var(--show)}.b4.c-approach{--c:var(--approach)}
+.rates2{display:grid;grid-template-columns:1fr;gap:0;margin-top:4px}
+.skr{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px solid #F0F2F7}
+.skr:last-child{border-bottom:0}
+.skn{font:700 14px var(--b);color:var(--ink)}
+.seg{display:inline-flex;background:#F3F5F9;border-radius:10px;padding:3px;gap:2px;flex:none}
+.seg button{border:0;background:transparent;font:700 12px var(--b);color:var(--muted);padding:6px 9px;border-radius:8px;cursor:pointer}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.seg button.on.l0{color:var(--ink2)}
+.tut{display:grid;grid-template-columns:260px 1fr;gap:26px;padding:24px;margin-bottom:16px;align-items:center}
+.tut .tv{aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#EAF1FF,#F6F0FF);display:grid;place-items:center;color:var(--blue);text-decoration:none;position:relative;overflow:hidden}
+.tut .tv img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.tut .tv .pl{position:relative;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(37,99,235,.25)}
+.tut h3{margin:0 0 4px;font-size:22px}.tut p{margin:0;color:var(--muted)}
+.tut .soon{display:inline-block;margin-top:10px;font:800 11px var(--b);letter-spacing:.08em;text-transform:uppercase;color:#B45309;background:#FFF4E5;border-radius:6px;padding:3px 8px}
+.tut ol{margin:12px 0 0;padding:0;list-style:none;columns:2;column-gap:24px}
+.tut ol li{margin:0 0 6px;break-inside:avoid;font-size:14px}
+.tut ol a{font:700 12px var(--b);color:var(--blue);margin-right:8px;text-decoration:none;background:#EEF4FF;border-radius:6px;padding:2px 6px}
+#trk .card{display:block}
+#trkView{min-width:0;margin-top:20px;border-top:1px solid #EEF0F5;padding-top:16px}
+.tvh{width:100%;display:flex;align-items:center;gap:12px;background:#F6FBF8;border:1px solid #D5EFE1;border-radius:14px;padding:12px 16px;cursor:pointer;text-align:left;font:inherit;color:var(--ink)}
+.tvh>span{flex:1;display:flex;flex-direction:column}.tvh small{color:var(--muted);font-size:13px}
+.tvh>svg:first-child{color:#10B981}.tvh>svg:last-child{transition:transform .2s}
+.tvh[aria-expanded=true]>svg:last-child{transform:rotate(180deg)}
+.tvb{margin-top:14px}
+.tvtabs{display:inline-flex;background:#F3F5F9;border-radius:10px;padding:3px;gap:2px;margin-bottom:14px}
+.tvtabs button{border:0;background:transparent;font:700 13px var(--b);color:var(--muted);padding:7px 14px;border-radius:8px;cursor:pointer}
+.tvtabs button.on{background:#fff;color:#0F7A55;box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.tvt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.tvt>div{min-width:0;background:#F4F8FF;border-radius:14px;padding:14px;text-align:center}
+.tvt b{display:block;font:800 26px var(--h);color:var(--blue)}.tvt span{font-size:12px;color:var(--muted)}
+.tvs{overflow:auto;max-height:480px;border:1px solid #EEF0F5;border-radius:12px}
+.tvs th{position:sticky;top:0;z-index:1}
+.tvs table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+.tvs th{background:#1E2A4A;color:#fff;text-align:left;font-weight:700;padding:9px 12px;white-space:nowrap}
+.tvs td{padding:9px 12px;border-top:1px solid #F0F2F7;white-space:nowrap}
+.tvs td:first-child{white-space:normal;font-weight:600}
+.tvs tr.cur td{background:#FFFBEA}.tvs td small{font:800 10px var(--b);color:#B45309;text-transform:uppercase;margin-left:4px}
+.pb{display:inline-block;width:70px;height:6px;background:#EEF0F5;border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}.pb i{display:block;height:100%;background:#10B981}
+.stt{font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px;background:#F1F3F7;color:var(--muted)}
+.stt.ok{background:#E7F8EF;color:#15803D}.stt.bad{background:#FDECEC;color:#B42318}
+.tvn{margin:12px 0 0;font-size:14px}.tvn b{color:var(--ink);margin-right:6px}
+.tvf{margin:12px 0 0;font-size:12.5px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.tvh em{font:700 13px var(--b);font-style:normal;color:#0F7A55;white-space:nowrap}
+.tvm{color:var(--muted);font-size:12.5px;font-weight:500}
+.tvsel{font:700 12.5px var(--b);border:1px solid #E3E7EF;border-radius:8px;padding:5px 26px 5px 9px;background:#fff;color:var(--ink2);cursor:pointer}
+.tvsel.done{background:#E7F8EF;border-color:#BFE8D2;color:#15803D}.tvsel.prog{background:#EEF4FF;border-color:#CFE0FD;color:var(--blue)}
+.tvx,.tvl{border:0;background:none;padding:0;font:inherit;font-weight:650;color:var(--ink);cursor:pointer;text-align:left;display:inline-flex;align-items:center;gap:6px}
+.tvl:hover,.tvx:hover{color:var(--blue)}
+.tvx svg{width:16px;height:16px;transition:transform .2s;transform:rotate(-90deg);flex:none}.tvx[aria-expanded=true] svg{transform:none}
+.tvs tr.gr.open td{background:#F8FAFF}
+.tvs tr.sub td{background:#FCFDFF;padding-top:7px;padding-bottom:7px}
+.tvs tr.sub td:first-child{padding-left:34px;font-weight:500}
+.tvtask{display:flex;gap:10px;align-items:center;white-space:normal}
+.tvs .ck{flex:none;margin:0}
+.tvn{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tvd{width:150px;max-width:100%;font:600 12.5px var(--b);border:1px solid #E3E7EF;border-radius:8px;padding:4px 6px;color:var(--ink2);background:#fff}
+.tvtabs.sm{margin-bottom:10px}.tvtabs.sm button{padding:5px 11px;font-size:12.5px}.tvtabs button span{opacity:.6;margin-left:3px}
+.tvs td:nth-child(2){white-space:normal}
+#pPreview small{display:block;font-weight:600;color:var(--muted);margin-top:3px}
+#pPreview small em{font-style:normal;color:#0F7A55}
+#pPreview.flash{animation:pvf .7s ease}
+@keyframes pvf{0%{background:#DCFCE7;transform:scale(1.01)}100%{background:#EEF4FF;transform:none}}
+.skn small{display:block;font:600 11.5px var(--b);margin-top:1px}.skn small.sv{color:#0F7A55}.skn small.sv0{color:var(--muted)}
+.mstick{position:sticky;bottom:-4vh;z-index:2;background:#fff;margin:16px -22px -18px;padding:12px 22px 16px;border-top:1px solid #EEF0F5;border-radius:0 0 20px 20px;box-shadow:0 -10px 24px rgba(16,24,40,.07)}
+.mstick .prev{margin-top:0}.mstick .mf{margin-top:12px}
+@media (max-width:760px){
+  .wrap{padding:0 20px}
+  .hero{padding:44px 0 4px}
+  .hero .lead{margin-bottom:26px}
+  h2.four{margin-top:56px}
+  .sect{margin:76px 0}
+  #pulse .card{padding:22px 20px}
+  .wk{grid-template-columns:1fr}
+  .wl{padding:18px 18px 14px}
+  .it{padding:14px 18px 14px 12px}
+  .gh{padding:18px 18px 4px}
+  .dp,.coh{padding:22px 20px}
+  .spanel{padding:22px 20px}
+  .skr{flex-direction:column;align-items:stretch;gap:6px;padding:10px 0}
+  .seg{display:grid;grid-template-columns:repeat(4,1fr)}
+  .seg button{padding:7px 2px;font-size:11.5px}
+  .tut{grid-template-columns:1fr;padding:18px}
+  .tut ol{columns:1}
+  .tvt{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="data:image/png;base64,__LOGO__" alt="Codebasics">
+  <span class="brand">AI Product Manager Mission Map</span>
+  <span class="sp"></span>
+  <span id="trkChip"></span>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><span data-i="route"></span>Mission Map 2027 · AI Product Manager</span>
+    <h1>Your mission map to become a job-ready <mark>AI product manager</mark></h1>
+    <p class="lead">Week by week, with free resources.</p>
+    <div class="auto card">
+      <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>The first mission map that updates automatically every week.</b><span id="cLine"></span></div></div>
+      <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Sync with GitHub</span></button>
+    </div>
+    <h2 class="four">The market is competitive.<br>Do <u>4 things at once</u>.</h2>
+    <div class="big4" id="big4" role="tablist"></div>
+    <div class="card spanel hide" id="stepPanel" role="tabpanel"></div>
+    <p class="tap" id="tapHint">Tap one to see how.</p>
+  </section>
+
+  <section class="sect hide" id="pulse">
+    <div class="sh"><div><h2 id="pulseH">What the latest AI product manager jobs ask for</h2><p id="pulseLede"></p></div><span class="sp"></span>
+      <div class="tabs" id="pulseTabs"></div></div>
+    <div class="card pcard"><div class="pcols"><div><h3 class="ph">Tech skills</h3><div class="bars" id="pulseTech"></div></div><div><h3 class="ph">Core skills</h3><div class="bars" id="pulseCore"></div></div></div>
+      <div class="row" style="margin-top:12px"><button class="btn sm" id="pulseMore"></button><span class="sp"></span></div>
+      <p class="src" id="pulseSrc"></p></div>
+  </section>
+
+  <section class="sect" id="road">
+    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customize</button></div>
+    <div class="card sum" id="sum"></div>
+    <div id="weeks"></div>
+  </section>
+
+  <section class="sect" id="deeper"></section>
+
+  <section class="sect" id="shorts"></section>
+
+  <section class="sect" id="cohort"></section>
+
+  <section class="sect" id="trk">
+    <div class="sh"><div><h2>Track your progress</h2><p>Edit everything here. Connect your Excel file and every change saves into it. No login.</p></div></div>
+    <div class="card"><div id="trkBox"></div><div id="trkView" class="hide"></div></div>
+    <input type="file" id="trkFile" accept=".xlsx" class="hide">
+  </section>
+
+  <section class="sect">
+    <div class="sh"><div><h2>Stuck? Get help</h2><p>Use these AI skills, or watch the tutorial.</p></div></div>
+    <div class="card tut" id="tut"></div>
+    <div class="help">
+      <a class="card" data-skills="mission-map-tutor" href="#"><span class="ti"><span data-i="wand-sparkles"></span></span><div><b>AI tutor for this map</b><span>A free Claude skill that teaches each block and checks your work.</span></div></a>
+      <a class="card" data-skills="interview-practice" href="#"><span class="ti"><span data-i="mic"></span></span><div><b>Interview practice</b><span>Mock AI PM interviews on your own product, with honest grading.</span></div></a>
+      <a class="card" id="discordA" href="#" target="_blank" rel="noopener"><span class="ti"><span data-i="messages-square"></span></span><div><b>Ask the community</b><span>Free Codebasics Discord. Share your missions, ask doubts.</span></div></a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Honest note:</b> no course or map can guarantee a job. This one helps you build real skills and proof of work. The job hunt is yours, and we have tried to make it easier.</p>
+  <p id="bootLine"></p>
+  <p class="noprint">Version <span id="ver"></span> · Saved in this browser only · <button class="lnk" id="printBtn">Print</button> · <button class="lnk" id="resetBtn">Reset</button></p>
+</div></footer>
+
+<div class="ov hide" id="cust" role="dialog" aria-modal="true" aria-labelledby="custH">
+  <div class="md">
+    <div class="hd"><h2 id="custH">Customize your map</h2><button class="x" id="custX" aria-label="Close"><span data-i="x"></span></button></div>
+    <p style="margin:0;color:var(--ink2);font-size:14px">Answer a few questions. We skip what you know and fit the weeks to your time.</p>
+    <div class="q"><span class="ql">1. Where are you starting from? <small>Product managers skim Discovery and get Advanced AI product management. Engineers skim AI foundations.</small></span><div class="opts" id="qStage"></div></div>
+    <div class="q" id="qTargetW"><span class="ql">2. Which companies are you targeting? <small id="qTargetWhy"></small></span><div class="opts" id="qTarget"></div></div>
+    <div class="q"><span class="ql">2. What do you already know? <small>Pick your level for each skill.</small></span><div class="rates2" id="rates"></div></div>
+    <div class="q"><label for="pHours">3. Hours you can give each week: <span id="pHoursV"></span></label><input type="range" id="pHours" min="5" max="40" step="1"></div>
+    <div class="two">
+      <div class="q"><label for="pDomain">4. Industry for your case pack</label><select id="pDomain"></select></div>
+      <div class="q"><label for="pStart">5. Start date</label><input type="date" id="pStart"></div>
+    </div>
+    <div class="q"><label for="pName">Your name <small>(optional, goes into your Excel tracker)</small></label><input type="text" id="pName" placeholder="Your name"></div>
+    <div class="mstick"><div class="prev" id="pPreview" aria-live="polite"></div>
+    <div class="mf"><button class="btn primary big" id="go"><span data-i="route"></span>Show my map</button><span class="sp"></span><button class="lnk" id="defBtn">Back to the default map</button></div></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/*__ICONS__*/
+</script>
+<script>
+/*__CONTENT__*/
+</script>
+<script>
+const BUILTIN=/*__BUILTIN__*/null;
+const BUILTIN_PULSE=/*__PULSE__*/null;
+</script>
+<script>
+/*__EXCELJS__*/
+</script>
+<script>
+/*__TRACKER__*/
+</script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+const KEY='cb-aipm-mission-map-v1',CKEY='cb-aipm-content',PKEY='cb-aipm-pulse';
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const todayISO=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
+const fmtDate=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const fmtShort=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+const addDays=(iso,n)=>{const d=new Date(iso+'T00:00:00');d.setDate(d.getDate()+Math.round(n));return d};
+const fill=(s,d,slug)=>String(s).replace(/\{(\w+)\}/g,(m,k)=>k==='slug'?slug:(d[k]!=null?d[k]:m));
+const ic=(n,cls)=>{const p=ICONS[n];if(!p)return'';if(n==='github')return `<svg class="i ${cls||''}" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>`;return `<svg class="i ${cls||''}" viewBox="0 0 24 24">${p}</svg>`};
+const paintIcons=root=>(root||document).querySelectorAll('[data-i]').forEach(el=>{if(!el.firstChild)el.innerHTML=ic(el.dataset.i)});
+const KIND={video:['circle-play','Video'],course:['graduation-cap','Course'],docs:['file-text','Read'],article:['file-text','Read'],tool:['wrench','Practice']};
+const isExt=u=>{try{const h=new URL(u).hostname.replace(/^www\./,'');return !/(^|\.)(youtube\.com|youtu\.be|codebasics\.io|bit\.ly)$/.test(h)&&!/github\.com\/codebasics/.test(u)}catch(e){return false}};
+const hms=t=>{t=Math.max(0,Math.round(t));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),x=t%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`};
+const dur=t=>{const h=Math.floor(t/3600),m=Math.round(t%3600/60);return h?`${h}h ${String(m).padStart(2,'0')}m`:`${m} min`};
+const tsUrl=(u,t)=>u+(u.includes('?')?'&':'?')+'t='+t+'s';
+function chapters(l,f){const x=l[3]||{},C=x.chapters||[];if(!C.length)return '';
+  const end=x.until_s||x.len_s||0,lvlOf=c=>S.skills[c.skill||(f&&f.skill)]||0;let w=0,all=0;
+  const rows=C.map((c,i)=>{const nx=i+1<C.length?C[i+1].t:end,d=Math.max(0,(nx||c.t)-c.t),sk=!!(c.skip_if&&lvlOf(c)>=c.skip_if);all+=d;if(!sk)w+=d;
+    return `<li class="${sk?'s':'w'}"><a href="${esc(tsUrl(l[1],c.t))}" target="_blank" rel="noopener">${hms(c.t)}</a><span class="tt2">${esc(c.title)}</span><span class="wt">${sk?'Skip':'Watch'}</span></li>`}).join('');
+  const sum=!S.generated?`Customize your map to see which parts you can skip.${all?' Total '+dur(all)+'.':''}`:(w<all?`Watch ${dur(w)} of ${dur(all)}. Skip the rest, you know it.`:`Watch all ${dur(all)}.`);
+  return `<details class="chs"${S.generated?' open':''}><summary>${ic('list-checks')}Chapters: what to watch, what to skip ${ic('chevron-down')}</summary><p class="sum2">${sum}</p><ol>${rows}</ol></details>`}
+const plist=(links,f)=>`<ol class="pl">${(links||[]).map(l=>{const k=KIND[l[2]]||KIND.docs,x=l[3]||{};return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}${x.length?' · '+esc(x.length):''}</span>${ic('arrow-up-right')}</a>${x.note?`<div class="lnote">${esc(x.note)}</div>`:''}${chapters(l,f)}</li>`}).join('')}</ol>`;
+const LEVELS=['None','Basic','Intermediate','Expert'];
+const STEPS={learn:['Learn','book-open','Free courses and videos. Only what the job needs. AI is your tutor.'],do:['Do','hammer','4 missions on one AI product, with a case pack for your industry.'],show:['Show','megaphone','Publish a case study, post on LinkedIn, record a 2-minute demo.'],approach:['Approach','send','Resume, referrals, interview practice. Apply with proof.']};
+const STAGES=[['pm','Product manager','briefcase'],['proj','Project or program manager','list-checks'],['ba','Business analyst or consultant','chart-column'],['tech','Engineer or data professional','code-xml'],['fresher','Student or fresher','graduation-cap'],['break','Career break','coffee']];
+let CONTENT={version:CONFIG.version,updated:'',source:'built-in'};
+let S={skills:{},prefs:{name:'',stage:'pm',domain:'retail',hours:15,start:todayISO()},progress:{},generated:false,profile:null};
+let REGION='all';
+function load(){try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);S=Object.assign(S,o);S.prefs=Object.assign({},S.prefs,o.prefs||{})}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof scheduleWrite==='function')scheduleWrite();if(typeof renderTrkView==='function')renderTrkView()}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),2600)}
+const dom=()=>DOMAINS[S.prefs.domain]||DOMAINS.retail;
+const done=k=>!!S.progress[k];
+
+/* ---------------- PLAN ENGINE ---------------- */
+let PHASES=[],AUDIENCE=null,SPECS=[],SHORTS=null,DSA=null,TUT=null;
+const PH=g=>PHASES.find(p=>p.id===g)||{};
+const isExp=()=>['pm','proj'].includes(S.prefs.stage);
+const inPlan=g=>!PH(g).optional||isExp();
+const forMe=f=>!f.forStages||f.forStages.includes(S.prefs.stage||'pm');
+function dsaHours(id){if(!DSA)return 0;const o=(DSA.options||[]).find(x=>x.id===(id||S.prefs.target||DSA.default))||(DSA.options||[])[0];if(!o)return 0;
+  const lv=S.skills.dsa||0,h=lv>=3?0:lv===2?o.hours/2:lv===1?o.hours*.75:o.hours;
+  return Math.min(h,Math.max(.5,Math.round((S.prefs.hours||15)*.2*2)/2))}
+function buildPlan(){
+  const P=S.prefs,d=dom(),slug=P.domain,stage=P.stage||'pm',pro=isExp();
+  const funds=FUND.map(f=>{const lvl=f.skill?(S.skills[f.skill]||0):0;let st='must',h=f.hours;
+    if(!inPlan(f.gate)||!forMe(f)){st='optional';h=0}
+    else if(f.skill&&lvl>=3){st='skip';h=0}else if(f.skill&&lvl===2){st='refresh';h=Math.ceil(f.hours*.25)}else if(f.skill&&lvl===1){st='refresh';h=Math.ceil(f.hours*.5)}
+    else if((PH(f.gate).skimFor||[]).includes(stage)){st='refresh';h=Math.ceil(f.hours*.5)}
+    return Object.assign({},f,{st,h,lvl})});
+  const ms=MISSIONS.map(m=>{const lv=m.skills.map(k=>S.skills[k]||0),avg=lv.length?lv.reduce((a,b)=>a+b,0)/lv.length:0,fast=avg>=2;
+    return Object.assign({},m,{fast,h:Math.round(m.hours*(avg>=2.75?.6:fast?.75:1)),sc:fill(m.scenario,d,slug),bl:fill(m.bullet,d,slug),bd:m.build.map(b=>fill(b,d,slug)),ds:m.datasets.map(x=>[fill(x[0],d,slug),fill(x[1],d,slug)])})});
+  const dh=dsaHours(),hpw=Math.max(1,P.hours-dh),blocks=[];let cur=0;
+  const camp=g=>{const h=funds.filter(f=>f.gate===g&&f.st!=='optional').reduce((a,f)=>a+f.h,0);if(h>0){blocks.push({label:CAMPS[g],w:h/hpw,s:cur,h,kind:'fund',ref:g});cur+=h/hpw}};
+  PHASES.forEach(p=>{if(!inPlan(p.id))return;camp(p.id);const m=p.mission&&ms.find(x=>x.code===p.mission);
+    if(m){m.s=cur;m.w=m.h/hpw;blocks.push({label:'Mission '+m.n+': '+m.title,w:m.w,s:cur,h:m.h,kind:'mission',ref:m.code});cur+=m.w}});
+  if(dh>0){const W=Math.max(1,Math.ceil(cur-1e-6)),pt=DSA.patterns||[];
+    for(let n=1;n<=W;n++){const pat=pt[Math.min(n-1,pt.length-1)]||'Mixed practice';
+      funds.push({id:'dsa-w'+n,name:'DSA practice: '+pat,gate:'dsa',hours:dh,h:dh,st:'must',lvl:S.skills.dsa||0,skill:'dsa',wk:n,
+        why:DSA.why||'',topics:[pat],skim:[],focus:[],prompt:(DSA.prompt||'').replace('{pattern}',pat.toLowerCase()),
+        task:`Solve ${dh>=4?'10 to 12':'5 to 6'} ${pat.toLowerCase()} problems. Explain each approach out loud before you code. ${DSA.goal||''}`,links:(DSA.links||[]).map(lk)})}}
+  return {funds,ms,blocks,weeks:cur,dh,fh:funds.reduce((a,f)=>a+f.h,0),mh:ms.reduce((a,m)=>a+m.h,0)};
+}
+const SHIP=['Add every artefact to your public case study page (Notion, Google Docs or GitHub)','Write a 3-line summary at the top that a hiring manager can read in 30 seconds'];
+const SHOW=['Post it on LinkedIn with a 2-minute demo or walkthrough. Tag Codebasics','Record a 2 to 5 minute walkthrough and pin it in your case study'];
+const PROVE=['Answer the interview questions out loud and record yourself once','Add the resume bullet to your resume and LinkedIn'];
+const mKeys=m=>[...m.bd.map((_,i)=>m.code+':b'+i),...['s0','s1','w0','w1','p0','p1'].map(x=>m.code+':'+x)];
+function taskText(m,k){const s=k.split(':')[1],i=+s.slice(1);return s[0]==='b'?m.bd[i]:s[0]==='s'?SHIP[i]:s[0]==='w'?SHOW[i]:PROVE[i]}
+function weekPlan(){
+  const pl=buildPlan(),hpw=Math.max(1,S.prefs.hours-pl.dh),items=[];
+  pl.blocks.forEach(b=>{
+    if(b.kind==='fund'){pl.funds.filter(f=>f.gate===b.ref&&f.st!=='skip'&&f.st!=='optional').forEach(f=>items.push({k:'f:'+f.id,step:(f.step||PH(f.gate).step)==='approach'?'approach':'learn',h:f.h,f}))}
+    else{const m=pl.ms.find(x=>x.code===b.ref),nb=m.bd.length;
+      m.bd.forEach((t,i)=>items.push({k:m.code+':b'+i,step:'do',h:m.h*.75/nb,m,t}));
+      ['s0','s1','w0','w1'].forEach(x=>items.push({k:m.code+':'+x,step:'show',h:m.h*.17/4,m,t:taskText(m,m.code+':'+x)}));
+      ['p0','p1'].forEach(x=>items.push({k:m.code+':'+x,step:'approach',h:m.h*.08/2,m,t:taskText(m,m.code+':'+x)}))}
+  });
+  let cum=0;items.forEach(it=>{it.s=cum/hpw;cum+=it.h;it.e=cum/hpw;it.wk=Math.floor(it.s+1e-6)+1;it.last=Math.max(it.wk,Math.ceil(it.e-1e-6))});
+  const W=Math.max(1,Math.ceil(cum/hpw-1e-6)),weeks=[];
+  pl.funds.filter(f=>f.gate==='dsa').forEach(f=>{if(f.wk<=W)items.push({k:'f:'+f.id,step:'learn',h:f.h,f,wk:f.wk,last:f.wk,s:f.wk-1,e:f.wk});else f.st='skip'});cum+=pl.dh*W;
+  for(let n=1;n<=W;n++)weeks.push({n,items:items.filter(it=>it.wk===n),cont:items.filter(it=>it.wk<n&&it.last>=n&&!it.m)});
+  return {pl,items,weeks,W,hours:cum};
+}
+
+/* ---------------- RENDER ---------------- */
+let STEPTXT={},COHORT=null,SKILLMAP={},OPENSTEP=null;
+function renderSteps(){
+  const wp=weekPlan(),hs={learn:0,do:0,show:0,approach:0};wp.items.forEach(it=>hs[it.step]+=it.h);
+  $('#big4').innerHTML=Object.entries(STEPS).map(([k,s],i)=>`<button class="b4 c-${k} ${OPENSTEP===k?'on':''}" data-s="${k}" role="tab" aria-selected="${OPENSTEP===k}"><span class="n">${i+1} · ${Math.round(hs[k])} HOURS</span><span class="w">${s[0]}</span><span class="ar">${ic('chevron-down')}</span></button>`).join('');
+  $$('#big4 .b4').forEach(b=>b.onclick=()=>{OPENSTEP=OPENSTEP===b.dataset.s?null:b.dataset.s;renderSteps()});
+  const pn=$('#stepPanel');$('#tapHint').classList.toggle('hide',!!OPENSTEP);
+  if(!OPENSTEP){pn.classList.add('hide');return}
+  const k=OPENSTEP,t=STEPTXT[k]||{},s=STEPS[k];pn.className='card spanel c-'+k;pn.style.borderColor='color-mix(in srgb,var(--c) 35%,#fff)';
+  let extra='';
+  if(k==='learn'&&MARKET){const T=(MARKET.tech||(MARKET.skills||[]).filter(x=>!CORE_NAMES.includes(x[0]))).slice(0,4);extra=`<div class="mini">${T.map(x=>`<div>${ic('trending-up')}<div><b>${esc(x[0])}</b><span>${Math.round(x[1])}% of the latest job posts</span></div></div>`).join('')}</div><p class="tap"><button class="lnk" data-go="pulse">See all skills from the latest ${MARKET.jobs||''} job posts ${ic('arrow-right')}</button></p>`}
+  if(k==='do'){const pl=buildPlan();extra=`<div class="mini">${pl.ms.map(m=>`<a href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}<div><b>Mission ${m.n}: ${esc(m.title)}</b><span>${esc(m.hook)}</span></div></a>`).join('')}</div>`}
+  if(k==='approach'){extra=`<p class="tap">Your Approach weeks have message templates, a cold call script and AI prompts for each step.</p>`}
+  pn.innerHTML=`<h3>${ic(s[1])} ${esc(t.line||s[0])}</h3><ul>${(t.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${extra}`;
+  pn.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth'}));
+}
+function cLine(){
+  const live=CONTENT.source==='github',when=CONTENT.updated||CONTENT.version,M=MARKET;
+  $('#cLine').innerHTML=`${M&&M.jobs?`Built from ${Number(M.jobs).toLocaleString('en-IN')} new AI PM job posts. `:''}${live?`Updated ${esc(when)}.`:`Last updated ${esc(when)}.`}`;
+}
+function renderCStatus(state){const b=$('#cStatus');if(!b)return;b.classList.toggle('busy',state==='busy');
+  b.querySelector('.t').textContent=state==='busy'?'Syncing…':'Sync with GitHub';
+  b.querySelector('svg').outerHTML=ic(state==='busy'?'refresh-cw':'github');cLine()}
+function renderDeeper(){const el=$('#deeper');let h='';
+  const notMine=FUND.filter(f=>inPlan(f.gate)&&!forMe(f));
+  if(notMine.length)h+=`<div class="card dp"><h3>Product management basics <span class="chip grey">Optional for you</span></h3><p>You likely know these from work. Skim them if an interviewer could ask.</p>${notMine.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`;
+  const adv=PHASES.filter(p=>p.optional&&!inPlan(p.id));
+  adv.forEach(p=>{const bs=FUND.filter(f=>f.gate===p.id);h+=`<div class="card dp"><h3>${esc(p.name)} <span class="chip grey">Optional for you</span></h3><p>${esc(p.note||'')} It is in your plan if you pick Product manager or Project or program manager in Customize.</p>${bs.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Build</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`});
+  if(SPECS.length)h+=`<div class="card dp"><h3>Optional specializations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
+  if(AUDIENCE)h+=`<div class="card dp"><h3>Where you start changes the map</h3><p>${esc(AUDIENCE.intro)}</p><div class="tbl"><div class="tr th"><b>You are</b><span>Go deep on</span><span>Can go lighter on</span></div>${AUDIENCE.rows.map(r=>`<div class="tr"><b>${esc(r.who)}</b><span>${esc(r.deep)}</span><span>${esc(r.light)}</span></div>`).join('')}</div><p class="tap">${esc(AUDIENCE.tip||'')}</p></div>`;
+  el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, when you want more.</p></div></div>${h}`:'';paintIcons(el)}
+function renderTut(){const T=TUT||{},el=$('#tut');if(!el)return;
+  const id=T.video_id,u=id?`https://www.youtube.com/watch?v=${id}`:'',chs=T.chapters||[];
+  const toS=x=>String(x).split(':').reduce((a,b)=>a*60+(+b),0);
+  el.innerHTML=`${id?`<a class="tv" href="${u}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="pl">${ic('play')}</span></a>`:`<div class="tv"><span class="pl">${ic('play')}</span></div>`}
+  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customize your map, use the free resources, run the missions and track your progress.')}</p>
+  ${id?(chs.length?`<ol>${chs.map(c=>`<li><a href="${u}&t=${toS(c.at)}s" target="_blank" rel="noopener">${esc(c.at)}</a>${esc(c.title)}</li>`).join('')}</ol>`:''):`<span class="soon">Video coming soon</span>`}</div>`}
+function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
+  if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
+  el.innerHTML=`<div class="sh"><div><h2>${esc(S2.title||'Career guidance in 60 seconds')}</h2><p>${esc(S2.text||'')}</p></div><span class="sp"></span>${S2.channel?`<a class="btn sm" href="${esc(S2.channel)}" target="_blank" rel="noopener">${ic('circle-play')}All Shorts</a>`:''}</div>
+  <div class="shelf">${it.map(x=>`<a class="sc" href="https://www.youtube.com/shorts/${esc(x.id)}" target="_blank" rel="noopener" title="${esc(x.title)}"><span class="th"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg" onerror="this.remove()"><span class="pl2">${ic('play')}</span><span class="ft">${esc(x.title)}</span></span><b>${esc(x.title)}</b></a>`).join('')}</div>`;
+  paintIcons(el)}
+function renderCohort(){const c=COHORT,el=$('#cohort');if(!c||!c.url){el.classList.add('hide');return}el.classList.remove('hide');
+  el.innerHTML=`<div class="card coh"><div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><ul>${(c.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${c.note?`<p class="nt">${esc(c.note)}</p>`:''}</div><a class="btn big" href="${esc(c.url)}" target="_blank" rel="noopener">${ic('users')}${esc(c.button||'Join the waitlist')}</a></div>`}
+const itemDetail=it=>{
+  if(it.f){const f=it.f,sk=(f.skim||[]).join(', '),fo=(f.focus||[]).join(', ');
+    const fs=f.lvl===1&&fo?`<div class="fs"><b>You know the basics.</b> ${sk?'Skip: '+esc(sk)+'. ':''}Focus on: ${esc(fo)}.</div>`:f.lvl===2&&fo?`<div class="fs"><b>Quick refresh.</b> Only check: ${esc(fo)}.</div>`:(sk&&fo?`<div class="fs"><b>Know some of this?</b> Skip: ${esc(sk)}. Focus on: ${esc(fo)}.</div>`:'');
+    return `<details class="more"><summary>Resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
+  const m=it.m,x=it.k.split(':')[1];
+  if(x==='w0')return `<details class="more"><summary>LinkedIn post template ${ic('chevron-down')}</summary><div class="dbox"><div class="pre">${esc(post(m))}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-copy="post:${m.code}">${ic('copy')}Copy post</button></div></div></details>`;
+  if(x==='p0')return `<details class="more"><summary>Interview questions ${ic('chevron-down')}</summary><div class="dbox"><ul>${m.interview.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div></details>`;
+  if(x==='p1')return `<details class="more"><summary>Resume bullet ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(m.bl)}</p><button class="btn sm" data-copy="bul:${m.code}">${ic('copy')}Copy bullet</button></div></details>`;
+  return '';
+};
+const missionHead=(m,first)=>`<li class="gh"><span class="tag c-do">${ic('hammer')}Build · Mission ${m.n}</span><h4>${esc(m.title)}${first?'':' (continued)'}</h4><span class="sp"></span><a class="lnk" href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}Mission kit</a>
+  ${first?`<div style="flex-basis:100%"><details class="more"><summary>The brief, case pack and tools ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(m.sc)}</p><h5>You build</h5><p>${esc(m.youBuild)}</p><h5>In the kit</h5><ul>${m.ds.map(d=>`<li><b>${esc(d[0])}</b>: ${esc(d[1])}</li>`).join('')}</ul><h5>Tools</h5><p>${esc(m.stack.join(', '))}</p><h5>Learn as you build</h5>${plist(m.learn,null)}${m.stretch?`<h5>Stretch goal</h5><p>${esc(m.stretch)}</p>`:''}</div></details></div>`:''}</li>`;
+const itemRow=it=>{const on=done(it.k),s=STEPS[it.step],multi=it.last>it.wk,h=it.h<1?'under 1 h':'about '+Math.round(it.h)+' h';
+  const title=it.f?esc(it.f.name.replace(/^AI Literacy: /,'')):esc(it.t);
+  return `<li class="it ${it.m?'sub':''} ${on?'on':''}"><button class="ck ${on?'on':''}" data-k="${esc(it.k)}" aria-pressed="${on}" aria-label="Mark done: ${title}">${on?ic('check'):''}</button><div><div class="t">${title}</div><div class="m"><span class="tag c-${it.step}">${s[0]}</span><span>${h}${multi?`, runs into week ${it.last}`:''}</span></div>${itemDetail(it)}</div></li>`};
+function renderPlan(scroll){
+  const wp=weekPlan(),st=S.prefs.start||todayISO(),now=new Date(),cur=Math.floor((now-addDays(st,0))/(7*864e5))+1;
+  const all=wp.items,dn=all.filter(it=>done(it.k)).length,pct=all.length?Math.round(dn/all.length*100):0;
+  const end=addDays(st,wp.W*7-1),P=S.prefs;
+  $('#roadH').textContent=`Your ${wp.W}-week map`;
+  $('#roadP').innerHTML=S.generated?`Built for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])} · ${P.hours} hours a week · ${esc(dom().label)} case pack.`:`${P.hours} hours a week, set for a working product manager. <button class="lnk" data-cust>Customize</button> to fit it to your role and skip what you know.`;
+  $('#sum').innerHTML=`<div class="prog"><div class="t"><span>${dn} of ${all.length} tasks done</span><span>${pct}%</span></div><i><em style="width:${pct}%"></em></i></div><span class="chip grey">${ic('calendar-days')}${fmtShort(addDays(st,0))} to ${fmtDate(end)}</span><span class="chip grey">${ic('clock')}${Math.round(wp.hours)} hours</span>`;
+  const used=new Set();
+  $('#weeks').innerHTML=wp.weeks.map(w=>{
+    const ws=addDays(st,(w.n-1)*7),we=addDays(st,w.n*7-1);let html='',lastM=null;
+    w.cont.forEach(it=>{html+=`<li class="it"><span></span><div><div class="t" style="color:var(--muted)">Keep going: ${esc(it.f.name.replace(/^AI Literacy: /,''))}</div><div class="m"><span class="tag c-${it.step}">${STEPS[it.step][0]}</span><span>continued from week ${it.wk}</span></div></div></li>`});
+    w.items.forEach(it=>{if(it.m){if(lastM!==it.m.code){html+=missionHead(it.m,!used.has(it.m.code));used.add(it.m.code);lastM=it.m.code}}else{const ph=it.f.gate==='dsa'?{short:'DSA',name:'Weekly DSA practice'}:PH(it.f.gate);if(lastM!=='p'+it.f.gate){html+=`<li class="gh ph2"><span class="tag c-${it.step}">${ic(it.step==='approach'?'send':it.f.gate==='dsa'?'brain':'book-open')}${esc(ph.short||'')}</span><h4>${esc(ph.name||'')}</h4></li>`}lastM='p'+it.f.gate}html+=itemRow(it)});
+    const its=w.items,wd=its.filter(it=>done(it.k)).length,steps=[...new Set(its.map(it=>it.step).concat(w.cont.map(it=>it.step)))];
+    const isNow=w.n===cur,isDone=its.length&&wd===its.length;
+    return `<article class="card wk ${isNow?'now':''} ${isDone?'done':''}" id="w${w.n}"><div class="wl"><div class="wn">Week ${w.n}</div><div class="wd">${fmtShort(ws)} to ${fmtShort(we)}</div><div class="tg">${steps.map(s=>`<span class="tag c-${s}">${STEPS[s][0]}</span>`).join('')}</div>${its.length?`<div class="wp">${wd}/${its.length} done</div>`:''}${isNow?`<span class="chip">${ic('map-pin')}This week</span>`:''}</div><ul class="items">${html}</ul></article>`}).join('');
+  $$('#weeks .ck').forEach(b=>b.onclick=()=>{const k=b.dataset.k;if(S.progress[k])delete S.progress[k];else S.progress[k]=Date.now();save();renderPlan(false);renderTrk&&renderTrk()});
+  bindCopy();paintIcons($('#weeks'));
+  if(scroll){const t=$('#w'+Math.min(Math.max(cur,1),wp.W));(t||$('#road')).scrollIntoView({behavior:'smooth',block:'start'})}
+}
+const renderMissions=()=>{},renderStatic=()=>{renderSteps()};
+const post=m=>`Mission ${m.n} of my AI Product Manager Mission Map: done ✅
+
+${m.title}: ${m.hook}
+
+The problem: ${m.sc.split('. ')[0].replace(/\.$/,'')}.
+
+What I built:
+• ${m.bd[0]}
+• ${m.bd[1]}
+• ${m.bd[2]}
+
+What I learned: <your biggest lesson in one line>
+
+Case study: <your link>
+
+Thanks Codebasics for the free Mission Map.
+${CONFIG.hashtag} #AIProductManager`;
+function copy(t){const ok=()=>toast('Copied');if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb();function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){toast('Select and copy manually')}a.remove()}}
+function bindCopy(){$$('[data-copy]').forEach(b=>b.onclick=()=>{const [t,id]=b.dataset.copy.split(':'),pl=buildPlan();
+  if(t==='f'){const f=FUND.find(x=>x.id===id);if(f)copy(f.prompt)}else{const m=pl.ms.find(x=>x.code===id);if(m)copy(t==='post'?post(m):m.bl)}})}
+
+/* ---------------- JOB PULSE ---------------- */
+let PULSEALL=false;
+const CORE_NAMES=['Communication','Stakeholder management','Problem solving','Collaboration','Ownership','Product thinking','Documentation and presenting','Mentoring and leadership','Learning agility','Communication and stakeholders'];
+function whereLearned(name){const v=SKILLMAP[name];if(!v)return null;const wp=weekPlan();
+  if(/^M\d$/.test(v)){const it=wp.items.find(x=>x.m&&x.m.code===v);return it?{wk:it.wk,label:'Mission '+v.slice(1)}:null}
+  const it=wp.items.find(x=>x.k==='f:'+v);if(it)return {wk:it.wk,label:'Week '+it.wk};
+  const fb=FUND.find(f=>f.id===v);if(fb&&(!inPlan(fb.gate)||!forMe(fb)))return {label:'Advanced (optional)',go:'deeper'};return fb?{label:'Skipped, you know it'}:{label:v}}
+function renderPulse(){
+  const M=MARKET,sec=$('#pulse');if(!M||!(M.tech||M.skills||[]).length){sec.classList.add('hide');return}
+  sec.classList.remove('hide');
+  const R=M.byRegion||{},regs=['all',...Object.keys(R)];if(!regs.includes(REGION))REGION='all';
+  $('#pulseTabs').innerHTML=regs.length>1?regs.map(r=>`<button data-r="${r}" class="${REGION===r?'on':''}">${r==='all'?'All':esc(r)}</button>`).join(''):'';
+  $$('#pulseTabs button').forEach(b=>b.onclick=()=>{REGION=b.dataset.r;renderPulse()});
+  const src=REGION==='all'?M:R[REGION],n=REGION==='all'?M.jobs:src.jobs;
+  let tech=src.tech||(src.skills||[]).filter(x=>!CORE_NAMES.includes(x[0])),core=src.core||(src.skills||[]).filter(x=>CORE_NAMES.includes(x[0]));
+  $('#pulseH').textContent=`What ${n?Number(n).toLocaleString('en-IN')+' ':''}AI product manager jobs ${M.method==='required'?'require':'ask for'}`;
+  const cs=M.countries?Object.keys(M.countries).length:0;
+  $('#pulseLede').innerHTML=`The latest AI product manager posts${cs>2?` from ${cs} countries`:''}, scanned every week.${M.method==='required'?' Nice-to-haves are not counted.':''} Tap a week to see where you learn it.`;
+  const row=s=>{const w=whereLearned(s[0]);return `<div class="bar"><b>${esc(s[0])}${s[2]==='rising'?`<span class="up">${ic('trending-up')}rising</span>`:''}${w?(w.wk?`<button class="wkb" data-w="${w.wk}">${esc(w.label)}</button>`:w.go?`<button class="wkb" data-go="${w.go}">${esc(w.label)}</button>`:`<span class="wkb no">${esc(w.label)}</span>`):''}</b><span>${Math.round(+s[1])}%</span><i><em style="width:${Math.max(2,+s[1])}%"></em></i></div>`};
+  const nt=PULSEALL?tech.length:8,nc=PULSEALL?core.length:5;
+  $('#pulseTech').innerHTML=tech.slice(0,nt).map(row).join('');
+  $('#pulseCore').innerHTML=core.length?core.slice(0,nc).map(row).join(''):'<p class="src">Core skills appear after the next weekly scan.</p>';
+  $('#pulseCore').classList.add('core');
+  const more=tech.length>8||core.length>5;$('#pulseMore').classList.toggle('hide',!more);
+  $('#pulseMore').innerHTML=PULSEALL?`${ic('chevron-down')}Show top skills only`:`${ic('chevron-down')}Show all ${tech.length+core.length} skills`;
+  $('#pulseMore').onclick=()=>{PULSEALL=!PULSEALL;renderPulse()};
+  const cl=M.countries?Object.entries(M.countries).map(([c,v])=>`${esc(c)} ${v}`).join(', '):'';
+  const dd=x=>{const d=new Date(x);return isNaN(d)?esc(x):fmtShort(d)};
+  $('#pulseSrc').innerHTML=`${M.method==='required'?'Share of posts that require each skill':'Share of posts that mention each skill'} · ${esc(String(M.source||'LinkedIn, Naukri, Indeed, Glassdoor').replace(/\.$/,''))}${M.postedFrom?` · posted ${dd(M.postedFrom)} to ${dd(M.postedTo)}`:''} · scanned ${esc(M.updated||'')}${CONFIG.jobsUrl?` · <a href="${esc(CONFIG.jobsUrl)}" target="_blank" rel="noopener" title="${esc(cl)}">See the jobs</a>`:''}`;
+  $$('#pulse .wkb[data-w]').forEach(b=>b.onclick=()=>{const t=$('#w'+b.dataset.w);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});$$('#pulse .wkb[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth',block:'start'}));
+  paintIcons(sec);
+}
+
+/* ---------------- CUSTOMIZE ---------------- */
+function hoursWith(sk){const s=S.skills;S.skills=sk;try{return weekPlan().hours}finally{S.skills=s}}
+let lastPreview='';
+function hoursPreview(){const wp=weekPlan(),mo=wp.W/4.35,el=$('#pPreview');
+  let lh=0,bh=0,dh=0;wp.items.forEach(it=>{if(it.f&&it.f.gate==='dsa')dh+=it.h;else if(it.m)bh+=it.h;else lh+=it.h});
+  const skip=Math.round(hoursWith({})-wp.hours),R=Math.round;
+  const html=`${ic('calendar-days')}<span><b>${wp.W} weeks</b> (${mo<1.5?'about a month':'about '+mo.toFixed(1).replace(/\.0$/,'')+' months'}) · ${R(wp.hours)} hours · done by ${fmtDate(addDays(S.prefs.start||todayISO(),wp.W*7-1))}
+    <small>Learning ${R(lh)} h · Missions ${R(bh)} h${dh?` · DSA ${R(dh)} h (${wp.pl.dh} h a week)`:''}${skip>0?` · <em>You skip ${skip} h you already know</em>`:''}</small></span>`;
+  el.innerHTML=html;
+  if(lastPreview&&lastPreview!==html){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+  lastPreview=html}
+function renderTarget(){const P=S.prefs;
+  if(DSA){$('#qTargetWhy').textContent=DSA.why||'';$('#qTarget').innerHTML=(DSA.options||[]).map(o=>`<button class="opt ${(P.target||DSA.default)===o.id?'on':''}" data-t="${esc(o.id)}">${ic(o.hours>=4?'brain':o.hours?'puzzle':'rocket')}${esc(o.label)}<small style="margin-left:6px;opacity:.7">${(x=>x?x+' h DSA a week':'no DSA')(dsaHours(o.id))}</small></button>`).join('');
+    $$('#qTarget .opt').forEach(b=>b.onclick=()=>{S.prefs.target=b.dataset.t;save();renderTarget();hoursPreview()})}else $('#qTargetW').classList.add('hide');
+}
+let prefsBound=false;
+function initPrefs(){
+  const P=S.prefs;
+  if(!$('#pDomain').options.length)$('#pDomain').innerHTML=Object.entries(DOMAINS).map(([k,d])=>`<option value="${k}">${esc(d.label)}</option>`).join('');
+  $('#qStage').innerHTML=STAGES.map(s=>`<button class="opt ${P.stage===s[0]?'on':''}" data-st="${s[0]}">${ic(s[2])}${s[1]}</button>`).join('');
+  $$('#qStage .opt').forEach(b=>b.onclick=()=>{S.prefs.stage=b.dataset.st;save();initPrefs()});
+  renderTarget();
+  $('#pName').value=P.name||'';$('#pDomain').value=P.domain;$('#pHours').value=P.hours;$('#pHoursV').textContent=P.hours+' hours';$('#pStart').value=P.start||todayISO();
+  hoursPreview();
+  if(prefsBound)return;prefsBound=true;
+  [['#pName','name'],['#pDomain','domain'],['#pHours','hours',1],['#pStart','start']].forEach(([id,k,num])=>$(id).addEventListener('input',e=>{const v=num?+e.target.value:e.target.value;if(k==='start'&&!v)return;S.prefs[k]=v;if(k==='hours'){$('#pHoursV').textContent=v+' hours'}save();hoursPreview();if(k==='hours')renderTarget()}));
+}
+function renderRates(){
+  const cur=weekPlan().hours;
+  $('#rates').innerHTML=Object.entries(SKILLS).map(([k,s])=>{const v=S.skills[k]||0,sv=v?Math.round(hoursWith(Object.assign({},S.skills,{[k]:0}))-cur):0;return `<div class="skr" role="radiogroup" aria-label="${esc(s.name)}"><span class="skn">${esc(s.name)}${v?`<small class="${sv>0?'sv':'sv0'}">${sv>0?`saves ${sv} h`:'no time saved in this map'}</small>`:''}</span><span class="seg">${LEVELS.map((L,i)=>`<button type="button" role="radio" aria-checked="${i===v}" class="${i===v?'on l'+i:''}" data-k="${k}" data-v="${i}">${L}</button>`).join('')}</span></div>`}).join('');
+  $$('#rates .seg button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;S.skills[k]=+b.dataset.v;save();renderRates();hoursPreview();if(k==='dsa')renderTarget()});
+}
+const openCust=()=>{initPrefs();renderRates();$('#cust').classList.remove('hide');document.body.style.overflow='hidden'};
+const closeCust=()=>{$('#cust').classList.add('hide');document.body.style.overflow=''};
+$('#custBtn').onclick=openCust;$('#custX').onclick=closeCust;
+$('#cust').addEventListener('click',e=>{if(e.target.id==='cust')closeCust()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#cust').classList.contains('hide'))closeCust()});
+$('#road').addEventListener('click',e=>{if(e.target.closest('[data-cust]'))openCust()});
+$('#go').onclick=()=>{S.generated=true;save();closeCust();renderAll(true);const W=weekPlan().W;toast(`Your map is ready: ${W} weeks`)};
+$('#defBtn').onclick=()=>{S.skills={};S.prefs=Object.assign(S.prefs,{stage:'pm',hours:15,target:null});S.generated=false;save();closeCust();renderAll(true);toast('Back to the default map')};
+function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse();renderDeeper();renderShorts();renderTut();if(typeof renderTrkView==='function')renderTrkView()}
+
+/*__TRACKERJS__*/
+function resetAll(){if(!confirm('Reset everything this page saved in this browser? Your Excel tracker file is not touched.'))return;try{localStorage.removeItem(KEY)}catch(e){}idb.del('trk').then(()=>location.reload())}
+$('#resetBtn').onclick=resetAll;$('#printBtn').onclick=()=>print();
+
+/* ---------------- LIVE CONTENT FROM GITHUB ---------------- */
+const lk=l=>Array.isArray(l)?l:[l.title,l.url,l.type,{note:l.note,length:l.length,len_s:l.len_s,until_s:l.until_s,chapters:l.chapters}];
+function applyContent(c,source){
+  if(!c||c.map!=='ai-product-manager'||!c.version||!Array.isArray(c.phases)||!Array.isArray(c.blocks)||!c.blocks.length||!Array.isArray(c.missions)||c.missions.length!==4)return false;
+  try{
+    const F=c.blocks.map(b=>({id:b.id,name:b.name,gate:+b.phase,hours:+b.hours,skill:b.skill||null,why:b.why||'',topics:b.topics||[],skim:b.skim||[],focus:b.focus||[],prompt:b.prompt||'',task:b.task||'',step:b.step||null,forStages:b.for_stages||null,links:(b.links||[]).map(lk)}));
+    const Ms=c.missions.map((m,i)=>Object.assign({},m,{n:i+1,skills:m.skills||[],learn:(m.learn||[]).map(lk),challenge:m.challenge?[m.challenge.title,m.challenge.url]:null,datasets:(m.datasets||[]).map(d=>Array.isArray(d)?d:[d.file,d.what]),stack:m.stack||[],interview:m.interview||[]}));
+    const ids=c.phases.map(p=>p.id);if(F.some(f=>!f.id||!f.links.length||!ids.includes(f.gate)))return false;
+    FUND.splice(0,FUND.length,...F.sort((a,b)=>ids.indexOf(a.gate)-ids.indexOf(b.gate)));MISSIONS.splice(0,MISSIONS.length,...Ms);
+    PHASES=c.phases.map(p=>Object.assign({},p,{skimFor:p.skim_for||[]}));Object.keys(CAMPS).forEach(k=>delete CAMPS[k]);PHASES.forEach(p=>CAMPS[p.id]=p.name);
+  }catch(e){return false}
+  AUDIENCE=c.audience||null;SPECS=c.specializations||[];SHORTS=c.shorts||null;DSA=c.dsa_track||null;TUT=c.tutorial||null;
+  if(c.steps)STEPTXT=c.steps;if(c.cohort)COHORT=c.cohort;if(c.skill_map)SKILLMAP=c.skill_map;
+  if(c.links){if(c.links.bootcamp)CONFIG.bootcamp=c.links.bootcamp;if(c.links.discord)CONFIG.discord=c.links.discord}
+  CONTENT={version:c.version,updated:c.updated||'',source};return true;
+}
+function applyPulse(p){const ok=p&&Array.isArray(p.tech||p.skills)&&(p.tech||p.skills).length;if(ok&&(!MARKET||!MARKET.date||(p.date||'')>=MARKET.date)){MARKET=p;return true}return false}
+function loadCached(){try{const c=JSON.parse(localStorage.getItem(CKEY)||'null');if(c&&c.version>CONFIG.version)applyContent(c,'github')}catch(e){}
+  try{applyPulse(JSON.parse(localStorage.getItem(PKEY)||'null'))}catch(e){}}
+async function getJSON(u){const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{signal:ac.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw new Error('http '+r.status);return await r.json()}finally{clearTimeout(to)}}
+async function syncContent(manual){
+  if(typeof fetch!=='function')return;
+  if(!navigator.onLine){if(manual)toast('You are offline. Showing the map saved in this file.');return}
+  if(manual)renderCStatus('busy');
+  let changed=false,ok=false;
+  try{const c=await getJSON(CONFIG.contentUrl);ok=true;
+    if(c&&c.version>CONFIG.version&&c.version!==CONTENT.version&&applyContent(c,'github')){try{localStorage.setItem(CKEY,JSON.stringify(c))}catch(e){}changed=true}
+    else if(c&&c.version>CONFIG.version&&CONTENT.source!=='github')applyContent(c,'github');}catch(e){}
+  try{if(CONFIG.pulseUrl){const p=await getJSON(CONFIG.pulseUrl);ok=true;const before=MARKET&&MARKET.date;if(applyPulse(p)){try{localStorage.setItem(PKEY,JSON.stringify(p))}catch(e){}if(p.date!==before)changed=true}}}catch(e){}
+  renderCStatus();
+  if(changed){renderPulse();renderCohort();renderAll(false);toast('Updated to the latest map'+(CONTENT.updated?' ('+CONTENT.updated+')':''))}
+  else if(manual)toast(ok?'You already have the latest map':'Could not reach GitHub. Showing the map saved in this file.');
+}
+$('#cStatus').onclick=()=>syncContent(true);
+$$('[data-skills]').forEach(a=>{a.href=CONFIG.skillsUrl+'/'+a.dataset.skills;a.target='_blank';a.rel='noopener'});
+$('#discordA').href=CONFIG.discord;
+$('#bootLine').innerHTML=`Prefer live classes and mentors? See the <a href="${esc(CONFIG.bootcamp)}" target="_blank" rel="noopener">Codebasics live AI Product Manager Bootcamp</a>. This map stays free either way.`;
+
+applyContent(BUILTIN,'built-in');CONFIG.version=BUILTIN.version;applyPulse(BUILTIN_PULSE);
+load();loadCached();$('#ver').textContent=CONTENT.version;paintIcons();
+renderCStatus();renderPulse();renderCohort();renderAll(false);
+initTracker();renderTrk();
+syncContent(false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1110 @@
+{
+  "updated": "18 Dec 2026",
+  "date": "2026-12-18",
+  "method": "required",
+  "methodNote": "A skill counts only when the job requires it. Nice-to-haves (preferred, good to have, bonus) are not counted. AI PM roles: AI in the title, or the job requires LLMs, generative AI, RAG or agents.",
+  "keywords": [
+    "AI Product Manager",
+    "Generative AI Product Manager",
+    "Product Manager AI"
+  ],
+  "jobs": 608,
+  "described": 608,
+  "scraped": 950,
+  "postedFrom": "2026-11-18",
+  "postedTo": "2026-12-18",
+  "bySource": {
+    "LinkedIn United Kingdom": 151,
+    "LinkedIn Germany": 108,
+    "LinkedIn United States": 169,
+    "LinkedIn India": 150,
+    "LinkedIn Singapore": 80,
+    "LinkedIn Canada": 112,
+    "Naukri India": 100,
+    "LinkedIn UAE": 80
+  },
+  "leftOut": {
+    "not a product manager title": 115,
+    "not an AI role": 132,
+    "duplicate link": 0,
+    "duplicate title and company": 95,
+    "too old": 0
+  },
+  "regions": {
+    "Rest of world": 369,
+    "India": 138,
+    "US": 101
+  },
+  "countries": {
+    "India": 138,
+    "United Kingdom": 115,
+    "United States": 101,
+    "Canada": 87,
+    "Germany": 76,
+    "Singapore": 65,
+    "UAE": 26
+  },
+  "source": "LinkedIn, Naukri",
+  "tech": [
+    [
+      "Roadmapping and prioritisation",
+      86
+    ],
+    [
+      "LLMs and generative AI",
+      67
+    ],
+    [
+      "APIs and technical fluency",
+      67
+    ],
+    [
+      "AI agents and agentic workflows",
+      62
+    ],
+    [
+      "User research and discovery",
+      54
+    ],
+    [
+      "Working with engineering teams",
+      52
+    ],
+    [
+      "Go-to-market and strategy",
+      50
+    ],
+    [
+      "AI evaluation and quality",
+      45
+    ],
+    [
+      "PRDs and requirements",
+      40
+    ],
+    [
+      "Prototyping and vibe coding",
+      39
+    ],
+    [
+      "Responsible AI and governance",
+      38
+    ],
+    [
+      "ML fundamentals",
+      35
+    ],
+    [
+      "AI UX and trust",
+      34
+    ],
+    [
+      "Experimentation and A/B testing",
+      28
+    ],
+    [
+      "Pricing and unit economics",
+      25
+    ],
+    [
+      "RAG and knowledge bases",
+      22
+    ],
+    [
+      "Data and analytics (SQL, dashboards)",
+      22
+    ],
+    [
+      "Prompt and context engineering",
+      15
+    ],
+    [
+      "Automation tools (n8n, Zapier)",
+      8
+    ]
+  ],
+  "core": [
+    [
+      "Stakeholder management",
+      72
+    ],
+    [
+      "Ownership",
+      72
+    ],
+    [
+      "Collaboration",
+      67
+    ],
+    [
+      "Mentoring and leadership",
+      47
+    ],
+    [
+      "Data-driven decisions",
+      36
+    ],
+    [
+      "Product thinking",
+      35
+    ],
+    [
+      "Communication",
+      31
+    ],
+    [
+      "Documentation and presenting",
+      23
+    ],
+    [
+      "Learning agility",
+      21
+    ],
+    [
+      "Problem solving",
+      20
+    ]
+  ],
+  "mentioned": {
+    "tech": [
+      [
+        "Roadmapping and prioritisation",
+        90
+      ],
+      [
+        "LLMs and generative AI",
+        72
+      ],
+      [
+        "APIs and technical fluency",
+        70
+      ],
+      [
+        "AI agents and agentic workflows",
+        67
+      ],
+      [
+        "User research and discovery",
+        57
+      ],
+      [
+        "Working with engineering teams",
+        55
+      ],
+      [
+        "Go-to-market and strategy",
+        53
+      ],
+      [
+        "AI evaluation and quality",
+        48
+      ],
+      [
+        "PRDs and requirements",
+        43
+      ],
+      [
+        "Responsible AI and governance",
+        41
+      ],
+      [
+        "Prototyping and vibe coding",
+        41
+      ],
+      [
+        "ML fundamentals",
+        39
+      ],
+      [
+        "AI UX and trust",
+        37
+      ],
+      [
+        "Experimentation and A/B testing",
+        30
+      ],
+      [
+        "Pricing and unit economics",
+        26
+      ],
+      [
+        "RAG and knowledge bases",
+        24
+      ],
+      [
+        "Data and analytics (SQL, dashboards)",
+        24
+      ],
+      [
+        "Prompt and context engineering",
+        17
+      ],
+      [
+        "Automation tools (n8n, Zapier)",
+        9
+      ]
+    ],
+    "core": [
+      [
+        "Ownership",
+        77
+      ],
+      [
+        "Stakeholder management",
+        75
+      ],
+      [
+        "Collaboration",
+        70
+      ],
+      [
+        "Mentoring and leadership",
+        50
+      ],
+      [
+        "Data-driven decisions",
+        38
+      ],
+      [
+        "Product thinking",
+        37
+      ],
+      [
+        "Communication",
+        35
+      ],
+      [
+        "Documentation and presenting",
+        25
+      ],
+      [
+        "Learning agility",
+        25
+      ],
+      [
+        "Problem solving",
+        23
+      ]
+    ]
+  },
+  "byRegion": {
+    "India": {
+      "jobs": 138,
+      "tech": [
+        [
+          "Roadmapping and prioritisation",
+          86
+        ],
+        [
+          "APIs and technical fluency",
+          72
+        ],
+        [
+          "LLMs and generative AI",
+          65
+        ],
+        [
+          "AI agents and agentic workflows",
+          62
+        ],
+        [
+          "Working with engineering teams",
+          59
+        ],
+        [
+          "Go-to-market and strategy",
+          55
+        ],
+        [
+          "User research and discovery",
+          53
+        ],
+        [
+          "PRDs and requirements",
+          52
+        ],
+        [
+          "AI evaluation and quality",
+          49
+        ],
+        [
+          "AI UX and trust",
+          48
+        ],
+        [
+          "Responsible AI and governance",
+          46
+        ],
+        [
+          "ML fundamentals",
+          34
+        ],
+        [
+          "Prototyping and vibe coding",
+          33
+        ],
+        [
+          "Pricing and unit economics",
+          30
+        ],
+        [
+          "RAG and knowledge bases",
+          29
+        ],
+        [
+          "Data and analytics (SQL, dashboards)",
+          28
+        ],
+        [
+          "Experimentation and A/B testing",
+          25
+        ],
+        [
+          "Prompt and context engineering",
+          16
+        ],
+        [
+          "Automation tools (n8n, Zapier)",
+          12
+        ]
+      ],
+      "core": [
+        [
+          "Stakeholder management",
+          73
+        ],
+        [
+          "Ownership",
+          72
+        ],
+        [
+          "Collaboration",
+          70
+        ],
+        [
+          "Mentoring and leadership",
+          49
+        ],
+        [
+          "Data-driven decisions",
+          43
+        ],
+        [
+          "Product thinking",
+          39
+        ],
+        [
+          "Communication",
+          33
+        ],
+        [
+          "Problem solving",
+          31
+        ],
+        [
+          "Documentation and presenting",
+          29
+        ],
+        [
+          "Learning agility",
+          17
+        ]
+      ]
+    },
+    "US": {
+      "jobs": 101,
+      "tech": [
+        [
+          "Roadmapping and prioritisation",
+          86
+        ],
+        [
+          "LLMs and generative AI",
+          78
+        ],
+        [
+          "APIs and technical fluency",
+          76
+        ],
+        [
+          "AI agents and agentic workflows",
+          64
+        ],
+        [
+          "AI evaluation and quality",
+          61
+        ],
+        [
+          "Go-to-market and strategy",
+          57
+        ],
+        [
+          "ML fundamentals",
+          50
+        ],
+        [
+          "User research and discovery",
+          44
+        ],
+        [
+          "Experimentation and A/B testing",
+          41
+        ],
+        [
+          "Working with engineering teams",
+          40
+        ],
+        [
+          "Prototyping and vibe coding",
+          39
+        ],
+        [
+          "Responsible AI and governance",
+          38
+        ],
+        [
+          "PRDs and requirements",
+          38
+        ],
+        [
+          "AI UX and trust",
+          30
+        ],
+        [
+          "Pricing and unit economics",
+          26
+        ],
+        [
+          "RAG and knowledge bases",
+          24
+        ],
+        [
+          "Data and analytics (SQL, dashboards)",
+          20
+        ],
+        [
+          "Prompt and context engineering",
+          18
+        ],
+        [
+          "Automation tools (n8n, Zapier)",
+          4
+        ]
+      ],
+      "core": [
+        [
+          "Stakeholder management",
+          77
+        ],
+        [
+          "Collaboration",
+          73
+        ],
+        [
+          "Ownership",
+          62
+        ],
+        [
+          "Mentoring and leadership",
+          54
+        ],
+        [
+          "Data-driven decisions",
+          42
+        ],
+        [
+          "Communication",
+          39
+        ],
+        [
+          "Product thinking",
+          37
+        ],
+        [
+          "Problem solving",
+          22
+        ],
+        [
+          "Documentation and presenting",
+          19
+        ],
+        [
+          "Learning agility",
+          18
+        ]
+      ]
+    },
+    "Rest of world": {
+      "jobs": 369,
+      "tech": [
+        [
+          "Roadmapping and prioritisation",
+          86
+        ],
+        [
+          "LLMs and generative AI",
+          64
+        ],
+        [
+          "AI agents and agentic workflows",
+          62
+        ],
+        [
+          "APIs and technical fluency",
+          62
+        ],
+        [
+          "User research and discovery",
+          58
+        ],
+        [
+          "Working with engineering teams",
+          52
+        ],
+        [
+          "Go-to-market and strategy",
+          47
+        ],
+        [
+          "Prototyping and vibe coding",
+          41
+        ],
+        [
+          "AI evaluation and quality",
+          40
+        ],
+        [
+          "PRDs and requirements",
+          36
+        ],
+        [
+          "Responsible AI and governance",
+          35
+        ],
+        [
+          "ML fundamentals",
+          32
+        ],
+        [
+          "AI UX and trust",
+          29
+        ],
+        [
+          "Experimentation and A/B testing",
+          26
+        ],
+        [
+          "Pricing and unit economics",
+          22
+        ],
+        [
+          "Data and analytics (SQL, dashboards)",
+          21
+        ],
+        [
+          "RAG and knowledge bases",
+          18
+        ],
+        [
+          "Prompt and context engineering",
+          14
+        ],
+        [
+          "Automation tools (n8n, Zapier)",
+          8
+        ]
+      ],
+      "core": [
+        [
+          "Ownership",
+          75
+        ],
+        [
+          "Stakeholder management",
+          70
+        ],
+        [
+          "Collaboration",
+          64
+        ],
+        [
+          "Mentoring and leadership",
+          45
+        ],
+        [
+          "Product thinking",
+          32
+        ],
+        [
+          "Data-driven decisions",
+          31
+        ],
+        [
+          "Communication",
+          27
+        ],
+        [
+          "Learning agility",
+          23
+        ],
+        [
+          "Documentation and presenting",
+          22
+        ],
+        [
+          "Problem solving",
+          15
+        ]
+      ]
+    }
+  },
+  "byExperience": {
+    "0-2 years": {
+      "jobs": 78,
+      "tech": [
+        [
+          "Roadmapping and prioritisation",
+          82
+        ],
+        [
+          "LLMs and generative AI",
+          76
+        ],
+        [
+          "APIs and technical fluency",
+          71
+        ],
+        [
+          "AI agents and agentic workflows",
+          62
+        ],
+        [
+          "Working with engineering teams",
+          59
+        ],
+        [
+          "AI evaluation and quality",
+          56
+        ],
+        [
+          "User research and discovery",
+          56
+        ],
+        [
+          "Go-to-market and strategy",
+          51
+        ],
+        [
+          "Responsible AI and governance",
+          45
+        ],
+        [
+          "PRDs and requirements",
+          45
+        ],
+        [
+          "Prototyping and vibe coding",
+          42
+        ],
+        [
+          "AI UX and trust",
+          38
+        ],
+        [
+          "Experimentation and A/B testing",
+          37
+        ],
+        [
+          "ML fundamentals",
+          36
+        ],
+        [
+          "RAG and knowledge bases",
+          35
+        ],
+        [
+          "Prompt and context engineering",
+          26
+        ],
+        [
+          "Pricing and unit economics",
+          26
+        ],
+        [
+          "Data and analytics (SQL, dashboards)",
+          15
+        ],
+        [
+          "Automation tools (n8n, Zapier)",
+          6
+        ]
+      ],
+      "core": [
+        [
+          "Ownership",
+          73
+        ],
+        [
+          "Collaboration",
+          67
+        ],
+        [
+          "Stakeholder management",
+          62
+        ],
+        [
+          "Mentoring and leadership",
+          46
+        ],
+        [
+          "Data-driven decisions",
+          40
+        ],
+        [
+          "Product thinking",
+          38
+        ],
+        [
+          "Documentation and presenting",
+          36
+        ],
+        [
+          "Communication",
+          27
+        ],
+        [
+          "Problem solving",
+          23
+        ],
+        [
+          "Learning agility",
+          19
+        ]
+      ]
+    },
+    "3-5 years": {
+      "jobs": 202,
+      "tech": [
+        [
+          "Roadmapping and prioritisation",
+          84
+        ],
+        [
+          "APIs and technical fluency",
+          69
+        ],
+        [
+          "LLMs and generative AI",
+          66
+        ],
+        [
+          "AI agents and agentic workflows",
+          62
+        ],
+        [
+          "Working with engineering teams",
+          58
+        ],
+        [
+          "User research and discovery",
+          52
+        ],
+        [
+          "Go-to-market and strategy",
+          51
+        ],
+        [
+          "PRDs and requirements",
+          44
+        ],
+        [
+          "AI evaluation and quality",
+          43
+        ],
+        [
+          "AI UX and trust",
+          39
+        ],
+        [
+          "Prototyping and vibe coding",
+          38
+        ],
+        [
+          "ML fundamentals",
+          37
+        ],
+        [
+          "Responsible AI and governance",
+          36
+        ],
+        [
+          "Data and analytics (SQL, dashboards)",
+          28
+        ],
+        [
+          "Experimentation and A/B testing",
+          26
+        ],
+        [
+          "Pricing and unit economics",
+          24
+        ],
+        [
+          "RAG and knowledge bases",
+          18
+        ],
+        [
+          "Prompt and context engineering",
+          15
+        ],
+        [
+          "Automation tools (n8n, Zapier)",
+          11
+        ]
+      ],
+      "core": [
+        [
+          "Stakeholder management",
+          76
+        ],
+        [
+          "Ownership",
+          76
+        ],
+        [
+          "Collaboration",
+          74
+        ],
+        [
+          "Mentoring and leadership",
+          47
+        ],
+        [
+          "Communication",
+          41
+        ],
+        [
+          "Product thinking",
+          36
+        ],
+        [
+          "Data-driven decisions",
+          36
+        ],
+        [
+          "Problem solving",
+          27
+        ],
+        [
+          "Documentation and presenting",
+          25
+        ],
+        [
+          "Learning agility",
+          23
+        ]
+      ]
+    },
+    "6+ years": {
+      "jobs": 157,
+      "tech": [
+        [
+          "Roadmapping and prioritisation",
+          91
+        ],
+        [
+          "APIs and technical fluency",
+          72
+        ],
+        [
+          "AI agents and agentic workflows",
+          68
+        ],
+        [
+          "LLMs and generative AI",
+          65
+        ],
+        [
+          "User research and discovery",
+          62
+        ],
+        [
+          "Go-to-market and strategy",
+          57
+        ],
+        [
+          "AI evaluation and quality",
+          54
+        ],
+        [
+          "Working with engineering teams",
+          48
+        ],
+        [
+          "Responsible AI and governance",
+          47
+        ],
+        [
+          "PRDs and requirements",
+          42
+        ],
+        [
+          "Prototyping and vibe coding",
+          41
+        ],
+        [
+          "AI UX and trust",
+          41
+        ],
+        [
+          "Experimentation and A/B testing",
+          34
+        ],
+        [
+          "ML fundamentals",
+          34
+        ],
+        [
+          "Pricing and unit economics",
+          33
+        ],
+        [
+          "RAG and knowledge bases",
+          25
+        ],
+        [
+          "Data and analytics (SQL, dashboards)",
+          20
+        ],
+        [
+          "Prompt and context engineering",
+          13
+        ],
+        [
+          "Automation tools (n8n, Zapier)",
+          9
+        ]
+      ],
+      "core": [
+        [
+          "Stakeholder management",
+          80
+        ],
+        [
+          "Ownership",
+          76
+        ],
+        [
+          "Collaboration",
+          75
+        ],
+        [
+          "Mentoring and leadership",
+          61
+        ],
+        [
+          "Data-driven decisions",
+          43
+        ],
+        [
+          "Communication",
+          33
+        ],
+        [
+          "Product thinking",
+          32
+        ],
+        [
+          "Documentation and presenting",
+          24
+        ],
+        [
+          "Learning agility",
+          20
+        ],
+        [
+          "Problem solving",
+          18
+        ]
+      ]
+    }
+  },
+  "skills": [
+    [
+      "Roadmapping and prioritisation",
+      86
+    ],
+    [
+      "LLMs and generative AI",
+      67
+    ],
+    [
+      "APIs and technical fluency",
+      67
+    ],
+    [
+      "AI agents and agentic workflows",
+      62
+    ],
+    [
+      "User research and discovery",
+      54
+    ],
+    [
+      "Working with engineering teams",
+      52
+    ],
+    [
+      "Go-to-market and strategy",
+      50
+    ],
+    [
+      "AI evaluation and quality",
+      45
+    ],
+    [
+      "PRDs and requirements",
+      40
+    ],
+    [
+      "Prototyping and vibe coding",
+      39
+    ],
+    [
+      "Responsible AI and governance",
+      38
+    ],
+    [
+      "ML fundamentals",
+      35
+    ],
+    [
+      "AI UX and trust",
+      34
+    ],
+    [
+      "Experimentation and A/B testing",
+      28
+    ],
+    [
+      "Pricing and unit economics",
+      25
+    ],
+    [
+      "RAG and knowledge bases",
+      22
+    ],
+    [
+      "Data and analytics (SQL, dashboards)",
+      22
+    ],
+    [
+      "Prompt and context engineering",
+      15
+    ],
+    [
+      "Automation tools (n8n, Zapier)",
+      8
+    ]
+  ]
+}

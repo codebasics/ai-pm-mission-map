@@ -1,0 +1,61 @@
+case_id,date,channel,category,minutes_spent,resolved_first_contact,escalated,goodwill_or_exception
+MFG-10400,2026-11-28,chat,Temperature alarm,122,no,no,yes
+MFG-10401,2026-11-28,phone,Sensor fault,20,no,yes,yes
+MFG-10402,2026-12-03,chat,Spare part not in stock,207,no,yes,yes
+MFG-10403,2026-11-09,chat,Sensor fault,60,yes,no,no
+MFG-10404,2026-11-04,phone,Hydraulic pressure drop,171,no,yes,yes
+MFG-10405,2026-12-07,app,Hydraulic pressure drop,242,no,yes,no
+MFG-10406,2026-12-10,email,Conveyor belt jam,61,yes,no,no
+MFG-10407,2026-11-11,chat,Temperature alarm,110,no,no,yes
+MFG-10408,2026-12-06,chat,Hydraulic pressure drop,133,yes,no,no
+MFG-10409,2026-12-08,app,Injection moulding machine stop,170,no,no,no
+MFG-10410,2026-12-10,chat,Injection moulding machine stop,109,yes,no,no
+MFG-10411,2026-11-17,chat,Sensor fault,37,yes,no,no
+MFG-10412,2026-11-18,app,PLC error code,91,yes,no,no
+MFG-10413,2026-11-05,phone,Conveyor belt jam,61,yes,no,no
+MFG-10414,2026-11-02,app,Conveyor belt jam,38,no,no,no
+MFG-10415,2026-12-08,app,Conveyor belt jam,55,no,yes,no
+MFG-10416,2026-12-06,email,Hydraulic pressure drop,97,no,no,no
+MFG-10417,2026-11-05,email,Conveyor belt jam,56,no,yes,no
+MFG-10418,2026-11-19,phone,Conveyor belt jam,108,yes,no,no
+MFG-10419,2026-12-10,email,PLC error code,94,yes,no,no
+MFG-10420,2026-11-25,email,Spare part not in stock,243,yes,no,no
+MFG-10421,2026-11-28,email,Conveyor belt jam,83,no,yes,no
+MFG-10422,2026-11-21,app,Repeat breakdown,355,no,no,no
+MFG-10423,2026-12-06,app,Spare part not in stock,320,yes,no,no
+MFG-10424,2026-11-12,phone,Temperature alarm,123,yes,no,no
+MFG-10425,2026-11-22,phone,Repeat breakdown,206,yes,no,no
+MFG-10426,2026-11-11,chat,PLC error code,128,yes,no,no
+MFG-10427,2026-11-05,chat,Injection moulding machine stop,211,yes,no,no
+MFG-10428,2026-12-08,app,Temperature alarm,92,yes,no,no
+MFG-10429,2026-11-27,chat,Hydraulic pressure drop,138,no,yes,no
+MFG-10430,2026-11-25,phone,Sensor fault,48,no,no,no
+MFG-10431,2026-11-05,app,Sensor fault,27,yes,no,no
+MFG-10432,2026-11-11,phone,Conveyor belt jam,60,no,no,yes
+MFG-10433,2026-11-09,app,PLC error code,60,no,no,no
+MFG-10434,2026-11-21,app,Injection moulding machine stop,264,no,no,no
+MFG-10435,2026-11-22,chat,Repeat breakdown,281,yes,no,no
+MFG-10436,2026-11-14,email,Repeat breakdown,66,no,yes,yes
+MFG-10437,2026-11-13,app,Conveyor belt jam,36,yes,no,no
+MFG-10438,2026-11-12,app,Spare part not in stock,246,no,yes,no
+MFG-10439,2026-11-29,chat,Conveyor belt jam,81,no,no,yes
+MFG-10440,2026-11-16,phone,Conveyor belt jam,60,yes,no,no
+MFG-10441,2026-11-18,chat,Repeat breakdown,139,yes,no,no
+MFG-10442,2026-12-02,email,Hydraulic pressure drop,100,yes,no,no
+MFG-10443,2026-11-19,email,Temperature alarm,78,yes,no,no
+MFG-10444,2026-11-05,chat,Injection moulding machine stop,81,no,yes,no
+MFG-10445,2026-11-09,chat,Injection moulding machine stop,269,no,no,no
+MFG-10446,2026-11-07,phone,Injection moulding machine stop,423,yes,no,no
+MFG-10447,2026-11-01,chat,Spare part not in stock,250,no,yes,no
+MFG-10448,2026-11-03,app,Injection moulding machine stop,260,yes,no,no
+MFG-10449,2026-11-07,email,Conveyor belt jam,63,no,no,no
+MFG-10450,2026-12-02,app,Spare part not in stock,438,no,yes,yes
+MFG-10451,2026-11-20,app,Temperature alarm,76,yes,no,no
+MFG-10452,2026-11-05,chat,Temperature alarm,69,yes,no,no
+MFG-10453,2026-12-03,app,Temperature alarm,68,no,yes,no
+MFG-10454,2026-11-14,phone,Hydraulic pressure drop,256,no,yes,no
+MFG-10455,2026-11-25,email,Sensor fault,40,yes,no,no
+MFG-10456,2026-11-10,phone,Injection moulding machine stop,2,no,yes,no
+MFG-10457,2026-12-04,chat,Conveyor belt jam,88,yes,no,no
+MFG-10458,2026-11-30,phone,PLC error code,171,no,no,no
+MFG-10459,2026-12-07,phone,Injection moulding machine stop,320,no,yes,yes

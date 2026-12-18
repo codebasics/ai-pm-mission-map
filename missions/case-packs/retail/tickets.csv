@@ -1,0 +1,61 @@
+case_id,date,channel,category,minutes_spent,resolved_first_contact,escalated,goodwill_or_exception
+RET-10400,2026-11-02,phone,Wrong item delivered,8,yes,no,no
+RET-10401,2026-12-06,phone,Non-returnable item question,7,yes,no,no
+RET-10402,2026-11-12,phone,Wrong item delivered,9,yes,no,no
+RET-10403,2026-11-21,chat,Return pickup missed,5,no,yes,no
+RET-10404,2026-11-08,chat,Refund status,5,yes,no,no
+RET-10405,2026-12-05,email,Refund to wrong payment method,2,yes,no,no
+RET-10406,2026-12-02,phone,Return window expired,17,no,yes,yes
+RET-10407,2026-11-11,phone,Return window expired,19,no,yes,yes
+RET-10408,2026-12-08,app,Return pickup missed,10,yes,no,no
+RET-10409,2026-11-12,phone,Refund status,2,yes,no,no
+RET-10410,2026-11-01,email,Return window expired,11,yes,no,no
+RET-10411,2026-11-11,email,Damaged item,14,no,yes,no
+RET-10412,2026-11-18,phone,Return pickup missed,5,yes,no,no
+RET-10413,2026-12-08,chat,Refund status,4,yes,no,no
+RET-10414,2026-11-12,phone,Damaged item,7,yes,no,no
+RET-10415,2026-11-06,chat,Non-returnable item question,10,yes,no,no
+RET-10416,2026-11-13,email,Return window expired,7,no,yes,no
+RET-10417,2026-11-12,email,Damaged item,10,yes,no,no
+RET-10418,2026-11-27,email,Damaged item,11,yes,no,no
+RET-10419,2026-11-15,chat,Return pickup missed,10,yes,no,no
+RET-10420,2026-11-15,app,Damaged item,5,yes,no,no
+RET-10421,2026-11-21,email,Return pickup missed,11,no,yes,no
+RET-10422,2026-11-04,app,Refund status,6,yes,no,no
+RET-10423,2026-11-01,app,Return window expired,6,yes,no,no
+RET-10424,2026-11-20,email,Non-returnable item question,2,yes,no,no
+RET-10425,2026-11-24,email,Damaged item,14,yes,no,no
+RET-10426,2026-12-10,app,Partial refund dispute,5,yes,no,no
+RET-10427,2026-11-09,phone,Non-returnable item question,8,yes,no,no
+RET-10428,2026-11-01,email,Refund to wrong payment method,12,no,no,no
+RET-10429,2026-11-09,phone,Return window expired,10,yes,no,no
+RET-10430,2026-11-06,chat,Wrong item delivered,4,yes,no,no
+RET-10431,2026-11-01,chat,Return pickup missed,5,no,yes,no
+RET-10432,2026-12-10,phone,Return window expired,9,yes,no,no
+RET-10433,2026-12-04,chat,Refund to wrong payment method,14,no,yes,no
+RET-10434,2026-11-04,email,Refund to wrong payment method,17,yes,no,no
+RET-10435,2026-11-27,app,Damaged item,17,yes,no,no
+RET-10436,2026-11-05,phone,Wrong item delivered,11,no,yes,no
+RET-10437,2026-11-27,email,Return window expired,11,no,no,no
+RET-10438,2026-12-09,chat,Return window expired,13,no,no,no
+RET-10439,2026-11-24,email,Wrong item delivered,14,yes,no,no
+RET-10440,2026-11-06,chat,Refund status,9,yes,no,no
+RET-10441,2026-11-15,app,Non-returnable item question,5,no,no,yes
+RET-10442,2026-11-03,phone,Partial refund dispute,13,no,no,no
+RET-10443,2026-11-22,chat,Damaged item,12,yes,no,no
+RET-10444,2026-12-09,chat,Damaged item,12,yes,no,no
+RET-10445,2026-11-01,chat,Return pickup missed,18,no,yes,no
+RET-10446,2026-12-09,email,Damaged item,9,no,yes,no
+RET-10447,2026-11-18,email,Refund to wrong payment method,12,yes,no,no
+RET-10448,2026-11-06,email,Refund to wrong payment method,17,no,yes,no
+RET-10449,2026-12-11,email,Return pickup missed,5,yes,no,no
+RET-10450,2026-11-14,email,Partial refund dispute,14,yes,no,no
+RET-10451,2026-12-08,app,Damaged item,8,yes,no,no
+RET-10452,2026-12-09,chat,Refund status,5,no,yes,no
+RET-10453,2026-11-07,email,Return pickup missed,14,yes,no,no
+RET-10454,2026-11-04,chat,Damaged item,11,no,yes,no
+RET-10455,2026-11-02,phone,Refund status,6,yes,no,no
+RET-10456,2026-12-04,email,Return window expired,18,no,yes,no
+RET-10457,2026-12-03,email,Damaged item,9,yes,no,no
+RET-10458,2026-11-18,phone,Refund status,7,yes,no,no
+RET-10459,2026-12-05,email,Refund to wrong payment method,15,no,no,yes

@@ -1,0 +1,61 @@
+case_id,date,channel,category,minutes_spent,resolved_first_contact,escalated,goodwill_or_exception
+HEA-10400,2026-11-25,email,Waiting period exclusion,18,yes,no,no
+HEA-10401,2026-11-27,chat,Late submission,12,no,no,no
+HEA-10402,2026-11-27,chat,Pre-existing disease question,48,yes,no,no
+HEA-10403,2026-11-21,chat,Waiting period exclusion,17,no,no,yes
+HEA-10404,2026-11-27,chat,Pre-existing disease question,15,no,yes,no
+HEA-10405,2026-11-20,app,Claim status query,6,yes,no,no
+HEA-10406,2026-11-06,chat,Claim status query,7,yes,no,no
+HEA-10407,2026-11-18,chat,Missing discharge summary,17,no,yes,no
+HEA-10408,2026-11-27,email,Missing discharge summary,42,no,yes,no
+HEA-10409,2026-12-03,chat,Claim status query,5,no,no,no
+HEA-10410,2026-11-02,app,Claim status query,4,yes,no,no
+HEA-10411,2026-11-01,email,Room rent above limit,25,no,no,no
+HEA-10412,2026-11-10,phone,Waiting period exclusion,20,yes,no,no
+HEA-10413,2026-12-06,phone,Claim status query,5,yes,no,no
+HEA-10414,2026-11-13,app,Missing discharge summary,9,yes,no,no
+HEA-10415,2026-11-09,phone,Waiting period exclusion,11,no,yes,no
+HEA-10416,2026-11-11,email,Pre-existing disease question,30,yes,no,no
+HEA-10417,2026-11-30,app,Room rent above limit,24,yes,no,no
+HEA-10418,2026-11-29,chat,Non-payable consumables,17,no,no,no
+HEA-10419,2026-11-12,chat,Room rent above limit,16,no,yes,no
+HEA-10420,2026-11-19,chat,Claim status query,8,no,yes,no
+HEA-10421,2026-12-09,chat,Claim status query,4,yes,no,no
+HEA-10422,2026-11-20,app,Waiting period exclusion,14,no,no,no
+HEA-10423,2026-11-01,email,Missing discharge summary,16,yes,no,no
+HEA-10424,2026-11-17,chat,Room rent above limit,29,yes,no,no
+HEA-10425,2026-11-21,email,Bill amount mismatch,31,yes,no,no
+HEA-10426,2026-11-10,chat,Pre-existing disease question,36,yes,no,no
+HEA-10427,2026-12-02,chat,Pre-existing disease question,13,no,yes,no
+HEA-10428,2026-12-01,app,Missing discharge summary,15,no,yes,no
+HEA-10429,2026-12-08,app,Pre-existing disease question,28,no,yes,yes
+HEA-10430,2026-11-01,chat,Room rent above limit,30,no,yes,no
+HEA-10431,2026-12-02,email,Claim status query,2,yes,no,no
+HEA-10432,2026-12-05,phone,Non-payable consumables,23,yes,no,no
+HEA-10433,2026-11-25,email,Non-payable consumables,12,no,no,no
+HEA-10434,2026-11-11,chat,Claim status query,8,yes,no,no
+HEA-10435,2026-11-13,chat,Late submission,7,no,yes,no
+HEA-10436,2026-11-17,app,Pre-existing disease question,49,no,no,yes
+HEA-10437,2026-12-11,phone,Non-payable consumables,17,yes,no,no
+HEA-10438,2026-11-29,phone,Late submission,8,yes,no,no
+HEA-10439,2026-12-09,phone,Missing discharge summary,14,no,yes,no
+HEA-10440,2026-11-29,phone,Late submission,8,no,yes,yes
+HEA-10441,2026-11-25,phone,Non-payable consumables,20,no,yes,no
+HEA-10442,2026-11-01,chat,Claim status query,5,yes,no,no
+HEA-10443,2026-12-01,phone,Missing discharge summary,20,no,yes,no
+HEA-10444,2026-11-01,chat,Room rent above limit,29,yes,no,no
+HEA-10445,2026-12-05,app,Non-payable consumables,18,yes,no,no
+HEA-10446,2026-11-29,email,Claim status query,4,yes,no,no
+HEA-10447,2026-11-26,chat,Late submission,8,yes,no,no
+HEA-10448,2026-11-08,chat,Bill amount mismatch,29,yes,no,no
+HEA-10449,2026-11-13,email,Waiting period exclusion,5,yes,no,no
+HEA-10450,2026-11-30,email,Waiting period exclusion,15,yes,no,no
+HEA-10451,2026-11-24,app,Claim status query,8,yes,no,no
+HEA-10452,2026-11-02,app,Missing discharge summary,24,no,yes,no
+HEA-10453,2026-11-09,chat,Bill amount mismatch,32,no,no,no
+HEA-10454,2026-11-10,email,Missing discharge summary,18,no,yes,no
+HEA-10455,2026-11-29,phone,Waiting period exclusion,11,yes,no,no
+HEA-10456,2026-12-10,email,Waiting period exclusion,22,yes,no,no
+HEA-10457,2026-12-09,app,Waiting period exclusion,26,no,yes,no
+HEA-10458,2026-11-18,chat,Non-payable consumables,17,yes,no,no
+HEA-10459,2026-11-23,phone,Waiting period exclusion,8,no,yes,no

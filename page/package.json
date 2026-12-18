@@ -1,0 +1,10 @@
+{
+  "name": "mission-map-page",
+  "private": true,
+  "description": "Libraries the Mission Map page build inlines (fonts and the Excel engine).",
+  "dependencies": {
+    "@fontsource/manrope": "5.3.0",
+    "@fontsource/saira-condensed": "5.3.0",
+    "exceljs": "4.4.0"
+  }
+}

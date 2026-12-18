@@ -1,0 +1,61 @@
+case_id,date,channel,category,minutes_spent,resolved_first_contact,escalated,goodwill_or_exception
+HR-10400,2026-12-05,email,Insurance coverage,12,yes,no,no
+HR-10401,2026-11-22,phone,Parental leave policy,9,no,yes,no
+HR-10402,2026-11-05,email,Notice period question,10,yes,no,no
+HR-10403,2026-11-22,app,Payslip query,5,no,yes,yes
+HR-10404,2026-11-13,app,Insurance coverage,9,no,yes,no
+HR-10405,2026-12-06,app,Reimbursement limit,12,yes,no,no
+HR-10406,2026-11-18,app,Parental leave policy,10,yes,no,no
+HR-10407,2026-12-04,chat,Reimbursement limit,6,yes,no,no
+HR-10408,2026-12-06,chat,Notice period question,11,yes,no,no
+HR-10409,2026-11-16,chat,Notice period question,11,no,yes,yes
+HR-10410,2026-11-16,phone,Work from home policy,2,no,no,no
+HR-10411,2026-11-18,app,Leave balance and carry forward,4,no,no,no
+HR-10412,2026-12-07,phone,Insurance coverage,18,no,yes,yes
+HR-10413,2026-11-15,app,Reimbursement limit,4,yes,no,no
+HR-10414,2026-11-09,app,Notice period question,9,yes,no,no
+HR-10415,2026-11-15,phone,Insurance coverage,7,yes,no,no
+HR-10416,2026-11-19,email,Insurance coverage,7,no,no,yes
+HR-10417,2026-12-10,chat,Relocation policy,16,no,no,no
+HR-10418,2026-12-02,phone,Insurance coverage,17,yes,no,no
+HR-10419,2026-11-30,app,Insurance coverage,8,no,no,no
+HR-10420,2026-11-06,chat,Relocation policy,20,no,yes,no
+HR-10421,2026-12-09,app,Work from home policy,6,yes,no,no
+HR-10422,2026-11-24,email,Payslip query,10,no,yes,no
+HR-10423,2026-11-09,email,Reimbursement limit,10,yes,no,no
+HR-10424,2026-12-01,chat,Work from home policy,7,yes,no,no
+HR-10425,2026-11-04,email,Notice period question,6,yes,no,no
+HR-10426,2026-11-24,app,Insurance coverage,7,yes,no,no
+HR-10427,2026-11-25,chat,Relocation policy,24,yes,no,no
+HR-10428,2026-12-05,chat,Payslip query,10,yes,no,no
+HR-10429,2026-11-10,app,Work from home policy,4,no,yes,no
+HR-10430,2026-11-14,phone,Work from home policy,5,yes,no,no
+HR-10431,2026-12-06,app,Leave balance and carry forward,6,yes,no,no
+HR-10432,2026-11-06,app,Reimbursement limit,12,no,yes,yes
+HR-10433,2026-12-01,chat,Payslip query,14,no,yes,no
+HR-10434,2026-12-07,app,Insurance coverage,14,no,yes,no
+HR-10435,2026-11-15,email,Reimbursement limit,9,no,yes,no
+HR-10436,2026-12-02,app,Reimbursement limit,8,yes,no,no
+HR-10437,2026-11-15,chat,Reimbursement limit,7,yes,no,no
+HR-10438,2026-11-21,app,Relocation policy,12,yes,no,no
+HR-10439,2026-11-16,phone,Notice period question,10,yes,no,no
+HR-10440,2026-11-14,email,Relocation policy,16,no,no,yes
+HR-10441,2026-11-22,app,Parental leave policy,11,yes,no,no
+HR-10442,2026-11-11,chat,Leave balance and carry forward,7,yes,no,no
+HR-10443,2026-11-10,chat,Reimbursement limit,3,no,no,no
+HR-10444,2026-12-01,chat,Relocation policy,14,no,yes,no
+HR-10445,2026-11-16,app,Payslip query,14,yes,no,no
+HR-10446,2026-11-27,chat,Insurance coverage,11,no,yes,no
+HR-10447,2026-11-16,app,Parental leave policy,13,no,yes,no
+HR-10448,2026-11-25,phone,Payslip query,13,no,yes,no
+HR-10449,2026-12-05,chat,Relocation policy,12,no,no,no
+HR-10450,2026-11-26,phone,Leave balance and carry forward,7,yes,no,no
+HR-10451,2026-11-19,phone,Parental leave policy,18,yes,no,no
+HR-10452,2026-11-25,phone,Leave balance and carry forward,7,yes,no,no
+HR-10453,2026-11-07,chat,Insurance coverage,11,yes,no,no
+HR-10454,2026-12-03,app,Parental leave policy,7,yes,no,no
+HR-10455,2026-11-18,email,Parental leave policy,8,yes,no,no
+HR-10456,2026-11-05,email,Parental leave policy,17,yes,no,no
+HR-10457,2026-11-28,phone,Payslip query,8,no,yes,yes
+HR-10458,2026-11-01,email,Reimbursement limit,7,no,no,no
+HR-10459,2026-12-04,chat,Work from home policy,8,yes,no,no

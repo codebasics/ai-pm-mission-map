@@ -1,0 +1,13 @@
+item,value,unit,note
+users,100,users,repeat for 1000 and 10000
+queries_per_user_per_day,,queries,
+working_days_per_month,22,days,
+input_tokens_per_query,,tokens,prompt + context + question
+output_tokens_per_query,,tokens,
+price_per_million_input_tokens,,USD,from the model's pricing page
+price_per_million_output_tokens,,USD,
+model_cost_per_month,,USD,users x queries x days x token cost
+other_costs_per_month (hosting / vector db / tools),,USD,
+total_cost_per_user_per_month,,USD,
+price_or_value_per_user_per_month,,USD,price for an external product; time saved x hourly cost for an internal one
+gross_margin_or_roi,,%,

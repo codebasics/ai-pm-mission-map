@@ -1,0 +1,61 @@
+case_id,date,channel,category,minutes_spent,resolved_first_contact,escalated,goodwill_or_exception
+FOO-10400,2026-11-08,email,Packaging charge question,3,yes,no,no
+FOO-10401,2026-12-11,app,Commission slab question,9,yes,no,no
+FOO-10402,2026-11-26,email,Menu rejected,17,no,no,yes
+FOO-10403,2026-11-30,chat,Order dispute refund deduction,22,no,no,no
+FOO-10404,2026-11-22,phone,Commission slab question,10,no,no,no
+FOO-10405,2026-12-01,chat,Payout lower than expected,14,no,no,yes
+FOO-10406,2026-12-03,phone,Menu change request,5,yes,no,no
+FOO-10407,2026-11-10,email,Packaging charge question,3,no,no,no
+FOO-10408,2026-12-01,app,Packaging charge question,8,no,no,no
+FOO-10409,2026-12-10,phone,Payout lower than expected,6,no,yes,no
+FOO-10410,2026-12-06,email,Menu rejected,8,no,yes,no
+FOO-10411,2026-11-19,app,Menu change request,8,yes,no,no
+FOO-10412,2026-11-29,email,FSSAI document issue,14,yes,no,no
+FOO-10413,2026-11-02,app,Commission slab question,11,yes,no,no
+FOO-10414,2026-11-17,phone,Go-live delayed,24,no,no,no
+FOO-10415,2026-11-02,phone,FSSAI document issue,2,no,yes,no
+FOO-10416,2026-11-23,app,Payout lower than expected,26,yes,no,no
+FOO-10417,2026-11-14,app,Go-live delayed,16,no,yes,no
+FOO-10418,2026-11-30,app,FSSAI document issue,10,no,yes,yes
+FOO-10419,2026-11-14,app,Go-live delayed,20,yes,no,no
+FOO-10420,2026-11-29,app,Payout lower than expected,4,no,yes,yes
+FOO-10421,2026-12-08,chat,FSSAI document issue,22,no,yes,no
+FOO-10422,2026-11-05,chat,FSSAI document issue,17,no,yes,no
+FOO-10423,2026-11-25,app,Payout lower than expected,16,yes,no,no
+FOO-10424,2026-11-19,phone,Go-live delayed,25,no,yes,no
+FOO-10425,2026-11-16,email,Order dispute refund deduction,8,no,no,no
+FOO-10426,2026-12-05,chat,Packaging charge question,6,yes,no,no
+FOO-10427,2026-11-16,phone,Go-live delayed,25,no,yes,no
+FOO-10428,2026-11-11,chat,Menu rejected,16,no,yes,yes
+FOO-10429,2026-11-27,email,Commission slab question,9,yes,no,no
+FOO-10430,2026-11-02,app,Go-live delayed,12,no,no,yes
+FOO-10431,2026-11-07,phone,FSSAI document issue,18,no,no,no
+FOO-10432,2026-11-25,app,Go-live delayed,28,no,yes,yes
+FOO-10433,2026-11-24,phone,Go-live delayed,42,yes,no,no
+FOO-10434,2026-11-27,app,Go-live delayed,24,yes,no,no
+FOO-10435,2026-11-26,email,Commission slab question,9,yes,no,no
+FOO-10436,2026-11-20,app,Order dispute refund deduction,27,yes,no,no
+FOO-10437,2026-11-23,email,Menu rejected,26,no,no,yes
+FOO-10438,2026-11-08,email,Packaging charge question,11,yes,no,no
+FOO-10439,2026-11-16,app,Payout lower than expected,20,yes,no,no
+FOO-10440,2026-12-04,email,Menu change request,5,no,yes,no
+FOO-10441,2026-12-11,chat,Payout lower than expected,12,yes,no,no
+FOO-10442,2026-11-24,phone,Commission slab question,17,yes,no,no
+FOO-10443,2026-11-08,phone,Menu rejected,14,no,yes,no
+FOO-10444,2026-12-01,app,Go-live delayed,20,no,no,no
+FOO-10445,2026-11-13,app,Commission slab question,13,no,no,no
+FOO-10446,2026-11-18,app,Menu change request,13,yes,no,no
+FOO-10447,2026-11-20,phone,Go-live delayed,11,no,no,yes
+FOO-10448,2026-11-18,app,Menu change request,12,yes,no,no
+FOO-10449,2026-12-02,chat,Go-live delayed,9,no,no,no
+FOO-10450,2026-11-05,app,Payout lower than expected,16,no,no,no
+FOO-10451,2026-12-10,email,Packaging charge question,10,yes,no,no
+FOO-10452,2026-11-30,email,Order dispute refund deduction,26,yes,no,no
+FOO-10453,2026-11-05,chat,Menu change request,11,no,no,yes
+FOO-10454,2026-11-20,phone,Menu change request,10,no,no,yes
+FOO-10455,2026-11-16,email,Order dispute refund deduction,27,yes,no,no
+FOO-10456,2026-11-27,email,Commission slab question,12,yes,no,no
+FOO-10457,2026-11-24,chat,Packaging charge question,7,yes,no,no
+FOO-10458,2026-12-06,app,Payout lower than expected,14,no,no,no
+FOO-10459,2026-11-17,app,Commission slab question,13,no,yes,no
