@@ -65,6 +65,8 @@ TECH = {  # label: regex on lower-cased title + description. Labels match skill_
     "Pricing and unit economics": r"\b(pricing|monetization|monetisation|unit economics|p&l|business cases?|roi)\b",
     "Go-to-market and strategy": r"\b(go[- ]to[- ]market|gtm|product strategy|market research|competitive (?:analysis|landscape)|positioning|product launch\w*)\b",
     "Working with engineering teams": r"\b(engineering teams?|ml engineers|ai engineers|data scientists|technical teams?|agile|scrum|jira)\b",
+    "Observability and monitoring": r"\b(observability|monitoring|telemetry|tracing|drift)\b",
+    "Data strategy and readiness": r"\b(data strategy|data quality|data governance|data pipelines?|training data|data labell?ing)\b",
     "APIs and technical fluency": r"\b(apis?|technical background|computer science|cloud|aws|azure|gcp|python|system design|architecture)\b",
 }
 CORE = {  # core (soft) skills

@@ -115,8 +115,16 @@
       22
     ],
     [
+      "Observability and monitoring",
+      21
+    ],
+    [
       "Prompt and context engineering",
       15
+    ],
+    [
+      "Data strategy and readiness",
+      10
     ],
     [
       "Automation tools (n8n, Zapier)",
@@ -236,8 +244,16 @@
         24
       ],
       [
+        "Observability and monitoring",
+        23
+      ],
+      [
         "Prompt and context engineering",
         17
+      ],
+      [
+        "Data strategy and readiness",
+        11
       ],
       [
         "Automation tools (n8n, Zapier)",
@@ -356,6 +372,10 @@
           28
         ],
         [
+          "Observability and monitoring",
+          28
+        ],
+        [
           "Experimentation and A/B testing",
           25
         ],
@@ -366,6 +386,10 @@
         [
           "Automation tools (n8n, Zapier)",
           12
+        ],
+        [
+          "Data strategy and readiness",
+          10
         ]
       ],
       "core": [
@@ -475,6 +499,10 @@
           26
         ],
         [
+          "Observability and monitoring",
+          25
+        ],
+        [
           "RAG and knowledge bases",
           24
         ],
@@ -485,6 +513,10 @@
         [
           "Prompt and context engineering",
           18
+        ],
+        [
+          "Data strategy and readiness",
+          10
         ],
         [
           "Automation tools (n8n, Zapier)",
@@ -606,8 +638,16 @@
           18
         ],
         [
+          "Observability and monitoring",
+          17
+        ],
+        [
           "Prompt and context engineering",
           14
+        ],
+        [
+          "Data strategy and readiness",
+          10
         ],
         [
           "Automation tools (n8n, Zapier)",
@@ -731,8 +771,16 @@
           26
         ],
         [
+          "Observability and monitoring",
+          24
+        ],
+        [
           "Data and analytics (SQL, dashboards)",
           15
+        ],
+        [
+          "Data strategy and readiness",
+          12
         ],
         [
           "Automation tools (n8n, Zapier)",
@@ -850,6 +898,10 @@
           24
         ],
         [
+          "Observability and monitoring",
+          23
+        ],
+        [
           "RAG and knowledge bases",
           18
         ],
@@ -860,6 +912,10 @@
         [
           "Automation tools (n8n, Zapier)",
           11
+        ],
+        [
+          "Data strategy and readiness",
+          8
         ]
       ],
       "core": [
@@ -973,8 +1029,16 @@
           25
         ],
         [
+          "Observability and monitoring",
+          25
+        ],
+        [
           "Data and analytics (SQL, dashboards)",
           20
+        ],
+        [
+          "Data strategy and readiness",
+          17
         ],
         [
           "Prompt and context engineering",
@@ -1099,8 +1163,16 @@
       22
     ],
     [
+      "Observability and monitoring",
+      21
+    ],
+    [
       "Prompt and context engineering",
       15
+    ],
+    [
+      "Data strategy and readiness",
+      10
     ],
     [
       "Automation tools (n8n, Zapier)",

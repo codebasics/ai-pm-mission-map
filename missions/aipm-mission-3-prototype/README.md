@@ -39,7 +39,7 @@ Templates live in [`../templates`](../templates/). Case packs live in [`../case-
 
 ## Tools
 
-Lovable, Google AI Studio, Claude or Cursor, n8n or Zapier (optional), Google Sheets for the eval log. Free tiers are enough.
+Lovable, Google AI Studio, Claude Code or Cursor, Supabase (optional), Vercel, n8n or Zapier (optional), Google Sheets for the eval log. Free tiers are enough.
 
 ## Learn as you build
 
@@ -53,7 +53,7 @@ Lovable, Google AI Studio, Claude or Cursor, n8n or Zapier (optional), Google Sh
 - [ ] `eval-log.csv` with v1 and v2 scores
 - [ ] A 2-minute demo video
 
-**Stretch:** Add one action step with n8n or Zapier (for example, create a ticket) with a human approval before it runs.
+**Stretch:** Add role-based access (each user sees only what they may see), or one action step with n8n or Zapier with a human approval before it runs.
 
 ## Show it
 

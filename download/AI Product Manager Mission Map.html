@@ -541,7 +541,7 @@ const MISSIONS = [];
 const BUILTIN={
  "map": "ai-product-manager",
  "title": "Your mission map to become a job-ready AI product manager",
- "source": "Built from Dhaval Patel's AI PM Roadmap, the Codebasics live AI Product Manager Bootcamp curriculum and the AI PM job pulse.",
+ "source": "Built from Dhaval Patel's AI PM Roadmap, the Codebasics live AI Product Manager Bootcamp curriculum (Cohorts 3 and 4), the AI PM crash course plan, a review of leading AI PM roadmaps and the AI PM job pulse.",
  "links": {
   "bootcamp": "https://codebasics.io/live-bootcamp/ai-product-manager-bootcamp",
   "discord": "https://discord.gg/r42Kbuk"
@@ -669,7 +669,9 @@ const BUILTIN={
   "Working with engineering teams": "systems",
   "APIs and technical fluency": "systems",
   "Communication": "M4",
-  "Stakeholder management": "responsible",
+  "Stakeholder management": "stakeholders",
+  "Observability and monitoring": "observe",
+  "Data strategy and readiness": "systems",
   "Problem solving": "M1",
   "Collaboration": "network",
   "Ownership": "M3",
@@ -1087,7 +1089,8 @@ const BUILTIN={
    "topics": [
     "How LLMs are trained (pre-training, fine-tuning, RLHF), in one picture",
     "Tokens, context windows, latency, temperature",
-    "Picking a model in 2027 on quality, speed and price",
+    "Picking a model in 2027 on quality, speed and price, and reading model benchmarks",
+    "Multimodal models: text, images, voice",
     "Pre-training vs fine-tuning vs RAG vs prompting"
    ],
    "skim": [
@@ -1469,6 +1472,7 @@ const BUILTIN={
     "The 5-A check: Automatable, Ambiguous, Adaptive, Assistive, Accountable",
     "Find the highest cognitive load point in the user's workflow",
     "Opportunity scoring: impact, feasibility, data readiness, ethical risk, adoption",
+    "Opportunity sizing and hypothesis validation, and a feasibility vs impact matrix",
     "Write an AI opportunity statement engineers can act on"
    ],
    "focus": [
@@ -1494,6 +1498,39 @@ const BUILTIN={
    ],
    "prompt": "Here are 3 problems from my case pack. For each one, run the 5-A check with me, one question at a time, and then help me score them on impact, feasibility, data readiness, risk and adoption. Push back where my scores are too generous.",
    "task": "Score 3 opportunities from your case pack and write a one-paragraph AI opportunity statement for the winner."
+  },
+  {
+   "id": "stakeholders",
+   "phase": 2,
+   "hours": 3,
+   "skill": "comms",
+   "name": "Stakeholder management: mapping, expectations and saying no",
+   "why": "The first meeting of most AI projects is a leader asking for an AI that does everything. The AI PM maps who matters, sets honest expectations and steers to the problem worth solving.",
+   "topics": [
+    "Stakeholder mapping: the power vs interest grid",
+    "Handling a leader who wants AI everywhere, calmly and with simple explanations",
+    "Setting expectations on what AI can and cannot do, and by when",
+    "A one-page update leaders actually read"
+   ],
+   "focus": [
+    "Power vs interest grid",
+    "Saying no with a better option"
+   ],
+   "links": [
+    {
+     "title": "Stakeholder analysis (Nielsen Norman Group)",
+     "url": "https://www.nngroup.com/articles/stakeholder-analysis/",
+     "type": "article",
+     "note": "Includes a free stakeholder mapping template"
+    },
+    {
+     "title": "What is stakeholder mapping? A guide for product teams (Notion)",
+     "url": "https://www.notion.com/use-case/project-management/stakeholder-mapping",
+     "type": "article"
+    }
+   ],
+   "prompt": "Play the CEO of my case pack company. You want an AI assistant that knows everything and automates everything by next month. I am the AI PM. Run a 15-minute meeting with me, then tell me where I gave in too easily and where I explained things well.",
+   "task": "Map the stakeholders in your case pack on a power vs interest grid, and run one simulated client meeting with the AI playing the CEO."
   },
   {
    "id": "aiprd",
@@ -1545,8 +1582,8 @@ const BUILTIN={
    "why": "You will not write the code, but you will sit in every architecture review. Know enough to ask the 5 questions that save weeks.",
    "topics": [
     "An AI system: inputs, context, model, outputs, feedback loop, human in the loop",
-    "Data strategy: what data, how fresh, who labels it, privacy",
-    "Build vs buy vs wait",
+    "Data strategy and readiness: volume, quality, recency, labelling, coverage, privacy",
+    "Build vs buy vs partner vs wait",
     "Deployment spectrum: managed API, container, serverless, self-hosted",
     "Reading an architecture diagram as a PM"
    ],
@@ -1614,6 +1651,7 @@ const BUILTIN={
    "topics": [
     "North star metric: output vs outcome vs trust signals",
     "AI metrics: adoption, retention, hallucination rate, deflection, time saved",
+    "Operational metrics: latency (P50, P95), cost per request",
     "Funnels, cohorts and A/B tests for AI features",
     "Just enough SQL to answer your own questions"
    ],
@@ -1659,7 +1697,8 @@ const BUILTIN={
     "Golden datasets: 30 to 50 real cases with expected answers",
     "Error analysis and an error taxonomy",
     "Offline vs online evals",
-    "LLM-as-a-judge, and when not to trust it"
+    "LLM-as-a-judge, and when not to trust it",
+    "Red-teaming for prompt injection and edge cases"
    ],
    "focus": [
     "Golden dataset",
@@ -1846,6 +1885,44 @@ const BUILTIN={
    "task": "Add all 5 trust states to your prototype and test each one with a case from your golden dataset."
   },
   {
+   "id": "observe",
+   "phase": 5,
+   "hours": 3,
+   "skill": "evals",
+   "name": "After launch: observability, drift and continuous evals",
+   "why": "AI products do not crash, they drift. Models get updated, users ask new things, and quality slips quietly. An AI PM plans how the product is watched and improved after launch.",
+   "topics": [
+    "Traces and logs, and why they come before evals in production",
+    "Drift: data drift, model drift, behaviour drift",
+    "Re-running the golden dataset every time the model or prompt changes",
+    "Online evals and user feedback signals",
+    "A simple dashboard for quality, latency and cost"
+   ],
+   "focus": [
+    "Drift",
+    "Re-running evals on every change"
+   ],
+   "links": [
+    {
+     "title": "What is LLM observability? A guide for product teams (Amplitude)",
+     "url": "https://amplitude.com/explore/analytics/llm-observability",
+     "type": "article"
+    },
+    {
+     "title": "Evaluating LLMs in production: drift detection to continuous monitoring (W&B)",
+     "url": "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+     "type": "article"
+    },
+    {
+     "title": "Langfuse (open-source tracing and evals)",
+     "url": "https://langfuse.com/docs",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Here is my AI product and its golden dataset. Help me design a monitoring plan for the first 90 days after launch, one question at a time. What do I watch daily, weekly and on every model change, and what triggers a rollback?",
+   "task": "Write a one-page monitoring plan for your product with the signals you watch, how often, and what you do when each one slips."
+  },
+  {
    "id": "pricing",
    "phase": 5,
    "hours": 4,
@@ -1865,7 +1942,7 @@ const BUILTIN={
    "links": [
     {
      "title": "Claude pricing",
-     "url": "https://www.anthropic.com/pricing",
+     "url": "https://platform.claude.com/docs/en/about-claude/pricing",
      "type": "tool"
     },
     {
@@ -2129,6 +2206,7 @@ const BUILTIN={
     "Claude",
     "ChatGPT or Gemini",
     "NotebookLM",
+    "Perplexity",
     "Google Sheets or Excel",
     "Miro or FigJam"
    ],
@@ -2167,7 +2245,8 @@ const BUILTIN={
     "Find the top 3 jobs to be done from the interview notes and tickets",
     "Run the 5-A check on 3 candidate AI opportunities",
     "Score the 3 opportunities and pick one, with the data to back it",
-    "Write a one-page AI opportunity statement with the problem, users, metric and risks"
+    "Write a one-page AI opportunity statement with the problem, users, metric and risks",
+    "Run a simulated meeting with the AI playing {co}'s CEO and get buy-in for your pick"
    ],
    "stretch": "Interview 3 real people who do similar work (friends, colleagues, LinkedIn). Show what changed in your scores.",
    "interview": [
@@ -2195,9 +2274,9 @@ const BUILTIN={
    "youBuild": "An AI PRD, a system sketch and a 30-case golden dataset",
    "stack": [
     "AI PRD template",
+    "Claude Projects or ChatGPT for drafting",
     "Google Docs or Notion",
-    "Google Sheets or Excel",
-    "Claude or ChatGPT"
+    "Google Sheets or Excel"
    ],
    "learn": [
     {
@@ -2259,7 +2338,9 @@ const BUILTIN={
    "stack": [
     "Lovable",
     "Google AI Studio",
-    "Claude or Cursor",
+    "Claude Code or Cursor",
+    "Supabase (optional)",
+    "Vercel",
     "n8n or Zapier (optional)",
     "Google Sheets for the eval log"
    ],
@@ -2301,7 +2382,7 @@ const BUILTIN={
     "Fix the top 2 error types and run the evals again",
     "Share a live link and record a 2-minute demo"
    ],
-   "stretch": "Add one action step with n8n or Zapier (for example, create a ticket) with a human approval before it runs.",
+   "stretch": "Add role-based access (each user sees only what they may see), or one action step with n8n or Zapier with a human approval before it runs.",
    "interview": [
     "What was your eval score before and after, and what moved it?",
     "Show me the trust state you are proudest of, and the case that needed it.",
@@ -2327,13 +2408,14 @@ const BUILTIN={
    "youBuild": "A cost model, a launch plan, a risk register and a 5-minute pitch",
    "stack": [
     "Google Sheets or Excel",
+    "Mixpanel or PostHog (free tier)",
     "Google Slides or Claude",
     "Loom or any screen recorder"
    ],
    "learn": [
     {
      "title": "Claude pricing",
-     "url": "https://www.anthropic.com/pricing",
+     "url": "https://platform.claude.com/docs/en/about-claude/pricing",
      "type": "tool"
     },
     {
@@ -2365,7 +2447,7 @@ const BUILTIN={
     "Build the cost model and show cost per user and gross margin at 3 scales",
     "Pick a pricing model (or an internal ROI case) and justify it",
     "Write a now, next, later roadmap and a go-to-market or rollout plan",
-    "Write a risk register with 6 risks, mitigations and owners",
+    "Write a risk register with 6 risks, mitigations and owners, and a 90-day monitoring plan",
     "Record a 5-minute pitch with a live demo of your prototype"
    ],
    "stretch": "Pitch it live to your study group and 1 working PM. Add their toughest question and your answer to your case study.",
@@ -2379,7 +2461,7 @@ const BUILTIN={
    "insight": "AI PMs are paid more because they own cost and risk, not only features. This mission is what separates an AI PM from a PM who uses AI."
   }
  ],
- "version": "2026.12.18.1300",
+ "version": "2026.12.18.1500",
  "updated": "18 Dec 2026"
 };
 const BUILTIN_PULSE={
@@ -2499,8 +2581,16 @@ const BUILTIN_PULSE={
       22
     ],
     [
+      "Observability and monitoring",
+      21
+    ],
+    [
       "Prompt and context engineering",
       15
+    ],
+    [
+      "Data strategy and readiness",
+      10
     ],
     [
       "Automation tools (n8n, Zapier)",
@@ -2620,8 +2710,16 @@ const BUILTIN_PULSE={
         24
       ],
       [
+        "Observability and monitoring",
+        23
+      ],
+      [
         "Prompt and context engineering",
         17
+      ],
+      [
+        "Data strategy and readiness",
+        11
       ],
       [
         "Automation tools (n8n, Zapier)",
@@ -2740,6 +2838,10 @@ const BUILTIN_PULSE={
           28
         ],
         [
+          "Observability and monitoring",
+          28
+        ],
+        [
           "Experimentation and A/B testing",
           25
         ],
@@ -2750,6 +2852,10 @@ const BUILTIN_PULSE={
         [
           "Automation tools (n8n, Zapier)",
           12
+        ],
+        [
+          "Data strategy and readiness",
+          10
         ]
       ],
       "core": [
@@ -2859,6 +2965,10 @@ const BUILTIN_PULSE={
           26
         ],
         [
+          "Observability and monitoring",
+          25
+        ],
+        [
           "RAG and knowledge bases",
           24
         ],
@@ -2869,6 +2979,10 @@ const BUILTIN_PULSE={
         [
           "Prompt and context engineering",
           18
+        ],
+        [
+          "Data strategy and readiness",
+          10
         ],
         [
           "Automation tools (n8n, Zapier)",
@@ -2990,8 +3104,16 @@ const BUILTIN_PULSE={
           18
         ],
         [
+          "Observability and monitoring",
+          17
+        ],
+        [
           "Prompt and context engineering",
           14
+        ],
+        [
+          "Data strategy and readiness",
+          10
         ],
         [
           "Automation tools (n8n, Zapier)",
@@ -3115,8 +3237,16 @@ const BUILTIN_PULSE={
           26
         ],
         [
+          "Observability and monitoring",
+          24
+        ],
+        [
           "Data and analytics (SQL, dashboards)",
           15
+        ],
+        [
+          "Data strategy and readiness",
+          12
         ],
         [
           "Automation tools (n8n, Zapier)",
@@ -3234,6 +3364,10 @@ const BUILTIN_PULSE={
           24
         ],
         [
+          "Observability and monitoring",
+          23
+        ],
+        [
           "RAG and knowledge bases",
           18
         ],
@@ -3244,6 +3378,10 @@ const BUILTIN_PULSE={
         [
           "Automation tools (n8n, Zapier)",
           11
+        ],
+        [
+          "Data strategy and readiness",
+          8
         ]
       ],
       "core": [
@@ -3357,8 +3495,16 @@ const BUILTIN_PULSE={
           25
         ],
         [
+          "Observability and monitoring",
+          25
+        ],
+        [
           "Data and analytics (SQL, dashboards)",
           20
+        ],
+        [
+          "Data strategy and readiness",
+          17
         ],
         [
           "Prompt and context engineering",
@@ -3483,8 +3629,16 @@ const BUILTIN_PULSE={
       22
     ],
     [
+      "Observability and monitoring",
+      21
+    ],
+    [
       "Prompt and context engineering",
       15
+    ],
+    [
+      "Data strategy and readiness",
+      10
     ],
     [
       "Automation tools (n8n, Zapier)",

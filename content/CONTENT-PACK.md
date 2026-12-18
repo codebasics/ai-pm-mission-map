@@ -1,6 +1,6 @@
 # AI Product Manager Mission Map: content pack
 
-Version 2026.12.18.1300 · 18 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.18.1500 · 18 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
@@ -168,6 +168,17 @@ Focus: The 5-A check, Data readiness
 
 Done when: Score 3 opportunities from your case pack and write a one-paragraph AI opportunity statement for the winner.
 
+### Stakeholder management: mapping, expectations and saying no  (3 h, skill: comms, id: `stakeholders`)
+
+The first meeting of most AI projects is a leader asking for an AI that does everything. The AI PM maps who matters, sets honest expectations and steers to the problem worth solving.
+
+Focus: Power vs interest grid, Saying no with a better option
+
+- [Stakeholder analysis (Nielsen Norman Group)](https://www.nngroup.com/articles/stakeholder-analysis/) (article) · Includes a free stakeholder mapping template
+- [What is stakeholder mapping? A guide for product teams (Notion)](https://www.notion.com/use-case/project-management/stakeholder-mapping) (article)
+
+Done when: Map the stakeholders in your case pack on a power vs interest grid, and run one simulated client meeting with the AI playing the CEO.
+
 ### Build: Mission 1: Find the AI-shaped problem (14 h)
 
 {co} wants to use AI to help its {users}, who spend hours every week on {workflow}. Leadership has 10 ideas and budget for one. Find the real problem, test whether it is AI-shaped, and recommend the one opportunity worth building.
@@ -178,6 +189,7 @@ Build:
 - Run the 5-A check on 3 candidate AI opportunities
 - Score the 3 opportunities and pick one, with the data to back it
 - Write a one-page AI opportunity statement with the problem, users, metric and risks
+- Run a simulated meeting with the AI playing {co}'s CEO and get buy-in for your pick
 
 ## Phase 3: Design the AI product (PRDs, systems, metrics, evals)
 
@@ -305,13 +317,25 @@ Build:
 
 ## Phase 5: Strategy, pricing and responsible AI
 
+### After launch: observability, drift and continuous evals  (3 h, skill: evals, id: `observe`)
+
+AI products do not crash, they drift. Models get updated, users ask new things, and quality slips quietly. An AI PM plans how the product is watched and improved after launch.
+
+Focus: Drift, Re-running evals on every change
+
+- [What is LLM observability? A guide for product teams (Amplitude)](https://amplitude.com/explore/analytics/llm-observability) (article)
+- [Evaluating LLMs in production: drift detection to continuous monitoring (W&B)](https://wandb.ai/site/articles/evaluating-llms-in-production/) (article)
+- [Langfuse (open-source tracing and evals)](https://langfuse.com/docs) (tool)
+
+Done when: Write a one-page monitoring plan for your product with the signals you watch, how often, and what you do when each one slips.
+
 ### AI pricing and unit economics: cost per query, margins and pricing models  (4 h, skill: biz, id: `pricing`)
 
 AI features have a cost every time someone uses them. A PM who can show cost per user and margin gets the budget; one who cannot gets the feature cut.
 
 Focus: Cost per user, Pricing models
 
-- [Claude pricing](https://www.anthropic.com/pricing) (tool)
+- [Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing) (tool)
 - [OpenAI API pricing](https://openai.com/api/pricing/) (tool)
 - [Compare models on price (Artificial Analysis)](https://artificialanalysis.ai/) (tool)
 
@@ -347,7 +371,7 @@ Build:
 - Build the cost model and show cost per user and gross margin at 3 scales
 - Pick a pricing model (or an internal ROI case) and justify it
 - Write a now, next, later roadmap and a go-to-market or rollout plan
-- Write a risk register with 6 risks, mitigations and owners
+- Write a risk register with 6 risks, mitigations and owners, and a 90-day monitoring plan
 - Record a 5-minute pitch with a live demo of your prototype
 
 ## Advanced AI product management (optional)
@@ -448,7 +472,9 @@ Done when: This week: 10 cold messages, 3 referral requests from your network po
 - Working with engineering teams → systems
 - APIs and technical fluency → systems
 - Communication → M4
-- Stakeholder management → responsible
+- Stakeholder management → stakeholders
+- Observability and monitoring → observe
+- Data strategy and readiness → systems
 - Problem solving → M1
 - Collaboration → network
 - Ownership → M3

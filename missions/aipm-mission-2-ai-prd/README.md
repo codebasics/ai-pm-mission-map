@@ -39,7 +39,7 @@ Templates live in [`../templates`](../templates/). Case packs live in [`../case-
 
 ## Tools
 
-AI PRD template, Google Docs or Notion, Google Sheets or Excel, Claude or ChatGPT. Free tiers are enough.
+AI PRD template, Claude Projects or ChatGPT for drafting, Google Docs or Notion, Google Sheets or Excel. Free tiers are enough.
 
 ## Learn as you build
 

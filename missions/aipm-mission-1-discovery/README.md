@@ -28,6 +28,7 @@ A discovery report and a scored AI opportunity statement.
 3. Run the 5-A check on 3 candidate AI opportunities
 4. Score the 3 opportunities and pick one, with the data to back it
 5. Write a one-page AI opportunity statement with the problem, users, metric and risks
+6. Run a simulated meeting with the AI playing AtliQ Mart's CEO and get buy-in for your pick
 
 ## What is in the kit
 
@@ -40,7 +41,7 @@ Templates live in [`../templates`](../templates/). Case packs live in [`../case-
 
 ## Tools
 
-Claude, ChatGPT or Gemini, NotebookLM, Google Sheets or Excel, Miro or FigJam. Free tiers are enough.
+Claude, ChatGPT or Gemini, NotebookLM, Perplexity, Google Sheets or Excel, Miro or FigJam. Free tiers are enough.
 
 ## Learn as you build
 

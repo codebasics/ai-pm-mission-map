@@ -26,7 +26,7 @@ A cost model, a launch plan, a risk register and a 5-minute pitch.
 1. Build the cost model and show cost per user and gross margin at 3 scales
 2. Pick a pricing model (or an internal ROI case) and justify it
 3. Write a now, next, later roadmap and a go-to-market or rollout plan
-4. Write a risk register with 6 risks, mitigations and owners
+4. Write a risk register with 6 risks, mitigations and owners, and a 90-day monitoring plan
 5. Record a 5-minute pitch with a live demo of your prototype
 
 ## What is in the kit
@@ -39,11 +39,11 @@ Templates live in [`../templates`](../templates/). Case packs live in [`../case-
 
 ## Tools
 
-Google Sheets or Excel, Google Slides or Claude, Loom or any screen recorder. Free tiers are enough.
+Google Sheets or Excel, Mixpanel or PostHog (free tier), Google Slides or Claude, Loom or any screen recorder. Free tiers are enough.
 
 ## Learn as you build
 
-- [Claude pricing](https://www.anthropic.com/pricing)
+- [Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 - [Generative AI's act two (Sequoia)](https://www.sequoiacap.com/article/generative-ai-act-two/)
 - [EU AI Act high-level summary](https://artificialintelligenceact.eu/high-level-summary/)
 
