@@ -52,7 +52,7 @@ AI PRD template, Claude Projects or ChatGPT for drafting, Google Docs or Notion,
 - [ ] A system sketch (image)
 - [ ] `golden-dataset.csv` with 30 cases
 
-**Stretch:** Ask an engineer friend (or Claude as one) to review the PRD. Show the questions they asked and how you changed it.
+**Stretch:** Ask an engineer friend (or Claude as one) to review the PRD. Show the questions they asked and how you changed it. Prompt to use: Here is my AI PRD draft. Review it like a senior AI engineer. List every place it is vague, every failure mode it misses, and every decision I left to engineering that a PM should make.
 
 ## Show it
 

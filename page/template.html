@@ -572,8 +572,8 @@ function weekPlan(){
       ['s0','s1','w0','w1'].forEach(x=>items.push({k:m.code+':'+x,step:'show',h:m.h*.17/4,m,t:taskText(m,m.code+':'+x)}));
       ['p0','p1'].forEach(x=>items.push({k:m.code+':'+x,step:'approach',h:m.h*.08/2,m,t:taskText(m,m.code+':'+x)}))}
   });
-  let cum=0;items.forEach(it=>{it.s=cum/hpw;cum+=it.h;it.e=cum/hpw;it.wk=Math.floor(it.s+1e-6)+1;it.last=Math.max(it.wk,Math.ceil(it.e-1e-6))});
-  const W=Math.max(1,Math.ceil(cum/hpw-1e-6)),weeks=[];
+  let cum=0,gap=0;items.forEach(it=>{if(it.f&&it.f.freshWeek){const left=hpw-(cum+gap)%hpw;if(left<=1+1e-6&&left<hpw)gap+=left}it.s=(cum+gap)/hpw;cum+=it.h;it.e=(cum+gap)/hpw;it.wk=Math.floor(it.s+1e-6)+1;it.last=Math.max(it.wk,Math.ceil(it.e-1e-6))});
+  const W=Math.max(1,Math.ceil((cum+gap)/hpw-1e-6)),weeks=[];
   pl.funds.filter(f=>f.gate==='dsa').forEach(f=>{if(f.wk<=W)items.push({k:'f:'+f.id,step:'learn',h:f.h,f,wk:f.wk,last:f.wk,s:f.wk-1,e:f.wk});else f.st='skip'});cum+=pl.dh*W;
   for(let n=1;n<=W;n++)weeks.push({n,items:items.filter(it=>it.wk===n),cont:items.filter(it=>it.wk<n&&it.last>=n&&!it.m)});
   return {pl,items,weeks,W,hours:cum};
@@ -763,7 +763,7 @@ const lk=l=>Array.isArray(l)?l:[l.title,l.url,l.type,{note:l.note,length:l.lengt
 function applyContent(c,source){
   if(!c||c.map!=='ai-product-manager'||!c.version||!Array.isArray(c.phases)||!Array.isArray(c.blocks)||!c.blocks.length||!Array.isArray(c.missions)||c.missions.length!==4)return false;
   try{
-    const F=c.blocks.map(b=>({id:b.id,name:b.name,gate:+b.phase,hours:+b.hours,skill:b.skill||null,why:b.why||'',topics:b.topics||[],skim:b.skim||[],focus:b.focus||[],prompt:b.prompt||'',task:b.task||'',step:b.step||null,forStages:b.for_stages||null,links:(b.links||[]).map(lk)}));
+    const F=c.blocks.map(b=>({id:b.id,name:b.name,gate:+b.phase,hours:+b.hours,skill:b.skill||null,why:b.why||'',topics:b.topics||[],skim:b.skim||[],focus:b.focus||[],prompt:b.prompt||'',task:b.task||'',step:b.step||null,forStages:b.for_stages||null,freshWeek:!!b.fresh_week,links:(b.links||[]).map(lk)}));
     const Ms=c.missions.map((m,i)=>Object.assign({},m,{n:i+1,skills:m.skills||[],learn:(m.learn||[]).map(lk),challenge:m.challenge?[m.challenge.title,m.challenge.url]:null,datasets:(m.datasets||[]).map(d=>Array.isArray(d)?d:[d.file,d.what]),stack:m.stack||[],interview:m.interview||[]}));
     const ids=c.phases.map(p=>p.id);if(F.some(f=>!f.id||!f.links.length||!ids.includes(f.gate)))return false;
     FUND.splice(0,FUND.length,...F.sort((a,b)=>ids.indexOf(a.gate)-ids.indexOf(b.gate)));MISSIONS.splice(0,MISSIONS.length,...Ms);

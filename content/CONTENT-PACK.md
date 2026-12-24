@@ -1,6 +1,6 @@
 # AI Product Manager Mission Map: content pack
 
-Version 2026.12.18.1016 · 18 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.24.0944 · 24 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
@@ -70,11 +70,11 @@ Focus: Gen AI vs agents vs agentic AI, What AI cannot do
 
 Done when: For 5 AI features in apps you use every day, write one line each on whether it is ML, Gen AI or an agent, and why.
 
-### LLMs for PMs: tokens, context windows, model choice and cost  (4 h, skill: llm, id: `llmpm`)
+### LLMs for PMs: how they work, tokens and context windows  (3 h, skill: llm, id: `llmpm`)
 
-Every AI product decision is a trade-off between quality, speed and cost. A PM who understands tokens and context windows can size a feature before engineering starts.
+A PM who understands tokens and context windows can tell what an LLM feature can handle, and where it will struggle, before engineering starts.
 
-Focus: Tokens and cost, Model choice
+Focus: Tokens and context windows, Fine-tuning vs RAG vs prompting
 
 - [[1hr Talk] Intro to Large Language Models (Andrej Karpathy)](https://www.youtube.com/watch?v=zjkBMFhNj_g) (video) · Watch the first 42 minutes. The rest is security and is covered later
 - [Gen AI course, the concepts part](https://www.youtube.com/watch?v=d4yCWBGFCEs) (video)
@@ -84,15 +84,14 @@ Focus: Tokens and cost, Model choice
   - 0:13:55 Embeddings and vector databases · skip at level 3+
   - 0:21:24 Retrieval augmented generation · skip at level 3+
   - 0:28:16 Tooling for Gen AI · skip at level 2+
-- [Compare models on quality, speed and price (Artificial Analysis)](https://artificialanalysis.ai/) (tool)
 
-Done when: Pick 3 models on Artificial Analysis and write a one-page comparison for a support chatbot on quality, speed and cost per 1,000 questions.
+Done when: Take one page of text from your product, count its tokens with a free tokenizer, and write 5 lines on what would fit in a context window and what you would leave out.
 
-### RAG, AI agents and MCP: what a PM must know  (5 h, skill: agents, id: `ragagents`)
+### RAG, AI agents, MCP, model choice and cost: what a PM must know  (6 h, skill: agents, id: `ragagents`)
 
-Most AI products you will manage are a RAG system, an agent, or both. You need to know how they work well enough to spot where they break.
+Most AI products you will manage are a RAG system, an agent, or both. You need to know how they work well enough to spot where they break, and to pick a model that balances quality, speed and cost.
 
-Focus: Where RAG breaks, When not to build an agent
+Focus: Where RAG breaks, When not to build an agent, Model choice and cost
 
 - [RAG explained](https://www.youtube.com/watch?v=dDkynerzV-Q) (video)
 - [What is agentic AI and how does it work?](https://www.youtube.com/watch?v=15_pppse4fY) (video, 13:49)
@@ -106,8 +105,9 @@ Focus: Where RAG breaks, When not to build an agent
   - 11:42 Gen AI vs agentic AI · skip at level 2+
 - [Model Context Protocol clearly explained](https://www.youtube.com/watch?v=tzrwxLNHtRY) (video, 15:04) · The first half is the idea. The second half is code; skim it
 - [Building effective agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) (article) · Read the part on workflows vs agents. It is the best decision guide there is
+- [Compare models on quality, speed and price (Artificial Analysis)](https://artificialanalysis.ai/) (tool)
 
-Done when: Draw (on paper is fine) how a RAG chatbot and a refund agent would work for an e-commerce company, and mark 3 places each one can fail.
+Done when: Draw (on paper is fine) how a RAG chatbot and a refund agent would work for an e-commerce company, and mark 3 places each one can fail. Then pick 3 models on Artificial Analysis and write a one-page comparison for the chatbot on quality, speed and cost per 1,000 questions.
 
 ### AI in your PM workflow and how AI is changing the PM role  (3 h, skill: proto, id: `aitools`)
 
@@ -193,7 +193,7 @@ Build:
 
 ## Phase 3: Design the AI product (PRDs, systems, metrics, evals)
 
-### Write an AI PRD: context pipeline, failure modes and guardrails  (5 h, skill: pm, id: `aiprd`)
+### Write an AI PRD: context pipeline, failure modes and guardrails  (3 h, skill: pm, id: `aiprd`)
 
 A normal PRD assumes the software does what it is told. An AI PRD plans for when it does not. This is the artefact interviewers ask about most.
 
@@ -203,7 +203,7 @@ Focus: Failure modes, Guardrails
 - [Guidelines for human-AI interaction (Microsoft HAX)](https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/) (article)
 - [AI PRD template (Mission 2 kit)](https://github.com/codebasics/ai-pm-mission-map/tree/main/missions/aipm-mission-2-ai-prd) (tool)
 
-Done when: Fill the AI PRD template for your Mission 1 opportunity, with at least 5 failure modes and a guardrail for each.
+Done when: Read the AI PRD template. For a travel booking chatbot, write one example each of it being wrong, unsure, having no answer and being unsafe, with one guardrail for each. You write your own PRD in Mission 2.
 
 ### Design AI systems with engineers: data strategy, build vs buy, deployment basics  (4 h, skill: agents, id: `systems`)
 
@@ -218,7 +218,7 @@ Focus: Data readiness, Build vs buy
   - 6:41 VPS concepts · skip at level 3+
   - 9:57 Create an account · skip at level 1+ in proto
 
-Done when: Draw the system for your Mission 1 opportunity and write the 5 questions you would ask your engineers about it.
+Done when: Sketch the system for a travel booking chatbot and write the 5 questions you would ask its engineers. You design your own system in Mission 2.
 
 ### Metrics for AI products: north star, quality and trust signals, A/B tests  (4 h, skill: data, id: `metrics`)
 
@@ -230,9 +230,9 @@ Focus: Trust signals, North star
 - [SQL tutorial](https://www.youtube.com/watch?v=Rm0xH2Vpfi0) (video, 1:26:10) · Optional if you already write SQL. Enough to query your own product data
 - [SQLBolt (interactive)](https://sqlbolt.com/) (tool)
 
-Done when: Write the metrics section of your AI PRD with one north star, 3 quality metrics and 2 trust signals, and how you will measure each.
+Done when: Pick an AI feature you use every day. Write one north star, one quality metric and one trust signal for it, and how each could mislead you. You define the metrics for your own product in Mission 2.
 
-### AI evals: golden datasets, error analysis and LLM-as-a-judge  (6 h, skill: evals, id: `evals`)
+### AI evals: golden datasets, error analysis and LLM-as-a-judge  (4 h, skill: evals, id: `evals`)
 
 Evals are how an AI PM proves quality. Teams now expect the PM to own the golden dataset and the definition of good, not to hand it to engineering.
 
@@ -243,7 +243,7 @@ Focus: Golden dataset, Error analysis
 - [Mastering AI evals: a guide for PMs (Product Compass)](https://www.productcompass.pm/p/ai-evals) (article) · First sections free; the rest needs a free sign-up
 - [Langfuse (open-source eval and tracing)](https://langfuse.com/docs) (tool)
 
-Done when: Build a 30-case golden dataset for your feature with expected answers and a pass or fail rule for each.
+Done when: Write 5 test cases for a travel booking chatbot, each with an expected answer and a pass or fail rule. You build your own 30-case golden dataset in Mission 2.
 
 ### Build: Mission 2: Write the AI PRD and eval plan (16 h)
 
